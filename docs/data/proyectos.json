@@ -1,0 +1,236 @@
+{
+  "_nota": "Catálogo de proyectos. «publicar» = proyectos que ya hiciste y conviene subir a GitHub. «nuevos» = ideas pensadas para tu perfil y para lo que piden las ofertas; la app las ordena según las tecnologías que te faltan.",
+  "publicar": [
+    {
+      "id": "pub-voluntariado",
+      "perfil": "voluntariado",
+      "titulo": "Publica el backend de voluntariado",
+      "por_que": "Es tu proyecto de backend más completo y demuestra Node.js, MongoDB, JWT y roles: lo que piden casi todas las ofertas junior de desarrollo.",
+      "horas": 4,
+      "pasos": [
+        "Quita del código contraseñas, claves y cadenas de conexión reales; pásalas a un archivo .env (y añade .env al .gitignore).",
+        "Crea un .env.example con las variables necesarias, sin valores reales.",
+        "Escribe el README: qué es, tu parte en el equipo, cómo arrancarlo y ejemplos de peticiones a la API.",
+        "Añade un docker-compose.yml con la API y MongoDB para arrancarlo con un solo comando.",
+        "Si el trabajo fue en equipo, menciona a tus compañeros en el README y pregúntales antes de publicarlo."
+      ]
+    },
+    {
+      "id": "pub-ml",
+      "perfil": "ml-desde-cero",
+      "titulo": "Publica tus algoritmos de ML desde cero",
+      "por_que": "Implementar redes neuronales, K-means e ID3 sin librerías es poco habitual en un estudiante y encaja con tu objetivo de IA.",
+      "horas": 4,
+      "pasos": [
+        "Organiza una carpeta por algoritmo con su código y un ejemplo de uso.",
+        "Compara cada uno con su versión de scikit-learn sobre el mismo conjunto de datos (precisión y tiempo) y pon la tabla en el README.",
+        "Añade un notebook con gráficas: frontera de decisión, clusters de K-means y curva de aprendizaje.",
+        "Explica en el README qué aprendiste al implementarlos tú."
+      ]
+    },
+    {
+      "id": "pub-bd",
+      "perfil": "bd-tienda",
+      "titulo": "Publica la base de datos de la tienda",
+      "por_que": "SQL aparece en muchísimas ofertas de datos y desarrollo; un modelo bien documentado lo demuestra en un minuto.",
+      "horas": 3,
+      "pasos": [
+        "Sube los scripts de creación de tablas y de datos de ejemplo.",
+        "Incluye el diagrama entidad-relación como imagen en el README.",
+        "Añade 10 consultas interesantes (ventas por tienda, stock bajo, clientes top) con su resultado.",
+        "Opcional: un docker-compose con MySQL que cargue todo automáticamente."
+      ]
+    },
+    {
+      "id": "pub-paralelo",
+      "perfil": "paralelo",
+      "titulo": "Publica tus programas de OpenMP y OpenCL",
+      "por_que": "Pocos candidatos junior saben programación paralela; con una gráfica de rendimiento se entiende al instante.",
+      "horas": 3,
+      "pasos": [
+        "Un directorio por programa: escala de grises, cálculo de π y los demás.",
+        "Mide el tiempo con 1, 2, 4 y 8 hilos y pon una gráfica de aceleración en el README.",
+        "Explica cómo compilar (Makefile o CMake) y en qué hardware lo probaste."
+      ]
+    },
+    {
+      "id": "pub-docker",
+      "perfil": "contenedores",
+      "titulo": "Publica el entorno de contenedores con balanceo",
+      "por_que": "Docker aparece en muchas ofertas de backend, datos y sistemas.",
+      "horas": 2,
+      "pasos": [
+        "Sube el docker-compose.yml y los servicios.",
+        "Dibuja la arquitectura en el README (puedes usar un diagrama Mermaid).",
+        "Explica cómo comprobar el balanceo con curl."
+      ]
+    },
+    {
+      "id": "pub-asesor",
+      "perfil": "asesor-deportivo",
+      "titulo": "Publica el asesor deportivo aunque esté a medias",
+      "por_que": "Un proyecto de LLM y agentes en curso, con un README honesto sobre lo que falta, ya demuestra lo que buscas en IA.",
+      "horas": 3,
+      "pasos": [
+        "Sube lo que tengas y marca en el README qué funciona y qué está en desarrollo.",
+        "Explica la arquitectura prevista: búsqueda de fuentes, LLM y citas.",
+        "Abre issues de GitHub con las siguientes tareas: se ve que el proyecto está vivo."
+      ]
+    },
+    {
+      "id": "pub-perfil",
+      "perfil": null,
+      "titulo": "Crea tu README de perfil de GitHub",
+      "por_que": "Es lo primero que ve un reclutador al entrar en github.com/juanpaGS.",
+      "horas": 1,
+      "pasos": [
+        "Crea un repositorio público llamado exactamente juanpaGS.",
+        "Pega como README.md el texto de la sección «README de perfil» (botón Copiar).",
+        "Fija (Pin) tus 4-6 mejores repositorios en tu perfil."
+      ]
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "rag-apuntes",
+      "titulo": "Asistente RAG sobre tus apuntes",
+      "resumen": "Un chat que responde preguntas sobre PDFs (apuntes, normativas, documentación) citando la página de la que sale cada respuesta.",
+      "area": "IA",
+      "nivel": "Intermedio",
+      "horas": 15,
+      "tecnologias": ["python", "llm", "rag", "fastapi", "docker", "git"],
+      "aprendes": ["llm", "rag", "fastapi"],
+      "pasos": [
+        "Carga PDFs, divídelos en fragmentos y crea embeddings.",
+        "Guarda los vectores (FAISS o Chroma) y recupera los fragmentos relevantes.",
+        "Genera la respuesta con un LLM, citando las fuentes.",
+        "Expón una API con FastAPI y una interfaz mínima.",
+        "Empaquétalo con Docker y documenta cómo evaluaste la calidad de las respuestas."
+      ],
+      "demuestra": "RAG, LLM, APIs y despliegue: lo más pedido en prácticas de IA."
+    },
+    {
+      "id": "agente-herramientas",
+      "titulo": "Agente de IA con herramientas propias",
+      "resumen": "Un agente que usa herramientas que tú programas (buscar en una API, consultar una base de datos, ejecutar cálculos) para resolver tareas en varios pasos.",
+      "area": "IA",
+      "nivel": "Intermedio",
+      "horas": 12,
+      "tecnologias": ["python", "llm", "rest api", "sql", "git"],
+      "aprendes": ["llm", "rest api"],
+      "pasos": [
+        "Define 3 herramientas con entradas y salidas claras.",
+        "Implementa el bucle del agente con la API de Claude (tool use) u otro proveedor.",
+        "Registra cada paso y muestra el razonamiento y las llamadas.",
+        "Añade tests de las herramientas y un conjunto de tareas de evaluación.",
+        "Graba un GIF de demostración para el README."
+      ],
+      "demuestra": "Agentes y tool use, la línea en la que ya estás trabajando."
+    },
+    {
+      "id": "api-fastapi",
+      "titulo": "API REST profesional con FastAPI y PostgreSQL",
+      "resumen": "Reescribe una idea sencilla (gestor de tareas, biblioteca) como API completa: autenticación, base de datos, tests y despliegue.",
+      "area": "Desarrollo",
+      "nivel": "Básico-intermedio",
+      "horas": 12,
+      "tecnologias": ["python", "fastapi", "postgresql", "docker", "jwt", "rest api", "ci/cd", "git"],
+      "aprendes": ["fastapi", "postgresql", "ci/cd"],
+      "pasos": [
+        "Modela los datos con SQLAlchemy y migraciones.",
+        "Autenticación JWT con roles (ya lo hiciste en Node.js: ahora en Python).",
+        "Tests con pytest y cobertura.",
+        "GitHub Actions que ejecute los tests en cada push.",
+        "docker-compose con la API y PostgreSQL."
+      ],
+      "demuestra": "Que sabes llevar un backend a calidad de producción, con tests y CI."
+    },
+    {
+      "id": "dashboard-datos",
+      "titulo": "Análisis de datos públicos de León",
+      "resumen": "Un análisis con datos abiertos (empleo, turismo, calidad del aire) de León o Castilla y León, con conclusiones y un panel interactivo.",
+      "area": "Datos",
+      "nivel": "Básico",
+      "horas": 8,
+      "tecnologias": ["python", "pandas", "sql", "power bi"],
+      "aprendes": ["pandas", "power bi"],
+      "pasos": [
+        "Descarga datos abiertos (datos.gob.es o el portal de la Junta de Castilla y León).",
+        "Limpia y explora con pandas en un notebook.",
+        "Responde 3 preguntas concretas con gráficas.",
+        "Publica un panel con Power BI, Streamlit o similar.",
+        "Escribe las conclusiones en el README."
+      ],
+      "demuestra": "Análisis de datos de principio a fin, con un tema local que da conversación en una entrevista."
+    },
+    {
+      "id": "clasificador-imagenes",
+      "titulo": "Clasificador de imágenes con PyTorch desplegado",
+      "resumen": "Entrena un modelo de visión (por ejemplo, reconocer ejercicios o productos) con transfer learning y publícalo con una demo web.",
+      "area": "IA",
+      "nivel": "Intermedio",
+      "horas": 14,
+      "tecnologias": ["python", "pytorch", "computer vision", "docker", "git"],
+      "aprendes": ["pytorch", "computer vision"],
+      "pasos": [
+        "Elige un conjunto de datos pequeño y bien etiquetado.",
+        "Ajusta un modelo preentrenado con transfer learning.",
+        "Mide precisión y matriz de confusión; explica los errores.",
+        "Publica una demo (Gradio en Hugging Face Spaces, por ejemplo).",
+        "Documenta el proceso en el README."
+      ],
+      "demuestra": "Que sabes entrenar, evaluar y desplegar un modelo, más allá de implementarlo desde cero."
+    },
+    {
+      "id": "devops-homelab",
+      "titulo": "Despliegue automatizado de una app",
+      "resumen": "Toma una de tus apps y automatiza todo: contenedores, tests, publicación de imágenes y despliegue en la nube con infraestructura como código.",
+      "area": "Sistemas",
+      "nivel": "Intermedio",
+      "horas": 12,
+      "tecnologias": ["docker", "ci/cd", "github actions", "linux", "terraform", "aws"],
+      "aprendes": ["ci/cd", "terraform", "aws"],
+      "pasos": [
+        "Dockeriza la app con una imagen pequeña y segura.",
+        "Pipeline de GitHub Actions: tests, build y publicación de la imagen.",
+        "Define la infraestructura con Terraform (capa gratuita de algún proveedor).",
+        "Añade monitorización básica y documenta cómo reproducirlo."
+      ],
+      "demuestra": "Perfil de sistemas y DevOps, muy pedido y con menos competencia en junior."
+    },
+    {
+      "id": "web-portfolio",
+      "titulo": "Portfolio web con React",
+      "resumen": "Tu web personal con tus proyectos, CV descargable y enlaces, hecha con React y publicada gratis.",
+      "area": "Desarrollo",
+      "nivel": "Básico",
+      "horas": 8,
+      "tecnologias": ["react", "javascript", "typescript", "html", "css", "git"],
+      "aprendes": ["react", "typescript"],
+      "pasos": [
+        "Crea el proyecto con Vite y TypeScript.",
+        "Una sección por proyecto con capturas y enlace al repositorio.",
+        "Diseño adaptado a móvil y modo oscuro.",
+        "Publícalo en GitHub Pages con un workflow."
+      ],
+      "demuestra": "Frontend moderno y una carta de presentación permanente para tus candidaturas."
+    },
+    {
+      "id": "seguridad-ctf",
+      "titulo": "Laboratorio de seguridad y análisis de tráfico",
+      "resumen": "Monta un pequeño laboratorio con máquinas virtuales, captura y analiza tráfico con Wireshark y documenta ataques y defensas básicos.",
+      "area": "Sistemas",
+      "nivel": "Básico-intermedio",
+      "horas": 10,
+      "tecnologias": ["linux", "wireshark", "bash", "docker"],
+      "aprendes": ["wireshark", "bash"],
+      "pasos": [
+        "Monta 2-3 máquinas virtuales o contenedores en red.",
+        "Captura tráfico HTTP, DNS y SSH y explica cada protocolo.",
+        "Resuelve retos tipo CTF y escribe un informe de cada uno.",
+        "Publica los informes como write-ups en el repositorio."
+      ],
+      "demuestra": "Interés real por ciberseguridad, útil para empresas como INCIBE en León."
+    }
+  ]
+}

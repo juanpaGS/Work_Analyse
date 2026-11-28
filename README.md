@@ -14,12 +14,27 @@ Asistente personal de búsqueda de prácticas y empleo junior.
 
 ## La app
 
-Interfaz instalable en el móvil, con todo guardado en tu dispositivo:
+Instalable en el móvil (Safari → Compartir → «Añadir a pantalla de inicio»). Cinco secciones:
 
-- **Filtros**: dónde (León / remoto), tipo (prácticas / junior), área, encaje mínimo, sin avisos, con remuneración y orden.
-- **Ofertas que casi encajan**: se pueden mostrar, con el motivo por el que no cumplen el filtro estricto (presencial fuera de León, piden experiencia, sin nivel junior, otro idioma).
-- **Mi perfil**: tecnologías que dominas, editables. Puedes pegar el texto de tu CV y se detectan en tu navegador, sin enviarlo a ningún sitio.
-- **Qué te falta**: en cada oferta, qué tecnologías ya dominas y cuáles no, y un resumen de las más pedidas que aún no tienes.
+| Sección | Qué hace |
+|---|---|
+| **Hoy** | Plan del día: la mejor oferta para preparar, ofertas nuevas, seguimientos pendientes, siguiente proyecto y progreso semanal de solicitudes. |
+| **Ofertas** | Ofertas puntuadas con filtros (dónde, tipo, área, encaje, avisos, remuneración), las que casi encajan con su motivo, y qué tecnologías dominas o te faltan en cada una. |
+| **Kit de candidatura** | Por oferta: tus datos listos para copiar campo a campo, carta de presentación generada con tus proyectos más relevantes (español o inglés, editable), respuestas a preguntas típicas e instrucciones para Claude o ChatGPT ya rellenas. |
+| **Candidaturas** | Seguimiento por fases (guardada, solicitada, entrevista, oferta, rechazada), notas, historial, mensaje de seguimiento a los 7 días y candidaturas añadidas a mano desde otras webs. |
+| **Crecer** | Lo más pedido que aún no tienes; guía para publicar en GitHub los proyectos que ya hiciste; proyectos nuevos ordenados según tus ofertas; cursos gratuitos y búsquedas preparadas en otros portales. |
+| **Yo** | Datos de contacto (solo en el dispositivo), tecnologías que dominas (o detectadas pegando el CV), asistente con IA, mejoras para LinkedIn, README de perfil de GitHub y copia de seguridad. |
+
+Privacidad: el teléfono, el correo, las candidaturas y las notas se guardan solo en el dispositivo (`localStorage`) y nunca se suben al repositorio. Exporta una copia desde «Yo» de vez en cuando.
+
+Datos editables en `docs/data/`: `perfil.json` (perfil público usado en cartas y respuestas), `proyectos.json` y `recursos.json`.
+
+## Avisos en el móvil (opcional)
+
+1. Instala la app **ntfy** en el móvil y suscríbete a un tema con un nombre difícil de adivinar (por ejemplo `work-analyse-` seguido de letras al azar).
+2. En GitHub: Settings → Secrets and variables → Actions → New repository secret, nombre `NTFY_TOPIC`, valor ese tema.
+
+Cada mañana, si hay ofertas nuevas, llega un aviso con las mejores. Sin el secreto, no se envía nada.
 
 ## Prueba rápida en tu PC
 

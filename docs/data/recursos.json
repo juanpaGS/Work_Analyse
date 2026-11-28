@@ -1,0 +1,35 @@
+{
+  "_nota": "Recursos gratuitos de aprendizaje. Cada uno indica las tecnologías que trabaja: la app los recomienda según lo que te falta para las ofertas que ves.",
+  "recursos": [
+    {"titulo": "Curso de LLM de Hugging Face", "url": "https://huggingface.co/learn/llm-course", "tipo": "Curso", "gratis": true, "tecnologias": ["llm", "nlp", "pytorch"], "por_que": "Modelos de lenguaje de principio a fin, con práctica."},
+    {"titulo": "Curso de agentes de Hugging Face", "url": "https://huggingface.co/learn/agents-course", "tipo": "Curso", "gratis": true, "tecnologias": ["llm", "rag"], "por_que": "Agentes con herramientas, justo tu línea de trabajo."},
+    {"titulo": "Documentación de la API de Claude", "url": "https://platform.claude.com/docs", "tipo": "Documentación", "gratis": true, "tecnologias": ["llm", "rag"], "por_que": "Tool use, RAG y agentes con la API de Claude."},
+    {"titulo": "Documentación de Claude Code", "url": "https://code.claude.com/docs/en/overview", "tipo": "Documentación", "gratis": true, "tecnologias": ["git", "ci/cd"], "por_que": "Para sacar partido a Claude Code en tus proyectos."},
+    {"titulo": "Machine Learning Crash Course (Google)", "url": "https://developers.google.com/machine-learning/crash-course", "tipo": "Curso", "gratis": true, "tecnologias": ["machine learning", "deep learning"], "por_que": "Repaso práctico y rápido de los fundamentos."},
+    {"titulo": "Practical Deep Learning (fast.ai)", "url": "https://course.fast.ai/", "tipo": "Curso", "gratis": true, "tecnologias": ["deep learning", "pytorch", "computer vision"], "por_que": "Enfoque práctico: entrenar y desplegar modelos reales."},
+    {"titulo": "Tutoriales de PyTorch", "url": "https://pytorch.org/tutorials/", "tipo": "Tutorial", "gratis": true, "tecnologias": ["pytorch", "deep learning", "computer vision"], "por_que": "Lo oficial para dar el salto desde tus redes hechas a mano."},
+    {"titulo": "Tutorial de scikit-learn", "url": "https://scikit-learn.org/stable/tutorial/index.html", "tipo": "Tutorial", "gratis": true, "tecnologias": ["scikit-learn", "machine learning"], "por_que": "Para comparar tus algoritmos con los de la librería."},
+    {"titulo": "Kaggle Learn", "url": "https://www.kaggle.com/learn", "tipo": "Cursos cortos", "gratis": true, "tecnologias": ["pandas", "machine learning", "sql", "python"], "por_que": "Micro-cursos de pandas, SQL y ML con certificado gratuito."},
+    {"titulo": "Tutorial oficial de FastAPI", "url": "https://fastapi.tiangolo.com/tutorial/", "tipo": "Tutorial", "gratis": true, "tecnologias": ["fastapi", "rest api", "python"], "por_que": "El framework de APIs en Python más pedido."},
+    {"titulo": "Docker: primeros pasos", "url": "https://docs.docker.com/get-started/", "tipo": "Tutorial", "gratis": true, "tecnologias": ["docker", "kubernetes"], "por_que": "Consolidar lo que ya usaste en el grado."},
+    {"titulo": "freeCodeCamp", "url": "https://www.freecodecamp.org/learn", "tipo": "Cursos", "gratis": true, "tecnologias": ["javascript", "react", "html", "css", "python", "sql"], "por_que": "Certificaciones gratuitas de desarrollo web y Python."},
+    {"titulo": "SQLBolt", "url": "https://sqlbolt.com/", "tipo": "Ejercicios", "gratis": true, "tecnologias": ["sql", "postgresql", "mysql"], "por_que": "Práctica interactiva de SQL para entrevistas técnicas."},
+    {"titulo": "Learn Git Branching", "url": "https://learngitbranching.js.org/", "tipo": "Ejercicios", "gratis": true, "tecnologias": ["git"], "por_que": "Git visual: ramas, rebase y merge."},
+    {"titulo": "Documentación de GitHub Actions", "url": "https://docs.github.com/en/actions", "tipo": "Documentación", "gratis": true, "tecnologias": ["github actions", "ci/cd"], "por_que": "Añadir tests y despliegue automático a tus repositorios."},
+    {"titulo": "roadmap.sh", "url": "https://roadmap.sh/", "tipo": "Guías", "gratis": true, "tecnologias": ["devops", "aws", "kubernetes", "terraform", "react", "typescript"], "por_que": "Rutas de aprendizaje por perfil (backend, IA, DevOps)."},
+    {"titulo": "OverTheWire: Bandit", "url": "https://overthewire.org/wargames/bandit/", "tipo": "Retos", "gratis": true, "tecnologias": ["linux", "bash"], "por_que": "Retos de Linux y seguridad desde cero."},
+    {"titulo": "TryHackMe", "url": "https://tryhackme.com/", "tipo": "Laboratorios", "gratis": true, "tecnologias": ["linux", "wireshark", "bash"], "por_que": "Ciberseguridad práctica; parte gratuita."},
+    {"titulo": "EF SET: test de inglés gratuito", "url": "https://www.efset.org/", "tipo": "Certificado", "gratis": true, "tecnologias": [], "siempre": true, "por_que": "Te da un nivel MCER gratis en 50 minutos para poner en el CV mientras no tengas un título oficial."},
+    {"titulo": "GitHub Student Developer Pack", "url": "https://education.github.com/pack", "tipo": "Herramientas", "gratis": true, "tecnologias": [], "siempre": true, "por_que": "Herramientas y créditos gratis por ser estudiante (GitHub Pro, Copilot, cursos)."}
+  ],
+  "buscar_en": [
+    {"titulo": "LinkedIn: prácticas en León", "url": "https://www.linkedin.com/jobs/search/?keywords=pr%C3%A1cticas%20inform%C3%A1tica&location=Le%C3%B3n%2C%20Castilla%20y%20Le%C3%B3n%2C%20Espa%C3%B1a"},
+    {"titulo": "LinkedIn: prácticas en remoto (España)", "url": "https://www.linkedin.com/jobs/search/?keywords=pr%C3%A1cticas%20inform%C3%A1tica&location=Espa%C3%B1a&f_WT=2"},
+    {"titulo": "Indeed: prácticas de informática en León", "url": "https://es.indeed.com/jobs?q=pr%C3%A1cticas+inform%C3%A1tica&l=Le%C3%B3n"},
+    {"titulo": "InfoJobs: prácticas de informática", "url": "https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=practicas%20informatica"},
+    {"titulo": "Tecnoempleo: prácticas", "url": "https://www.tecnoempleo.com/ofertas-trabajo/?te=practicas"},
+    {"titulo": "FGULEM (prácticas de la Universidad de León)", "url": "https://www.fgulem.es/"},
+    {"titulo": "INCIBE (León)", "url": "https://www.incibe.es/"},
+    {"titulo": "Empléate (portal público de empleo)", "url": "https://www.empleate.gob.es/"}
+  ]
+}
