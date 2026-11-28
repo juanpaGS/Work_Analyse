@@ -444,8 +444,8 @@ def main() -> int:
                 if p and (p["id"] not in resultado or p["puntos"] > resultado[p["id"]]["puntos"]):
                     resultado[p["id"]] = p
             estado[nombre] = n
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
-            estado[nombre] = f"error: {e}"
+        except Exception as e:  # una fuente rota nunca debe tumbar la búsqueda
+            estado[nombre] = f"error: {type(e).__name__}"
             print(f"  ! {nombre}: {e}", file=sys.stderr)
         leidas += n
         print(f"  {nombre}: {n} leídas")
