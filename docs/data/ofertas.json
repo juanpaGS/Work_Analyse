@@ -1,21 +1,21 @@
 {
- "generado": "2026-11-28T17:06:37+00:00",
- "leidas": 5062,
- "nuevas": 0,
+ "generado": "2026-11-28T20:37:02+00:00",
+ "leidas": 5071,
+ "nuevas": 1,
  "fuentes": {
   "adzuna": 263,
   "lever": 31,
   "remotive": 48,
   "jobicy": 150,
-  "arbeitnow": 13,
+  "arbeitnow": 16,
   "himalayas": 20,
-  "greenhouse": 4537
+  "greenhouse": 4543
  },
  "descartes": {
   "presencial fuera de León": 284,
-  "no es junior ni prácticas": 143,
+  "no es junior ni prácticas": 144,
   "pide años de experiencia": 17,
-  "exige otro idioma": 6
+  "exige otro idioma": 7
  },
  "tecnologias_conocidas": [
   "python",
@@ -283,39 +283,6 @@
    "zona": "remoto",
    "tecnologias": [
     "bash",
-    "git",
-    "linux",
-    "python",
-    "rust"
-   ],
-   "id": "ab869af56b40",
-   "titulo": "Junior Linux Kernel Engineer - Ubuntu",
-   "empresa": "Canonical",
-   "ubicacion": "Anywhere",
-   "url": "https://jobicy.com/jobs/149520-junior-linux-kernel-engineer-ubuntu",
-   "fuente": "Jobicy",
-   "fecha": "2026-11-26",
-   "area": "Sistemas",
-   "nivel": "Junior",
-   "espana": false,
-   "puntos": 56,
-   "motivos": [
-    "junior",
-    "remoto Europa/global",
-    "encaja: python, linux, git, bash"
-   ],
-   "avisos": [
-    "dirigida a recién titulados (tú terminas en 2027)"
-   ],
-   "a_favor": [],
-   "resumen": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [
-    "bash",
     "c++",
     "javascript",
     "linux",
@@ -343,6 +310,39 @@
    "a_favor": [],
    "resumen": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. ",
    "vista_desde": "2026-11-24"
+  },
+  {
+   "descartada": null,
+   "zona": "remoto",
+   "tecnologias": [
+    "bash",
+    "git",
+    "linux",
+    "python",
+    "rust"
+   ],
+   "id": "2c483fdf20c0",
+   "titulo": "Junior Linux Kernel Engineer - Ubuntu",
+   "empresa": "Canonical",
+   "ubicacion": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/5370815",
+   "fuente": "Greenhouse",
+   "fecha": "2024-02-25",
+   "area": "Sistemas",
+   "nivel": "Junior",
+   "espana": false,
+   "puntos": 56,
+   "motivos": [
+    "junior",
+    "remoto Europa/global",
+    "encaja: python, linux, git, bash"
+   ],
+   "avisos": [
+    "dirigida a recién titulados (tú terminas en 2027)"
+   ],
+   "a_favor": [],
+   "resumen": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+   "vista_desde": "2026-11-28"
   },
   {
    "descartada": null,
@@ -2288,6 +2288,28 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "exige otro idioma (polish)",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "1a58628868e9",
+   "titulo": "Tech Support Agent Cloud Solutions (Italian, Polish, Czech, Hungar or Spanish)",
+   "empresa": "AetherCore",
+   "ubicacion": "Spain",
+   "url": "https://himalayas.app/companies/aethercore/jobs/tech-support-agent-cloud-solutions-italian-polish-czech-hungar-or-spanish?utm_source=api",
+   "fuente": "Himalayas",
+   "fecha": "2026-11-28",
+   "area": "Sistemas",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 37,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-11-28"
+  },
+  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -2428,6 +2450,31 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "94ea69943638",
+   "titulo": "Developer Advocate",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/164670-developer-advocate-3",
+   "fuente": "Jobicy",
+   "fecha": "2026-11-28",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 35,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: agents"
+   ],
+   "avisos": [],
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-11-28"
   },
   {
    "descartada": "no es junior ni prácticas",
