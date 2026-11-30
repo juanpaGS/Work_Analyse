@@ -35,7 +35,7 @@ let R = {recursos: [], buscar_en: []};                        // recursos
 let OF = new Map();                                           // id -> oferta
 
 const DEF = {zona: {leon: true, remoto: true}, nivel: {"Prácticas": true, "Junior": true, "Otros": true}, area: [], min: 0,
-             sinAvisos: false, pagada: false, casi: {presencial: false, experiencia: false, nojunior: false, idioma: false},
+             sinAvisos: false, pagada: false, casi: {titulacion: false, presencial: false, experiencia: false, nojunior: false, idioma: false},
              orden: "encaje", tec: null, objetivo: 5};
 let A = (() => {
   const g = leer("ajustes", {}), a = {};
@@ -56,11 +56,11 @@ const EST_TXT = Object.fromEntries(ESTADOS);
 const ZONAS = [["leon", "León"], ["remoto", "Remoto"]];
 const NIVELES = [["Prácticas", "Prácticas"], ["Junior", "Junior"], ["Otros", "Otros"]];
 const AREAS = ["IA", "Datos", "Desarrollo", "Sistemas", "TI general"];
-const CASI = [["presencial", "Presencial fuera de León"], ["experiencia", "Piden experiencia"], ["nojunior", "Sin nivel junior"], ["idioma", "Otro idioma"]];
+const CASI = [["titulacion", "Piden titulación"], ["presencial", "Presencial fuera de León"], ["experiencia", "Piden experiencia"], ["nojunior", "Sin nivel junior"], ["idioma", "Otro idioma"]];
 const ZONA_TXT = {leon: "León", remoto: "Remoto", otra: "Otra ciudad"};
 
 const misTec = () => new Set(A.tec ?? D.mis_tecnologias);
-const casiKey = o => !o.descartada ? null : /^presencial/.test(o.descartada) ? "presencial" : /^pide/.test(o.descartada) ? "experiencia" : /^no es junior/.test(o.descartada) ? "nojunior" : "idioma";
+const casiKey = o => !o.descartada ? null : /^presencial/.test(o.descartada) ? "presencial" : /^pide titulación|^dirigida a recién/.test(o.descartada) ? "titulacion" : /^pide/.test(o.descartada) ? "experiencia" : /^no es junior/.test(o.descartada) ? "nojunior" : "idioma";
 const nivelKey = o => (o.nivel === "Prácticas" || o.nivel === "Junior") ? o.nivel : "Otros";
 const estadoDe = id => C[id]?.estado || null;
 const esNueva = o => !o.descartada && (vistasPrevias ? !vistasPrevias.includes(o.id) : o.vista_desde === (D.generado || "").slice(0, 10));
@@ -284,9 +284,11 @@ function tarjetaOferta(o) {
     <ul class="req">${(o.a_favor || []).map(x => `<li class="ok">${esc(x)}</li>`).join("")}${(o.avisos || []).map(x => `<li class="ojo">${esc(x)}</li>`).join("")}</ul>
     ${t.n ? `<div class="tec">Pide ${plural(t.n, "tecnología")} · ya dominas ${t.have.length}
       <div class="fila">${t.have.map(x => `<span class="tag ok">${esc(x)}</span>`).join("")}${t.falta.map(x => `<span class="tag falta">${esc(x)}</span>`).join("")}</div></div>` : ""}
+    ${o.fuente === "Adzuna" ? `<div class="casi-aviso">Esta oferta viene de Adzuna, que a veces redirige a portales que cobran por solicitar. <b>Nunca pagues por solicitar</b>: si te lo piden, busca el puesto en la web de la empresa.${o.destino ? ` Destino: ${esc(o.destino)}.` : ""}</div>` : ""}
     <div class="acciones">
       <button class="btn pri" data-accion="kit" data-id="${o.id}">Preparar solicitud</button>
       <a class="btn" href="${esc(o.url)}" target="_blank" rel="noopener">Ver oferta</a>
+      ${o.fuente === "Adzuna" ? `<a class="btn" href="https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(o.titulo + " " + o.empresa)}&location=Espa%C3%B1a" target="_blank" rel="noopener">Buscar en LinkedIn</a>` : ""}
       <button class="btn" data-accion="estado" data-e="guardada" data-id="${o.id}" aria-pressed="${e === "guardada"}">Guardar</button>
       <button class="btn" data-accion="estado" data-e="descartada" data-id="${o.id}">Descartar</button>
     </div>

@@ -214,7 +214,11 @@
     "mongodb",
     "ebury",
     "bitpanda",
-    "mirakl"
+    "mirakl",
+    "feverup",
+    "grafanalabs",
+    "monzo",
+    "jfrog"
   ],
   "puntuacion_minima": 35,
   "max_ofertas": 200,
@@ -255,7 +259,8 @@
     "desarrollo"
   ],
   "tablones_lever": [
-    "jobandtalent"
+    "jobandtalent",
+    "veepee"
   ],
   "fuentes_desactivadas": [],
   "_fuentes_desactivadas": "Nombres de fuentes a apagar, p. ej. [\"adzuna\"]. El programa funciona sin ninguna en concreto."
