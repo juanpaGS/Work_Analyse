@@ -139,30 +139,43 @@ def fuente_greenhouse():
 
 
 def fuente_adzuna():
-    """Ofertas de España (API gratuita de Adzuna). Necesita ADZUNA_APP_ID y ADZUNA_APP_KEY."""
+    """Ofertas de España (API gratuita de Adzuna). Necesita ADZUNA_APP_ID y ADZUNA_APP_KEY.
+    Pide la categoría de informática con varias búsquedas y páginas (≈30 llamadas al día)."""
     app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
     if not (app_id and app_key):
         print("  adzuna: sin claves (ADZUNA_APP_ID / ADZUNA_APP_KEY), se omite")
         return
-    consultas = [("prácticas informática", ""), ("prácticas programador", ""), ("becario informática", ""),
-                 ("prácticas inteligencia artificial", ""), ("junior desarrollador", ""),
-                 ("junior python", ""), ("prácticas", "León"), ("junior informática", "León")]
-    for que, donde in consultas:
-        params = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "what": que,
-                  "sort_by": "date", "max_days_old": 30, "content-type": "application/json"}
-        if donde:
-            params.update(where=donde, distance=60)
-        datos = descargar("https://api.adzuna.com/v1/api/jobs/es/search/1?" + urllib.parse.urlencode(params))
-        for j in datos.get("results", []):
-            lugar = (j.get("location") or {}).get("display_name") or ""
-            # El enlace de Adzuna lleva tu app_id en utm_source: se quita para no publicarlo
-            partes = urllib.parse.urlsplit(j["redirect_url"])
-            consulta = [(k, v) for k, v in urllib.parse.parse_qsl(partes.query) if k != "utm_source"]
-            enlace = urllib.parse.urlunsplit(partes._replace(query=urllib.parse.urlencode(consulta)))
-            yield oferta("Adzuna", j["title"], (j.get("company") or {}).get("display_name") or "",
-                         f"{lugar}, España", enlace, j.get("created"),
-                         j.get("description"), [], False)
-        time.sleep(1)
+    TI = "it-jobs"
+    consultas = [  # (palabras, categoría, ciudad, páginas)
+        ("prácticas", TI, "", 4), ("becario", TI, "", 2), ("junior", TI, "", 4), ("trainee", TI, "", 1),
+        ("prácticas remoto", TI, "", 2), ("junior remoto", TI, "", 2), ("junior python", "", "", 2),
+        ("prácticas inteligencia artificial", "", "", 1), ("", TI, "León", 2), ("prácticas", "", "León", 2),
+        ("junior", "", "León", 1),
+    ]
+    for que, cat, donde, paginas in consultas:
+        for pagina in range(1, paginas + 1):
+            params = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "sort_by": "date",
+                      "max_days_old": 21, "content-type": "application/json"}
+            if que: params["what"] = que
+            if cat: params["category"] = cat
+            if donde: params.update(where=donde, distance=60)
+            try:
+                datos = descargar(f"https://api.adzuna.com/v1/api/jobs/es/search/{pagina}?" + urllib.parse.urlencode(params))
+            except (urllib.error.URLError, TimeoutError, ValueError) as e:
+                print(f"  ! adzuna '{que or cat}' p{pagina}: {e}", file=sys.stderr)
+                break
+            resultados = datos.get("results", [])
+            for j in resultados:
+                lugar = (j.get("location") or {}).get("display_name") or ""
+                # El enlace de Adzuna lleva tu app_id en utm_source: se quita para no publicarlo
+                partes = urllib.parse.urlsplit(j["redirect_url"])
+                consulta = [(k, v) for k, v in urllib.parse.parse_qsl(partes.query) if k != "utm_source"]
+                enlace = urllib.parse.urlunsplit(partes._replace(query=urllib.parse.urlencode(consulta)))
+                yield oferta("Adzuna", j["title"], (j.get("company") or {}).get("display_name") or "",
+                             f"{lugar}, España", enlace, j.get("created"), j.get("description"), [], False)
+            time.sleep(2.5)  # el plan gratuito admite ~25 llamadas por minuto
+            if len(resultados) < 50:
+                break
 
 
 def fuente_lever():
@@ -205,6 +218,7 @@ RE_POSGRADO = re.compile(r"\bph\.?d\b|doctorate|doctorado|master'?s degree|\bm\.
 RE_CERT = re.compile(r"certifi(?:ed|cation|cations|cado|cados|caci[oó]n|caciones)|\bcissp\b|\bccna\b|\bitil\b")
 RE_YA_TITULADO = re.compile(r"recent graduates?|graduated|have completed (?:a|your)|reci[eé]n (?:titulad|graduad|licenciad)")
 RE_REMOTO = re.compile(r"remot|teletrabaj|work from home|trabajo desde casa|home[- ]?office|fully remote")
+RE_REMOTO_FUERTE = re.compile(r"100 ?% ?(?:remot|teletrabaj)|totalmente remot|fully remote|full[- ]remote|remote[- ]first|puesto remoto|trabajo remoto|modalidad remota|remote (?:position|role|job)|teletrabajo (?:total|completo)|work from home|trabajo desde casa")
 RE_HIBRIDO = re.compile(r"h[ií]brid|hybrid|presencial|on-?site|in[- ]office")
 RE_TODO_REMOTO = re.compile(r"100 ?% ?(?:remot|teletrabaj)|fully remote|totalmente remot|full[- ]remote")
 RE_PAGADA = re.compile(r"remunerad[ao]s?|bolsa de ayuda|ayuda al estudio|paid intern|stipend|retribu[ií]d[ao]|retribuci[oó]n")
@@ -279,6 +293,33 @@ def tecnologias_de(texto: str) -> list[str]:
     return sorted(vistas)
 
 
+# --------------------------------------------------------- comprobar enlaces
+PORTALES_DE_PAGO = ("jobleads.",)
+
+
+def clasificar_destino(url_final: str, estado: int) -> str:
+    """'pago' si cae en un portal que cobra por solicitar, 'roto' si ya no existe, 'ok' en otro caso."""
+    host = urllib.parse.urlsplit(url_final).netloc.lower()
+    if any(h in host for h in PORTALES_DE_PAGO):
+        return "pago"
+    if estado in (404, 410):
+        return "roto"
+    return "ok"
+
+
+def comprobar_enlace(url: str):
+    """Sigue las redirecciones de un enlace de Adzuna. Devuelve (clase, host_final).
+    Si no se puede comprobar (bloqueos, errores de red) devuelve ('desconocido', '') y la oferta se conserva."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Work_Analyse/1.0)"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return clasificar_destino(r.geturl(), r.status), urllib.parse.urlsplit(r.geturl()).netloc.lower()
+    except urllib.error.HTTPError as e:
+        return clasificar_destino(e.geturl() or url, e.code), urllib.parse.urlsplit(e.geturl() or url).netloc.lower()
+    except Exception:
+        return "desconocido", ""
+
+
 # ---------------------------------------------------------------- puntuación
 def puntuar(o: dict, previo: bool = False) -> dict | None:
     """Devuelve la oferta con puntuación y motivos, o None si se descarta."""
@@ -311,7 +352,10 @@ def puntuar(o: dict, previo: bool = False) -> dict | None:
         motivos.append("León")
     elif en_espana:
         contexto = lugar + " " + titulo + " " + cuerpo[:1500]
-        es_remoto = (RE_REMOTO.search(contexto) or o["remoto"]) and (
+        # Remoto solo si lo dice el título o el lugar, o una frase clara: un "(remote)" suelto en
+        # una descripción recortada (Adzuna mezcla a veces textos de otros anuncios) no basta.
+        dice_remoto = RE_REMOTO.search(lugar + " " + titulo) or RE_REMOTO_FUERTE.search(cuerpo[:1500]) or o["remoto"]
+        es_remoto = dice_remoto and (
             not RE_HIBRIDO.search(lugar + " " + titulo + " " + cuerpo[:600]) or RE_TODO_REMOTO.search(contexto))
         if not es_remoto:
             zona = "otra"
@@ -364,6 +408,9 @@ def puntuar(o: dict, previo: bool = False) -> dict | None:
         descarte = descarte or "no es junior ni prácticas"
     if sin_region:
         avisos.append("remoto sin región: comprueba que admite candidatos desde España")
+    if nivel != "Prácticas" and any(a.startswith(("pide titulación terminada", "dirigida a recién titulados")) for a in avisos):
+        DESCARTES["pide titulación terminada"] = DESCARTES.get("pide titulación terminada", 0) + 1
+        descarte = descarte or "pide titulación terminada"
     puntos += 10 * len(a_favor) - 7 * len(avisos)
 
     # Habilidades
@@ -467,6 +514,19 @@ def main() -> int:
     normales.sort(key=lambda o: -o["puntos"])
     casi.sort(key=lambda o: -o["puntos"])
     normales = normales[: PERFIL["max_ofertas"]]
+    verificadas = []
+    for o in normales:
+        if o["fuente"] == "Adzuna":
+            clase, host = comprobar_enlace(o["url"])
+            if clase in ("pago", "roto"):
+                clave = "enlace a portal de pago (JobLeads)" if clase == "pago" else "enlace roto"
+                DESCARTES[clave] = DESCARTES.get(clave, 0) + 1
+                continue
+            if host and "adzuna" not in host:
+                o["destino"] = host
+            time.sleep(0.5)
+        verificadas.append(o)
+    normales = verificadas
     casi = casi[: PERFIL.get("max_casi_validas", 150)]
     for o in casi:
         o.pop("resumen", None)  # ahorra tamaño; son ofertas que solo se muestran si el usuario lo pide
