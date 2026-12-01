@@ -10,7 +10,7 @@ Asistente personal de búsqueda de prácticas y empleo junior.
 | `agente/buscar.py` | Descarga ofertas de fuentes públicas (Remotive, Jobicy, Arbeitnow, Himalayas y tablones Greenhouse de empresas), las puntúa contra el perfil y escribe `docs/data/ofertas.json`. Solo librería estándar de Python. |
 | `docs/` | App web instalable (PWA) que muestra las ofertas, con filtros y seguimiento (guardada / solicitada / descartada, guardado en el propio dispositivo). |
 | `.github/workflows/buscar.yml` | Ejecuta el buscador cada día y guarda los resultados. Solo se activa cuando está en la rama `main`. |
-| `cv/` | Ignorado por git (contiene datos personales). |
+| `privado/` | Ignorado por git: CV, claves y notas personales. Solo existe en tu ordenador. |
 
 ## La app
 

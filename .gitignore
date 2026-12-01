@@ -1,3 +1,6 @@
+privado/
 cv/
 __pycache__/
 .env
+*.pdf
+*.zip
