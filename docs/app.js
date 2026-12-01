@@ -343,10 +343,10 @@ function abrirKit(id, en) {
       ${campoCopiable(k ? "Phone" : "Teléfono", Y.telefono, "Añádelo en Yo → Mis datos")}
       ${campoCopiable("LinkedIn", P.linkedin)}
       ${campoCopiable("GitHub", P.github)}
-      ${campoCopiable(k ? "University" : "Universidad", k ? "University of León (Spain)" : P.universidad)}
+      ${campoCopiable(k ? "University" : "Universidad", k ? (P.universidad_en || P.universidad) : P.universidad)}
       ${campoCopiable(k ? "Degree" : "Titulación", k ? P.titulacion_en : P.titulacion)}
       ${campoCopiable(k ? "Expected graduation" : "Fin de estudios", P.fin_estudios)}
-      ${campoCopiable(k ? "City" : "Ciudad", k ? "León, Spain" : "León")}
+      ${campoCopiable(k ? "City" : "Ciudad", k ? (P.ciudad_en || P.ciudad) : P.ciudad)}
     </div>
     <p class="ayuda">Adjunta tu CV: ${k ? `la versión en inglés, <b>${esc(nombreCV())}_EN.pdf</b>` : `<b>${esc(nombreCV())}.pdf</b>`}.</p>
     <h3>2 · Carta de presentación</h3>

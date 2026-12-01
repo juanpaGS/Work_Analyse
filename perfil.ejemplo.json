@@ -2,6 +2,7 @@
   "_nota": "Plantilla de ejemplo. Tu perfil real va en el secreto PERFIL_JSON de GitHub (o en privado/perfil_busqueda.json si ejecutas en local). Ver README.",
   "objetivo": "Prácticas o empleo junior en tecnología",
   "ciudad": "Madrid",
+  "fin_estudios": "2027",
   "habilidades": {
     "python": 3,
     "javascript": 2,

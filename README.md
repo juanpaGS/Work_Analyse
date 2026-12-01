@@ -7,9 +7,9 @@ Asistente personal de búsqueda de prácticas y empleo junior.
 | Ruta | Qué hace |
 |---|---|
 | `perfil.ejemplo.json` | Plantilla del perfil de búsqueda: habilidades, áreas, niveles y ubicaciones con sus pesos. Tu versión real no está en el repositorio (ver «Tu perfil es privado»). |
-| `agente/buscar.py` | Descarga ofertas de fuentes públicas (Remotive, Jobicy, Arbeitnow, Himalayas y tablones Greenhouse de empresas), las puntúa contra el perfil y escribe `docs/data/ofertas.json`. Solo librería estándar de Python. |
+| `agente/buscar.py` | Descarga ofertas de fuentes públicas (Adzuna con clave opcional; sin clave: Remotive, Jobicy, Arbeitnow, Himalayas y tablones Greenhouse y Lever de empresas), las puntúa contra el perfil y escribe `docs/data/ofertas.json`. Solo librería estándar de Python. |
 | `docs/` | App web instalable (PWA) que muestra las ofertas, con filtros y seguimiento (guardada / solicitada / descartada, guardado en el propio dispositivo). |
-| `.github/workflows/buscar.yml` | Ejecuta el buscador cada día y guarda los resultados. Solo se activa cuando está en la rama `main`. |
+| `.github/workflows/buscar.yml` | Ejecuta el buscador cada día y guarda los resultados. Solo se activa en la rama `main` y si existe el secreto `PERFIL_JSON`. |
 | `privado/` | Ignorado por git: CV, claves y notas personales. Solo existe en tu ordenador. |
 
 ## La app

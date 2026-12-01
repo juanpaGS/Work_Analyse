@@ -47,6 +47,7 @@ def cargar_perfil():
 
 
 PERFIL, ORIGEN_PERFIL = cargar_perfil()
+FIN_TXT = f" (tú terminas en {PERFIL['fin_estudios']})" if PERFIL.get("fin_estudios") else ""
 SALIDA = RAIZ / "docs" / "data" / "ofertas.json"
 UA = "Work_Analyse/1.0 (buscador personal de empleo)"
 
@@ -269,9 +270,9 @@ def requisitos(titulo: str, cuerpo: str, es_practicas: bool, es_adzuna: bool = F
     if RE_POSGRADO.search(texto):
         avisos.append("menciona máster o doctorado")
     if RE_YA_TITULADO.search(cuerpo) and not es_practicas:
-        avisos.append("dirigida a recién titulados (tú terminas en 2027)")
+        avisos.append("dirigida a recién titulados" + FIN_TXT)
     elif RE_TITULO.search(cuerpo) and not estudiante and not es_practicas:
-        avisos.append("pide titulación terminada (tú terminas en 2027)")
+        avisos.append("pide titulación terminada" + FIN_TXT)
     if RE_CERT.search(cuerpo):
         avisos.append("menciona certificaciones")
     return None, avisos, a_favor
