@@ -45,6 +45,7 @@ let A = (() => {
 const guardarAjustes = () => grabar("ajustes", A);
 let C = leer("cands", {});        // candidaturas: id -> {estado, historial:[{e,f}], notas, o:{...}}
 let Y = leer("datos", {email: "", telefono: ""});
+let MP = leer("miperfil", null);   // tu perfil real: solo en este dispositivo, nunca en GitHub
 let PE = leer("proyectos", {});   // id -> {estado, f}
 let CARTAS = leer("cartas", {});  // id -> texto editado
 const vistasPrevias = leer("vistas", null);
@@ -59,7 +60,7 @@ const AREAS = ["IA", "Datos", "Desarrollo", "Sistemas", "TI general"];
 const CASI = [["titulacion", "Piden titulación"], ["presencial", "Presencial fuera de León"], ["experiencia", "Piden experiencia"], ["nojunior", "Sin nivel junior"], ["idioma", "Otro idioma"]];
 const ZONA_TXT = {leon: "León", remoto: "Remoto", otra: "Otra ciudad"};
 
-const misTec = () => new Set(A.tec ?? D.mis_tecnologias);
+const misTec = () => new Set(A.tec ?? MP?.mis_tecnologias ?? D.mis_tecnologias);
 const casiKey = o => !o.descartada ? null : /^presencial/.test(o.descartada) ? "presencial" : /^pide titulación|^dirigida a recién/.test(o.descartada) ? "titulacion" : /^pide/.test(o.descartada) ? "experiencia" : /^no es junior/.test(o.descartada) ? "nojunior" : "idioma";
 const nivelKey = o => (o.nivel === "Prácticas" || o.nivel === "Junior") ? o.nivel : "Otros";
 const estadoDe = id => C[id]?.estado || null;
@@ -223,6 +224,7 @@ function pintaHoy() {
   const activas = Object.values(C).filter(c => ["solicitada", "entrevista"].includes(c.estado)).length;
   const objetivo = new Date(P.fecha_objetivo || "2026-12-15"), faltan = Math.ceil((objetivo - Date.now()) / 86400000);
   const tareas = [];
+  if (!MP) tareas.push(["Carga tu perfil", "Ahora ves un perfil de ejemplo: las cartas y respuestas no hablan de ti hasta que cargues el tuyo.", `<button class="btn pri peq" data-ir="yo">Cargar mi perfil</button>`]);
   if (!Y.email || !Y.telefono) tareas.push(["Completa tus datos de contacto", "Así el kit de candidatura te deja copiarlos en cada formulario en un toque.", `<button class="btn pri peq" data-ir="yo">Ir a Mis datos</button>`]);
   const top = mejoresOfertas(1)[0];
   if (top) tareas.push([`Prepara la candidatura a «${top.titulo}»`, `${top.empresa} · encaje ${top.puntos}. El kit te da la carta, las respuestas y tus datos listos para copiar.`, `<button class="btn pri peq" data-accion="kit" data-id="${top.id}">Preparar solicitud</button>`]);
@@ -346,7 +348,7 @@ function abrirKit(id, en) {
       ${campoCopiable(k ? "Expected graduation" : "Fin de estudios", P.fin_estudios)}
       ${campoCopiable(k ? "City" : "Ciudad", k ? "León, Spain" : "León")}
     </div>
-    <p class="ayuda">Adjunta tu CV: ${k ? "la versión en inglés, <b>CV_Juan_Pablo_Gonzales_Soldevilla_EN.pdf</b>" : "<b>CV_Juan_Pablo_Gonzales_Soldevilla.pdf</b>"}.</p>
+    <p class="ayuda">Adjunta tu CV: ${k ? `la versión en inglés, <b>${esc(nombreCV())}_EN.pdf</b>` : `<b>${esc(nombreCV())}.pdf</b>`}.</p>
     <h3>2 · Carta de presentación</h3>
     <p class="ayuda">Generada con tus proyectos más relevantes para esta oferta. <b>Completa lo que está entre corchetes</b>: es lo que la hace personal. Tus cambios se guardan.</p>
     <textarea id="kit-carta" rows="14" aria-label="Carta de presentación">${esc(texto)}</textarea>
@@ -507,8 +509,18 @@ function promptsGenerales() {
 function pintaYo() {
   PROMPTS.gen = promptsGenerales();
   const mine = [...misTec()].sort(), L = P.linkedin_mejoras || {};
+  const tarjetaPerfil = MP
+    ? `<p class="ayuda">Perfil cargado: <b>${esc(MP.perfil?.nombre || "sin nombre")}</b>${MP.cargado ? " · " + esc(fechaCorta(MP.cargado)) : ""}. Vive solo en este dispositivo.</p>
+       <div class="acciones"><button class="btn peligro" data-accion="perfil-quitar">Quitar mi perfil</button></div>`
+    : `<p class="ayuda">Ahora ves un <b>perfil de ejemplo</b>. Carga tu archivo <code>mi_perfil.json</code> (lo tienes en tu carpeta privada). Se guarda solo en este dispositivo y no se sube a internet.</p>
+       <div class="acciones"><label class="btn pri" for="perfil-archivo">Elegir archivo</label><input type="file" id="perfil-archivo" accept="application/json,.json" hidden></div>
+       <details class="mini"><summary>O pegar su contenido</summary>
+         <textarea id="perfil-texto" aria-label="Contenido de mi_perfil.json" placeholder="Pega aquí el contenido de mi_perfil.json"></textarea>
+         <div class="acciones"><button class="btn peq" data-accion="perfil-pegar">Cargar</button></div></details>`;
   $("v-yo").innerHTML = `
-    <h2 class="sec" style="margin-top:4px">Mis datos</h2>
+    <h2 class="sec" style="margin-top:4px">Mi perfil</h2>
+    <div class="card">${tarjetaPerfil}</div>
+    <h2 class="sec">Mis datos</h2>
     <p class="ayuda">Se guardan solo en este móvil y se usan para rellenar cartas y formularios. Nunca se suben a internet.</p>
     <div class="card">
       <label class="campo"><span>Email</span><input type="email" id="y-email" value="${esc(Y.email)}" autocomplete="email" inputmode="email"></label>
@@ -609,6 +621,8 @@ function accion(a, d, b) {
       grabar("cands", C); $("dlg").close(); filtroCand = "activas"; toast("Candidatura añadida"); return irA("candidaturas");
     }
     case "proy-estado": { PE[d.id] = {estado: d.e, f: new Date().toISOString()}; grabar("proyectos", PE); if (d.e === "hecho") toast("¡Hecho! Añádelo a tu CV y a LinkedIn"); return pintar(); }
+    case "perfil-pegar": return cargaPerfil($("perfil-texto").value);
+    case "perfil-quitar": if (!confirm("¿Quitar tu perfil de este dispositivo? Volverás a ver el perfil de ejemplo.")) return; MP = null; try { localStorage.removeItem("miperfil"); } catch (e) {} toast("Perfil quitado"); return location.reload();
     case "tec-add": return anadeTec();
     case "tec-reset": A.tec = null; guardarAjustes(); pintar(); toast("Perfil original restaurado"); return;
     case "cv-detectar": {
@@ -618,12 +632,22 @@ function accion(a, d, b) {
       return;
     }
     case "exportar": {
-      const datos = {version: 1, exportado: new Date().toISOString(), ajustes: A, cands: C, datos: Y, proyectos: PE, cartas: CARTAS};
+      const datos = {version: 1, exportado: new Date().toISOString(), ajustes: A, cands: C, datos: Y, proyectos: PE, cartas: CARTAS, miperfil: MP};
       const url = URL.createObjectURL(new Blob([JSON.stringify(datos, null, 1)], {type: "application/json"}));
       const a = document.createElement("a"); a.href = url; a.download = `work-analyse-copia-${hoyISO()}.json`; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 2000); toast("Copia exportada"); return;
     }
   }
+}
+// Nombre de archivo del CV a partir del nombre del perfil: «CV_Nombre_Apellido»
+const nombreCV = () => "CV_" + String(P.nombre || "Tu_Nombre").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().replace(/\s+/g, "_");
+function cargaPerfil(txt) {
+  try {
+    const d = JSON.parse(txt);
+    if (!d || typeof d !== "object" || !d.perfil || typeof d.perfil.nombre !== "string") throw new Error("formato");
+    MP = {perfil: d.perfil, publicar: Array.isArray(d.publicar) ? d.publicar : [], mis_tecnologias: Array.isArray(d.mis_tecnologias) ? d.mis_tecnologias : [], cargado: new Date().toISOString()};
+    grabar("miperfil", MP); toast("Perfil cargado"); location.reload();
+  } catch (e) { toast("Ese archivo no es un perfil válido"); }
 }
 function anadeTec() {
   const v = $("tec-nueva").value.trim().toLowerCase(); if (!v) return;
@@ -643,14 +667,15 @@ document.addEventListener("change", e => {
   const t = e.target;
   if (t.id === "orden") { A.orden = t.value; guardarAjustes(); return pintaLista(); }
   if (t.dataset.cambiaEstado) { setEstado(t.dataset.cambiaEstado, t.value); toast(`Ahora: ${EST_TXT[t.value].toLowerCase()}`); return pintar(); }
+  if (t.id === "perfil-archivo" && t.files[0]) return t.files[0].text().then(cargaPerfil).catch(() => toast("No pude leer el archivo"));
   if (t.id === "importar" && t.files[0]) {
     t.files[0].text().then(txt => {
       const d = JSON.parse(txt);
       if (!d || d.version !== 1) throw new Error("formato");
       if (!confirm("Esto sustituirá tus candidaturas, notas y ajustes de este dispositivo por los de la copia. ¿Continuar?")) return;
-      A = Object.assign(JSON.parse(JSON.stringify(DEF)), d.ajustes); C = d.cands || {}; Y = d.datos || {}; PE = d.proyectos || {}; CARTAS = d.cartas || {};
+      A = Object.assign(JSON.parse(JSON.stringify(DEF)), d.ajustes); C = d.cands || {}; Y = d.datos || {}; PE = d.proyectos || {}; CARTAS = d.cartas || {}; if (d.miperfil) { MP = d.miperfil; grabar("miperfil", MP); }
       guardarAjustes(); grabar("cands", C); grabar("datos", Y); grabar("proyectos", PE); grabar("cartas", CARTAS);
-      toast("Copia importada"); pintar();
+      toast("Copia importada"); d.miperfil ? location.reload() : pintar();
     }).catch(() => toast("Ese archivo no es una copia válida"));
   }
 });
@@ -659,7 +684,7 @@ document.addEventListener("change", e => {
 const cargar = (url, def) => fetch(url, {cache: "no-store"}).then(r => r.ok ? r.json() : def).catch(() => def);
 Promise.all([cargar("data/ofertas.json", null), cargar("data/perfil.json", P), cargar("data/proyectos.json", PR), cargar("data/recursos.json", R)])
   .then(([of, perfil, proy, rec]) => {
-    P = perfil; PR = proy; R = rec;
+    P = MP?.perfil ?? perfil; PR = {publicar: MP?.publicar ?? proy.publicar ?? [], nuevos: proy.nuevos ?? []}; R = rec;
     if (of) {
       D = Object.assign({tecnologias_conocidas: [], alias: {}, mis_tecnologias: []}, of);
       D.ofertas = (D.ofertas || []).map(o => Object.assign({tecnologias: [], avisos: [], a_favor: [], motivos: [], zona: "remoto", descartada: null}, o));

@@ -6,7 +6,7 @@ Asistente personal de búsqueda de prácticas y empleo junior.
 
 | Ruta | Qué hace |
 |---|---|
-| `perfil.json` | Tu perfil: habilidades, áreas, niveles y ubicaciones con sus pesos. Edítalo para cambiar qué ofertas se seleccionan. |
+| `perfil.ejemplo.json` | Plantilla del perfil de búsqueda: habilidades, áreas, niveles y ubicaciones con sus pesos. Tu versión real no está en el repositorio (ver «Tu perfil es privado»). |
 | `agente/buscar.py` | Descarga ofertas de fuentes públicas (Remotive, Jobicy, Arbeitnow, Himalayas y tablones Greenhouse de empresas), las puntúa contra el perfil y escribe `docs/data/ofertas.json`. Solo librería estándar de Python. |
 | `docs/` | App web instalable (PWA) que muestra las ofertas, con filtros y seguimiento (guardada / solicitada / descartada, guardado en el propio dispositivo). |
 | `.github/workflows/buscar.yml` | Ejecuta el buscador cada día y guarda los resultados. Solo se activa cuando está en la rama `main`. |
@@ -27,7 +27,20 @@ Instalable en el móvil (Safari → Compartir → «Añadir a pantalla de inicio
 
 Privacidad: el teléfono, el correo, las candidaturas y las notas se guardan solo en el dispositivo (`localStorage`) y nunca se suben al repositorio. Exporta una copia desde «Yo» de vez en cuando.
 
-Datos editables en `docs/data/`: `perfil.json` (perfil público usado en cartas y respuestas), `proyectos.json` y `recursos.json`.
+Datos públicos en `docs/data/`: `perfil.json` (solo un perfil de ejemplo), `proyectos.json` (ideas de proyectos nuevos) y `recursos.json`.
+
+## Tu perfil es privado
+
+El repositorio y la web son públicos, así que tu perfil no va en ellos. Hay dos archivos, que viven en tu carpeta `privado/` (ignorada por git):
+
+| Archivo | Para qué | Dónde se usa |
+|---|---|---|
+| `privado/mi_perfil.json` | Tus datos para cartas, respuestas, proyectos a publicar y tecnologías | Se carga **una vez** en el móvil: pestaña Yo → Mi perfil. Se guarda solo en el dispositivo. |
+| `privado/perfil_busqueda.json` | Qué ofertas buscar y cómo puntuarlas | Copia todo su contenido en el secreto `PERFIL_JSON` (Settings → Secrets and variables → Actions). |
+
+Sin el secreto `PERFIL_JSON`, el workflow diario **no busca** (lo avisa en el registro) para no mezclar resultados con la plantilla. En local, el buscador usa `privado/perfil_busqueda.json` si existe, y si no la plantilla.
+
+La copia de seguridad de «Yo» incluye tu perfil cargado. Ojo: lo que ya se subió antes sigue en el historial de git; solo desaparece de la versión actual.
 
 ## Avisos en el móvil (opcional)
 
@@ -62,12 +75,12 @@ Opciones: `--sin FUENTE` (repetible), `--solo FUENTE`, `--salida ARCHIVO` (no to
 
 Ninguna fuente es imprescindible: cada una es opcional y, si falla o no hay clave, el buscador sigue con las demás.
 
-- **Sin clave** (siempre activas): Remotive, Jobicy, Arbeitnow, Himalayas y tablones de empresas en Greenhouse y Lever. Para añadir empresas, edita `tablones_greenhouse` / `tablones_lever` en `perfil.json`.
+- **Sin clave** (siempre activas): Remotive, Jobicy, Arbeitnow, Himalayas y tablones de empresas en Greenhouse y Lever. Para añadir empresas, edita `tablones_greenhouse` / `tablones_lever` en tu perfil de búsqueda.
 - **Con clave** (opcional, recomendada): Adzuna, con los secretos `ADZUNA_APP_ID` y `ADZUNA_APP_KEY` del repositorio. Sin ellos se omite. Se puede apagar a mano con `"fuentes_desactivadas": ["adzuna"]`.
 
 ## Ubicación
 
-Solo León o remoto. Las ofertas presenciales en otras ciudades se descartan; para verlas, pon `"acepta_otras_ciudades": true` en `perfil.json`.
+Solo León o remoto. Las ofertas presenciales en otras ciudades se descartan; para verlas, pon `"acepta_otras_ciudades": true` en tu perfil de búsqueda.
 
 ## Límites actuales
 

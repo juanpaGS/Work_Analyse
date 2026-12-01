@@ -1,117 +1,49 @@
 {
-  "_nota": "Perfil público: lo usa la app para cartas, respuestas y recomendaciones. NO pongas aquí teléfono, correo ni DNI: esos datos se guardan solo en tu móvil (pestaña Yo → Mis datos).",
-  "nombre": "Juan Pablo Gonzales Soldevilla",
-  "nombre_corto": "Juan Pablo",
-  "titular": "Estudiante de 4.º de Ingeniería Informática · IA aplicada y backend",
-  "titular_en": "Final-year Computer Engineering student · Applied AI and backend",
-  "ciudad": "León",
-  "universidad": "Universidad de León",
+  "_nota": "Perfil de EJEMPLO que se ve si aún no has cargado el tuyo. Tu perfil real se carga en la app (Yo → Mi perfil) y nunca se sube a GitHub. Plantilla completa en privado/mi_perfil.json.",
+  "nombre": "Tu Nombre",
+  "nombre_corto": "Tú",
+  "titular": "Estudiante de Ingeniería Informática · tu especialidad",
+  "titular_en": "Computer Engineering student · your focus",
+  "ciudad": "Tu ciudad",
+  "universidad": "Tu universidad",
   "titulacion": "Grado en Ingeniería Informática",
   "titulacion_en": "BSc in Computer Engineering",
   "curso": "4.º",
   "fin_estudios": "2027",
-  "linkedin": "https://www.linkedin.com/in/juan-pablo-gonzales-soldevilla-2b6a56300",
-  "github": "https://github.com/juanpaGS",
-  "github_usuario": "juanpaGS",
-  "idiomas": "Español nativo; inglés medio-alto (sin certificación oficial)",
-  "idiomas_en": "Spanish (native); English (upper-intermediate, no official certificate)",
-  "disponibilidad": "Inmediata, desde diciembre de 2026, con jornada compatible con clases y exámenes. Puedo firmar convenio de prácticas con la Universidad de León.",
-  "disponibilidad_en": "Available immediately from December 2026, with hours compatible with my classes and exams. I can sign an internship agreement through the University of León.",
-  "objetivo": "Prácticas (con convenio) o primer empleo junior en IA, datos, desarrollo o sistemas, en León o en remoto.",
-  "fecha_objetivo": "2026-12-15",
-  "resumen": "Estudiante de último curso de Ingeniería Informática en la Universidad de León. He desarrollado backend con Node.js y MongoDB, bases de datos SQL, entornos con Docker y algoritmos de aprendizaje automático implementados desde cero, y ahora construyo aplicaciones con modelos de lenguaje y agentes de IA.",
-  "resumen_en": "Final-year Computer Engineering student at the University of León. I have built backends with Node.js and MongoDB, SQL databases, Docker environments and machine learning algorithms from scratch, and I am now building applications with language models and AI agents.",
+  "linkedin": "https://www.linkedin.com/in/tu-usuario",
+  "github": "https://github.com/tu-usuario",
+  "github_usuario": "tu-usuario",
+  "idiomas": "Español nativo; inglés (indica tu nivel)",
+  "idiomas_en": "Spanish (native); English (state your level)",
+  "disponibilidad": "Indica desde cuándo y con qué horario.",
+  "disponibilidad_en": "State when you can start and your hours.",
+  "objetivo": "Prácticas o primer empleo junior en el área que te interese.",
+  "fecha_objetivo": "2027-01-15",
+  "resumen": "Carga tu perfil en Yo → Mi perfil para que las cartas y respuestas hablen de ti.",
+  "resumen_en": "Load your profile in Me → My profile so letters and answers are about you.",
   "fortalezas": [
-    "Base sólida en Linux, que uso desde hace varios años",
-    "Backend con autenticación JWT y control de roles, hecho en equipo",
-    "Algoritmos de ML implementados desde cero, no solo usando librerías",
-    "Uso diario de herramientas de IA (Claude, LLM y agentes) para programar y automatizar"
+    "Añade aquí tus puntos fuertes"
   ],
   "proyectos": [
     {
-      "id": "voluntariado",
-      "nombre": "Plataforma de gestión de voluntariado",
-      "nombre_en": "Volunteering management platform",
-      "descripcion": "Backend en equipo con Node.js, Express y MongoDB: inscripciones, solicitudes, estados, historial, asistencias y valoraciones, con autenticación JWT y autorización por roles.",
-      "descripcion_en": "Team backend built with Node.js, Express and MongoDB: sign-ups, requests, statuses, history, attendance and ratings, with JWT authentication and role-based authorization.",
-      "tecnologias": ["node.js", "express.js", "mongodb", "jwt", "rest api", "javascript", "git"],
-      "repo_sugerido": "volunteer-platform-backend"
-    },
-    {
-      "id": "ml-desde-cero",
-      "nombre": "Algoritmos de aprendizaje automático desde cero",
-      "nombre_en": "Machine learning algorithms from scratch",
-      "descripcion": "Implementación propia de redes neuronales, clustering K-means y árboles de decisión ID3 para el procesamiento y análisis de datos.",
-      "descripcion_en": "My own implementations of neural networks, K-means clustering and ID3 decision trees for data processing and analysis.",
-      "tecnologias": ["python", "machine learning", "deep learning", "numpy"],
-      "repo_sugerido": "ml-from-scratch"
-    },
-    {
-      "id": "asesor-deportivo",
-      "nombre": "Asesor deportivo con agentes de IA",
-      "nombre_en": "AI-agent fitness advisor",
-      "descripcion": "Asistente (en desarrollo) que recomienda ejercicios según objetivo, nivel y recursos, con respuestas basadas en fuentes científicas citadas.",
-      "descripcion_en": "Assistant (in progress) that recommends exercises by goal, level and available equipment, answering from cited scientific sources.",
-      "tecnologias": ["llm", "rag", "python"],
-      "repo_sugerido": "ai-fitness-advisor"
-    },
-    {
-      "id": "bd-tienda",
-      "nombre": "Base de datos de una tienda de moda",
-      "nombre_en": "Fashion retail database",
-      "descripcion": "Diseño e implementación de una base de datos relacional completa para la gestión de una tienda, basada en el modelo de Zara.",
-      "descripcion_en": "Design and implementation of a complete relational database to run a fashion store, modelled on Zara.",
-      "tecnologias": ["sql", "mysql", "oracle"],
-      "repo_sugerido": "fashion-store-database"
-    },
-    {
-      "id": "paralelo",
-      "nombre": "Programación paralela con OpenMP y OpenCL",
-      "nombre_en": "Parallel programming with OpenMP and OpenCL",
-      "descripcion": "Programas paralelos: conversión de imágenes a escala de grises, cálculo de π y otras operaciones, comparando rendimiento.",
-      "descripcion_en": "Parallel programs: image-to-grayscale conversion, computing π and other operations, comparing performance.",
-      "tecnologias": ["c++", "openmp", "opencl"],
-      "repo_sugerido": "parallel-computing-openmp-opencl"
-    },
-    {
-      "id": "contenedores",
-      "nombre": "Sistemas distribuidos con contenedores",
-      "nombre_en": "Distributed systems with containers",
-      "descripcion": "Entornos con varios servicios y balanceo de carga en Docker Compose; verificación de estado y comunicación entre contenedores.",
-      "descripcion_en": "Multi-service environments with load balancing on Docker Compose; health checks and inter-container communication.",
-      "tecnologias": ["docker", "linux", "bash"],
-      "repo_sugerido": "docker-compose-load-balancing"
-    },
-    {
-      "id": "gestion-dinero",
-      "nombre": "Aplicación de gestión de dinero",
-      "nombre_en": "Personal finance app",
-      "descripcion": "Desarrollo del software principal de una aplicación de gestión de dinero dentro de un equipo.",
-      "descripcion_en": "Developed the core software of a money-management application as part of a team.",
-      "tecnologias": ["java"],
-      "repo_sugerido": "money-manager-app"
-    },
-    {
-      "id": "work-analyse",
-      "nombre": "Work Analyse: buscador de empleo personal",
-      "nombre_en": "Work Analyse: personal job-search assistant",
-      "descripcion": "App web instalable (PWA) y agente en Python que cada día revisa miles de ofertas de fuentes públicas, las puntúa contra mi perfil, filtra por requisitos y publica los resultados con GitHub Actions.",
-      "descripcion_en": "Installable web app (PWA) and Python agent that reviews thousands of job posts from public sources every day, scores them against my profile, filters by requirements and publishes the results with GitHub Actions.",
-      "tecnologias": ["python", "javascript", "html", "css", "github actions", "rest api", "git"],
-      "repo_sugerido": "Work_Analyse",
-      "publicado": true
+      "id": "ejemplo",
+      "nombre": "Proyecto de ejemplo",
+      "nombre_en": "Sample project",
+      "descripcion": "Describe un proyecto tuyo en una frase.",
+      "descripcion_en": "Describe one of your projects in a sentence.",
+      "tecnologias": [
+        "python",
+        "git"
+      ],
+      "repo_sugerido": "mi-proyecto"
     }
   ],
   "linkedin_mejoras": {
-    "titular": "Estudiante de Ingeniería Informática (ULE) | IA aplicada, LLM y agentes | Python · Node.js · SQL · Docker | Buscando prácticas",
-    "acerca_de": "Estudiante de último curso de Ingeniería Informática en la Universidad de León. Me interesa la IA aplicada: construyo aplicaciones con modelos de lenguaje y agentes, y he implementado desde cero redes neuronales, K-means y árboles de decisión.\n\nEn el grado he desarrollado backend con Node.js, Express y MongoDB (autenticación JWT y roles), bases de datos SQL en MySQL y Oracle, entornos con Docker y programación paralela con OpenMP y OpenCL. Uso Linux a diario desde hace años.\n\nAhora mismo desarrollo Work Analyse, un agente que revisa cada día miles de ofertas de empleo y las filtra según mi perfil (github.com/juanpaGS/Work_Analyse).\n\nBusco prácticas con convenio o un primer puesto junior en IA, datos o desarrollo, en León o en remoto, compatible con mis clases.",
+    "titular": "Tu titular de LinkedIn",
+    "acerca_de": "Tu texto «Acerca de».",
     "consejos": [
-      "Activa «Open to work» solo para reclutadores, con «Prácticas» y «Jornada parcial» marcados, y León + remoto como ubicación.",
-      "Añade en «Destacados» el enlace a tu GitHub y a la app Work Analyse.",
-      "Pon cada proyecto del CV en la sección «Proyectos», con su enlace al repositorio cuando lo publiques.",
-      "Añade las aptitudes con las que te encuentran: Python, SQL, Node.js, Docker, Linux, Machine Learning, LLM.",
-      "Publica una vez por cada proyecto que subas a GitHub: qué hace, qué aprendiste y el enlace."
+      "Carga tu perfil para ver consejos hechos a tu medida."
     ]
   },
-  "github_readme_perfil": "# Hola, soy Juan Pablo 👋\n\nEstudiante de último curso de **Ingeniería Informática** en la Universidad de León. Me interesa la **IA aplicada**: modelos de lenguaje, agentes y machine learning.\n\n- 🔭 Ahora: [Work Analyse](https://github.com/juanpaGS/Work_Analyse), un agente que filtra ofertas de empleo según mi perfil.\n- 🌱 Aprendiendo: desarrollo de aplicaciones móviles y despliegue de modelos.\n- 💼 Busco prácticas o un primer puesto junior en IA, datos o desarrollo (León o remoto).\n\n**Tecnologías:** Python · JavaScript · Java · C/C++ · SQL (MySQL, Oracle) · Node.js · Express · MongoDB · Docker · Linux · scikit-learn · OpenMP/OpenCL\n\n📫 [LinkedIn](https://www.linkedin.com/in/juan-pablo-gonzales-soldevilla-2b6a56300)\n"
+  "github_readme_perfil": "# Hola 👋\n\nCarga tu perfil para generar el README de tu perfil de GitHub."
 }
