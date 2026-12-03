@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Buscador de ofertas: descarga de fuentes públicas, puntúa contra perfil.json
+"""Buscador de ofertas: descarga de fuentes públicas, puntúa contra tu perfil de búsqueda
 y escribe docs/data/ofertas.json (lo que lee la app web).
 
 Solo usa la librería estándar. Uso:  python3 agente/buscar.py
@@ -34,7 +34,20 @@ def cargar_env():
 
 
 cargar_env()
-PERFIL = json.loads((RAIZ / "perfil.json").read_text(encoding="utf-8"))
+def cargar_perfil():
+    """Perfil de búsqueda, por orden: secreto/variable PERFIL_JSON, privado/perfil_busqueda.json
+    (tu copia local, no se sube a GitHub) y, si no hay nada, la plantilla de ejemplo."""
+    crudo = os.environ.get("PERFIL_JSON", "").strip()
+    if crudo:
+        return json.loads(crudo), "PERFIL_JSON"
+    for ruta in (RAIZ / "privado" / "perfil_busqueda.json", RAIZ / "perfil.ejemplo.json"):
+        if ruta.exists():
+            return json.loads(ruta.read_text(encoding="utf-8")), str(ruta.relative_to(RAIZ))
+    sys.exit("No encuentro ningún perfil de búsqueda (ver README).")
+
+
+PERFIL, ORIGEN_PERFIL = cargar_perfil()
+FIN_TXT = f" (tú terminas en {PERFIL['fin_estudios']})" if PERFIL.get("fin_estudios") else ""
 SALIDA = RAIZ / "docs" / "data" / "ofertas.json"
 UA = "Work_Analyse/1.0 (buscador personal de empleo)"
 
@@ -257,9 +270,9 @@ def requisitos(titulo: str, cuerpo: str, es_practicas: bool, es_adzuna: bool = F
     if RE_POSGRADO.search(texto):
         avisos.append("menciona máster o doctorado")
     if RE_YA_TITULADO.search(cuerpo) and not es_practicas:
-        avisos.append("dirigida a recién titulados (tú terminas en 2027)")
+        avisos.append("dirigida a recién titulados" + FIN_TXT)
     elif RE_TITULO.search(cuerpo) and not estudiante and not es_practicas:
-        avisos.append("pide titulación terminada (tú terminas en 2027)")
+        avisos.append("pide titulación terminada" + FIN_TXT)
     if RE_CERT.search(cuerpo):
         avisos.append("menciona certificaciones")
     return None, avisos, a_favor
@@ -453,7 +466,7 @@ def estado_fuentes() -> list[tuple[str, str]]:
         n = f.__name__.removeprefix("fuente_")
         falta = [v for v in REQUIERE_CLAVE.get(n, ()) if not os.environ.get(v)]
         if n in PERFIL.get("fuentes_desactivadas", []):
-            filas.append((n, "apagada en perfil.json"))
+            filas.append((n, "apagada en el perfil"))
         elif falta:
             filas.append((n, "sin claves (opcional): " + ", ".join(falta)))
         else:
@@ -462,12 +475,13 @@ def estado_fuentes() -> list[tuple[str, str]]:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Busca ofertas y las puntúa contra perfil.json")
+    ap = argparse.ArgumentParser(description="Busca ofertas y las puntúa contra tu perfil de búsqueda")
     ap.add_argument("--fuentes", action="store_true", help="muestra las fuentes y su estado, y sale")
     ap.add_argument("--sin", action="append", default=[], metavar="FUENTE", help="no usar esta fuente (repetible), p. ej. --sin adzuna")
     ap.add_argument("--solo", action="append", default=[], metavar="FUENTE", help="usar únicamente estas fuentes")
     ap.add_argument("--salida", default=str(SALIDA), help="archivo de resultados (por defecto docs/data/ofertas.json)")
     args = ap.parse_args()
+    print(f"Perfil de búsqueda: {ORIGEN_PERFIL}", file=sys.stderr)
     if args.fuentes:
         for n, e in estado_fuentes():
             print(f"{n:11} {e}")
@@ -532,14 +546,12 @@ def main() -> int:
         o.pop("resumen", None)  # ahorra tamaño; son ofertas que solo se muestran si el usuario lo pide
     ofertas = normales + casi
     nuevas = sum(1 for o in normales if o["id"] not in anteriores)
-    PERFIL_A_TEC = {"rest": "rest api", "express": "express.js", "node": "node.js", "agents": "llm", "agentes": "llm"}
-    mis_tec = sorted({PERFIL_A_TEC.get(k, ALIAS.get(k, k)) for k in PERFIL["habilidades"]} & set(TECNOLOGIAS))
 
     salida.parent.mkdir(parents=True, exist_ok=True)
     salida.write_text(json.dumps({
         "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "leidas": leidas, "nuevas": nuevas, "fuentes": estado, "descartes": DESCARTES,
-        "tecnologias_conocidas": TECNOLOGIAS, "alias": ALIAS, "mis_tecnologias": mis_tec,
+        "tecnologias_conocidas": TECNOLOGIAS, "alias": ALIAS, "mis_tecnologias": [],
         "ofertas": ofertas,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print("  descartadas por requisitos:", DESCARTES)

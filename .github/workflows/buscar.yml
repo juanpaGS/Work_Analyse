@@ -11,20 +11,31 @@ permissions:
 jobs:
   buscar:
     runs-on: ubuntu-latest
+    env:
+      PERFIL_JSON: ${{ secrets.PERFIL_JSON }}
     steps:
+      - name: Falta el secreto PERFIL_JSON
+        if: env.PERFIL_JSON == ''
+        run: |
+          echo "::warning::No hay secreto PERFIL_JSON: no se busca para no mezclar resultados con la plantilla de ejemplo. Créalo en Settings → Secrets and variables → Actions (ver README)."
       - uses: actions/checkout@v4
+        if: env.PERFIL_JSON != ''
       - uses: actions/setup-python@v5
+        if: env.PERFIL_JSON != ''
         with:
           python-version: "3.12"
       - run: python agente/buscar.py
+        if: env.PERFIL_JSON != ''
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
       - name: Avisar de ofertas nuevas (opcional, con el secreto NTFY_TOPIC)
+        if: env.PERFIL_JSON != ''
         run: python agente/avisar.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: Guardar resultados
+        if: env.PERFIL_JSON != ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

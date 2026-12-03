@@ -1,40 +1,19 @@
 {
-  "_nota": "Perfil que usa el buscador para puntuar ofertas. Sin datos de contacto: este archivo puede acabar siendo público.",
-  "objetivo": "Prácticas (convenio Universidad de León) o empleo junior, preferencia IA; compatible con clases",
-  "ciudad": "León",
+  "_nota": "Plantilla de ejemplo. Tu perfil real va en el secreto PERFIL_JSON de GitHub (o en privado/perfil_busqueda.json si ejecutas en local). Ver README.",
+  "objetivo": "Prácticas o empleo junior en tecnología",
+  "ciudad": "Madrid",
+  "fin_estudios": "2027",
   "habilidades": {
     "python": 3,
     "javascript": 2,
     "java": 2,
-    "node": 3,
-    "node.js": 3,
-    "express": 2,
-    "mongodb": 2,
-    "docker": 2,
-    "linux": 2,
-    "git": 1,
-    "c++": 1,
     "sql": 2,
-    "rest": 1,
-    "api": 1,
-    "jwt": 1,
-    "llm": 3,
-    "agents": 3,
-    "agentes": 3,
-    "rag": 2,
-    "machine learning": 3,
-    "deep learning": 2,
-    "pytorch": 2,
-    "nlp": 2,
-    "mysql": 2,
-    "oracle": 1,
+    "docker": 2,
+    "git": 1,
+    "linux": 1,
     "html": 1,
     "css": 1,
-    "scikit-learn": 2,
-    "wireshark": 1,
-    "bash": 1,
-    "computer vision": 1,
-    "openmp": 1
+    "machine learning": 2
   },
   "areas": {
     "IA": [
@@ -167,8 +146,7 @@
   },
   "ubicacion": {
     "local": [
-      "león",
-      "leon"
+      "madrid"
     ],
     "espana": [
       "spain",
@@ -222,7 +200,7 @@
   ],
   "puntuacion_minima": 35,
   "max_ofertas": 200,
-  "_situacion": "Estudiante de 4.º (título en 2027), sin experiencia laboral en el sector ni certificaciones; idiomas: español e inglés. agente/buscar.py descarta o avisa de lo que no encaje.",
+  "_situacion": "Ejemplo: estudiante de último curso, sin experiencia laboral en el sector. Describe aquí tu caso; solo es una nota para ti.",
   "acepta_otras_ciudades": false,
   "_acepta_otras_ciudades": "false = solo León o remoto. Ponlo en true para ver también ofertas presenciales en Madrid, Barcelona, etc. (con menos puntos).",
   "areas_practicas_amplias": [
