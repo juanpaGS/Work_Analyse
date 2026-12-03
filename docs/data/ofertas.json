@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-02T02:42:52+00:00",
- "leidas": 6463,
- "nuevas": 0,
+ "generado": "2026-12-03T00:56:21+00:00",
+ "leidas": 6470,
+ "nuevas": 1,
  "fuentes": {
-  "adzuna": 708,
-  "lever": 111,
+  "adzuna": 688,
+  "lever": 112,
   "remotive": 48,
   "jobicy": 150,
-  "arbeitnow": 22,
+  "arbeitnow": 30,
   "himalayas": 20,
-  "greenhouse": 5404
+  "greenhouse": 5422
  },
  "descartes": {
-  "presencial fuera de León": 568,
-  "no es junior ni prácticas": 297,
-  "pide años de experiencia": 32,
-  "exige otro idioma": 10,
-  "pide titulación terminada": 48
+  "presencial fuera de León": 533,
+  "no es junior ni prácticas": 304,
+  "pide años de experiencia": 37,
+  "pide titulación terminada": 43,
+  "exige otro idioma": 16
  },
  "tecnologias_conocidas": [
   "python",
@@ -136,66 +136,8 @@
   "ci-cd": "ci/cd",
   "cicd": "ci/cd"
  },
- "mis_tecnologias": [
-  "bash",
-  "c++",
-  "computer vision",
-  "css",
-  "deep learning",
-  "docker",
-  "express.js",
-  "git",
-  "html",
-  "java",
-  "javascript",
-  "jwt",
-  "linux",
-  "llm",
-  "machine learning",
-  "mongodb",
-  "mysql",
-  "nlp",
-  "node.js",
-  "openmp",
-  "oracle",
-  "python",
-  "pytorch",
-  "rag",
-  "rest api",
-  "scikit-learn",
-  "sql",
-  "wireshark"
- ],
+ "mis_tecnologias": [],
  "ofertas": [
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [
-    "machine learning"
-   ],
-   "id": "9d192fc53555",
-   "titulo": "Hybrid Vehicle Noise Ml Engineer Intern",
-   "empresa": "Nissan Do Brasil Automoveis Ltda.",
-   "ubicacion": "Barcelona, Cataluña, España",
-   "url": "https://www.adzuna.es/details/5981696495?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-28",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 84,
-   "motivos": [
-    "prácticas",
-    "remoto desde España",
-    "encaja: machine learning"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "resumen": "Nuestro cliente, una empresa líder en inteligencia artificial y análisis de datos con sede en Barcelona, Cataluña , está en búsqueda de un Lead Data Scientist con experiencia en Machine Learning . Este puesto es totalmente remoto , permitiéndote colaborar con un equipo de talla m",
-   "vista_desde": "2026-11-30"
-  },
   {
    "descartada": null,
    "zona": "leon",
@@ -271,6 +213,32 @@
    "a_favor": [],
    "resumen": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": null,
+   "zona": "leon",
+   "tecnologias": [],
+   "id": "8b8f1b2f5b58",
+   "titulo": "Junior Tech Developer / Full-Stack & Data Junior",
+   "empresa": "Asociación De Empresarios De Vilalba",
+   "ubicacion": "Valladolid, Castilla y León, España",
+   "url": "https://www.adzuna.es/details/5986082802?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 70,
+   "motivos": [
+    "junior",
+    "León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "resumen": "Our client, a fast-growing SaaS company revolutionizing the education technology space, is seeking an experienced and innovative Lead Full Stack Developer to join their fully remote engineering team. This role is critical for architecting, developing, and deploying scalable web a",
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": null,
@@ -516,32 +484,6 @@
    "descartada": null,
    "zona": "remoto",
    "tecnologias": [],
-   "id": "0fd296b34102",
-   "titulo": "Junior Full-Stack Developer (M/F/D)",
-   "empresa": "T-Systems",
-   "ubicacion": "Reus, Tarragona, España",
-   "url": "https://www.adzuna.es/details/5979535431?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-26",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 60,
-   "motivos": [
-    "junior",
-    "remoto desde España"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "resumen": "Our client, a fast-growing SaaS company revolutionizing the education technology space, is seeking an experienced and innovative Lead Full Stack Developer to join their fully remote engineering team. This role is critical for architecting, developing, and deploying scalable web a",
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [],
    "id": "1890013c9554",
    "titulo": "Remote Junior Clinical Monitoring Analyst (SAS)",
    "empresa": "Experis España",
@@ -588,36 +530,6 @@
    ],
    "a_favor": [],
    "resumen": "BayWa r.e. España S.L.U. busca un Junior Performance Analyst para definir y automatizar la adquisición y análisis de datos de activos renovables. Trabajarás con SCADA y herramientas de Microsoft Power Platform para mejorar rendimiento, reducir tiempos de inactividad y optimizar c",
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "azure",
-    "gcp"
-   ],
-   "id": "3f55e46ec77b",
-   "titulo": "Remote Cloud Engineer (Junior) — Growth & Mentorship",
-   "empresa": "Concentrix Spain Business Process Outsourcing S.L.U.",
-   "ubicacion": "Las Palmas de Gran Canaria, Las Palmas, España",
-   "url": "https://www.adzuna.es/details/5973970897?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-21",
-   "area": "Sistemas",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 58,
-   "motivos": [
-    "junior",
-    "remoto desde España"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "resumen": "About the Role Our client, a rapidly growing tech innovator, is seeking a skilled Ingeniero de Seguridad en la Nube (Cloud Security Engineer) to enhance their cloud infrastructure security. Based in the picturesque city of Las Palmas de Gran Canaria , this role is central to prot",
    "vista_desde": "2026-11-30"
   },
   {
@@ -732,6 +644,35 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "llm",
+    "python",
+    "salesforce",
+    "sql"
+   ],
+   "id": "9ad283f369cc",
+   "titulo": "Intern AI & Management Consulting (Agentic Customer Journey)",
+   "empresa": "Celonis",
+   "ubicacion": "Madrid, Spain",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
+   "fuente": "Greenhouse",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 85,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León",
+    "encaja: python, sql, llm, agents"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -863,30 +804,40 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "pide 5+ años de experiencia",
-   "zona": "leon",
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
    "tecnologias": [
     "angular",
-    "node.js"
+    "devops",
+    "java",
+    "javascript",
+    "mongodb",
+    "mysql",
+    "node.js",
+    "postgresql",
+    "python",
+    "react"
    ],
-   "id": "0b6b132eee1d",
-   "titulo": "Angular Node.Js Developer (Remoto, 40-46K) - €40.000 - €46.000 Al Año",
-   "empresa": "Squad Technology Solutions",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5982569545?utm_medium=api",
+   "id": "032b4ac8bc92",
+   "titulo": "Desarrollador de Software — Innovación, Crecimiento y Teletrabajo",
+   "empresa": "Empresa Confidencial",
+   "ubicacion": "Santiago de Compostela, A Coruña, España",
+   "url": "https://www.adzuna.es/details/5986091977?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-11-29",
+   "fecha": "2026-12-02",
    "area": "Desarrollo",
-   "nivel": "Sin nivel",
+   "nivel": "Posible junior",
    "espana": true,
-   "puntos": 73,
+   "puntos": 72,
    "motivos": [
-    "León",
-    "encaja: node, node.js"
+    "remoto desde España",
+    "encaja: python, javascript, java, node, node.js"
    ],
-   "avisos": [],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
    "a_favor": [],
-   "vista_desde": "2026-11-30"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1115,6 +1066,37 @@
    "vista_desde": "2026-11-30"
   },
   {
+   "descartada": "pide 4+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "azure",
+    "ci/cd",
+    "etl",
+    "gcp",
+    "python",
+    "sql"
+   ],
+   "id": "56880a5fa0fa",
+   "titulo": "Remote Palantir Foundry Data Engineer - AIP Focus",
+   "empresa": "CGC",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5986082406?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Posible junior",
+   "espana": true,
+   "puntos": 59,
+   "motivos": [
+    "remoto desde España",
+    "encaja: python, sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
    "descartada": "pide 2+ años de experiencia",
    "zona": "remoto",
    "tecnologias": [
@@ -1124,13 +1106,13 @@
     "node.js",
     "python"
    ],
-   "id": "bc8b21d0a57e",
+   "id": "3e3b20c8d29e",
    "titulo": "Developer Advocate - Service Management EMEA",
    "empresa": "Datadog",
-   "ubicacion": "France, Remote; Spain, Remote; The Netherlands, Remote",
-   "url": "https://careers.datadoghq.com/detail/8161455/?gh_jid=8161455",
-   "fuente": "Greenhouse",
-   "fecha": "2026-09-14",
+   "ubicacion": "France, Netherlands, Spain",
+   "url": "https://jobicy.com/jobs/154340-developer-advocate-service-management-emea",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-02",
    "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": true,
@@ -1141,7 +1123,42 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "angular",
+    "aws",
+    "azure",
+    "devops",
+    "docker",
+    "java",
+    "javascript",
+    "kubernetes",
+    "node.js",
+    "python",
+    "react"
+   ],
+   "id": "d1b53fc82205",
+   "titulo": "Desarrollador/a de Software — Proyectos Innovadores y Flexible",
+   "empresa": "Empresa Confidencial",
+   "ubicacion": "Navalcarnero, Madrid, España",
+   "url": "https://www.adzuna.es/details/5986091964?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Posible junior",
+   "espana": true,
+   "puntos": 57,
+   "motivos": [
+    "presencial fuera de León",
+    "encaja: python, javascript, java, node, node.js"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1281,11 +1298,11 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
-   "id": "49de43756f29",
+   "id": "f213bfb6ace5",
    "titulo": "Beca - Automatización de Plataformas de Integración Eléctrico-Electrónicas",
    "empresa": "Renault Group España",
    "ubicacion": "Valladolid, España",
-   "url": "https://www.adzuna.es/details/5979834152?utm_medium=api",
+   "url": "https://www.adzuna.es/land/ad/5979834152?se=VJnfMrTu8RG46Kw5pmKlKA&utm_medium=api&v=CCD486BB89AE128E3E6D0F03468BDB8A33BC5AB8",
    "fuente": "Adzuna",
    "fecha": "2026-11-26",
    "area": "TI general",
@@ -1302,7 +1319,7 @@
    "a_favor": [
     "admite estudiantes o perfiles sin experiencia"
    ],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1338,81 +1355,6 @@
    "empresa": "Knowmad Mood",
    "ubicacion": "Las Rozas de Madrid, Madrid, España",
    "url": "https://www.adzuna.es/details/5972400460?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-20",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "c01cf4e98fdd",
-   "titulo": "PRÁCTICAS EN EMPRESA IA APLICADA AL ENTORNO PROFESIONAL",
-   "empresa": "Nett Digital School",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5972396350?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-20",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "4d82c124043f",
-   "titulo": "PRACTICAS EN IA GENERATIVA",
-   "empresa": "Nett Digital School",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5972394582?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-20",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "5208023ab65a",
-   "titulo": "Beca Digitalización, Ia Y Data | Madrid",
-   "empresa": "Enagas",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/5972383858?utm_medium=api",
    "fuente": "Adzuna",
    "fecha": "2026-11-20",
    "area": "IA",
@@ -1492,36 +1434,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-28"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "git",
-    "java",
-    "spring boot"
-   ],
-   "id": "193ff210895b",
-   "titulo": "Programador Java 100% remoto Madrid",
-   "empresa": "ICA",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5984521905?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Desarrollo",
-   "nivel": "Posible junior",
-   "espana": true,
-   "puntos": 54,
-   "motivos": [
-    "remoto desde España",
-    "encaja: java, git, rest"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1612,36 +1524,6 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [
-    "java",
-    "junit",
-    "spring boot"
-   ],
-   "id": "936f672deed8",
-   "titulo": "Java Microservices Engineer – Remote/Hybrid, Growth",
-   "empresa": "Ntt Data España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5965701588?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-14",
-   "area": "Desarrollo",
-   "nivel": "Posible junior",
-   "espana": true,
-   "puntos": 53,
-   "motivos": [
-    "León",
-    "encaja: java"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta",
-    "menciona certificaciones"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
    "descartada": "pide 2+ años de experiencia",
    "zona": "leon",
    "tecnologias": [
@@ -1700,13 +1582,13 @@
     "kubernetes",
     "python"
    ],
-   "id": "6535f887cb48",
+   "id": "2e0aff419689",
    "titulo": "Security Engineer - Penetration Tester",
    "empresa": "Ebury",
    "ubicacion": "León",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5039857101",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5056786101",
    "fuente": "Greenhouse",
-   "fecha": "2026-11-20",
+   "fecha": "2026-12-02",
    "area": "Sistemas",
    "nivel": "Sin nivel",
    "espana": true,
@@ -1717,35 +1599,38 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-03"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
    "tecnologias": [
+    "devops",
     "java",
-    "spring boot"
+    "spring boot",
+    "sql"
    ],
-   "id": "322769595424",
-   "titulo": "Remote Java Backend Engineer | Spring Boot & Microservices",
-   "empresa": "Knowmad Mood",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5984522107?utm_medium=api",
+   "id": "fd8d8b00a53f",
+   "titulo": "Junior Backend Engineer – Java/Spring (Hybrid)",
+   "empresa": "ING Hubs Romania",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5986088118?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "area": "Desarrollo",
-   "nivel": "Posible junior",
+   "nivel": "Junior",
    "espana": true,
    "puntos": 52,
    "motivos": [
-    "remoto desde España",
-    "encaja: java, rest"
+    "junior",
+    "presencial fuera de León",
+    "encaja: java, sql, rest"
    ],
    "avisos": [
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1884,6 +1769,83 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
+   "id": "1cd978a78f8a",
+   "titulo": "Becario/A Desarrollador Full Stack",
+   "empresa": "Gs Inima Environment",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5986086534?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 50,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "7a2cfd9a27ac",
+   "titulo": "Machine Learning Engineer",
+   "empresa": "RealAdvisor",
+   "ubicacion": "País Vasco, España, España",
+   "url": "https://www.adzuna.es/details/5986076241?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 50,
+   "motivos": [
+    "remoto desde España",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "8358f32b8930",
+   "titulo": "Embedded Software Engineer (Internship) Granada, Spain",
+   "empresa": "Safran - Navigation & Timing",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5986082996?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 50,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
    "id": "ff9e7fa1fad0",
    "titulo": "Software Development trainee",
    "empresa": "GTD, Ingeniería de Sistemas y de Software, S.A.",
@@ -2008,6 +1970,59 @@
    "vista_desde": "2026-11-30"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "leon",
+   "tecnologias": [],
+   "id": "0b89b316a5ca",
+   "titulo": "Ai Security Specialist",
+   "empresa": "Deel",
+   "ubicacion": "Valladolid, Castilla y León, España",
+   "url": "https://www.adzuna.es/details/5986088123?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 48,
+   "motivos": [
+    "León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "android",
+    "java"
+   ],
+   "id": "0113749d2912",
+   "titulo": "Junior Android Developer – IA en Carreteras (Bilbao)",
+   "empresa": "ASIMOB",
+   "ubicacion": "Bilbao, Vizcaya, España",
+   "url": "https://www.adzuna.es/details/5986074266?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 48,
+   "motivos": [
+    "junior",
+    "presencial fuera de León",
+    "encaja: java"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -2039,38 +2054,6 @@
    "vista_desde": "2026-12-02"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "css",
-    "graphql",
-    "html",
-    "javascript",
-    "react"
-   ],
-   "id": "c07bf81222c7",
-   "titulo": "Junior Frontend/Full-Stack Engineer (React/Next.js)",
-   "empresa": "Monolithic Power Spain S.L.",
-   "ubicacion": "Barcelona, Cataluña, España",
-   "url": "https://www.adzuna.es/details/5980638742?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-27",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 48,
-   "motivos": [
-    "junior",
-    "presencial fuera de León",
-    "encaja: javascript, rest, html, css"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [],
@@ -2093,6 +2076,34 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-30"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "llm",
+    "rag"
+   ],
+   "id": "55c8783475e5",
+   "titulo": "Fullstack Ia & Microservicios Watson, 100% En Remoto",
+   "empresa": "Jobbydoo",
+   "ubicacion": "Málaga, Andalucía, España",
+   "url": "https://www.adzuna.es/details/5986076040?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 48,
+   "motivos": [
+    "remoto desde España",
+    "encaja: agentes, rag"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2152,57 +2163,48 @@
    "vista_desde": "2026-12-02"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
+   "descartada": "pide 2+ años de experiencia",
+   "zona": "remoto",
    "tecnologias": [],
-   "id": "1b6fc674991f",
-   "titulo": "Global Commercial AI & Analytics Analyst (Remote)",
-   "empresa": "Securitas España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5979525792?utm_medium=api",
+   "id": "0f75d02f8d05",
+   "titulo": "Especialista en Ciberseguridad - Remoto/Flexible",
+   "empresa": "Empresa Confidencial",
+   "ubicacion": "Majadahonda, Madrid, España",
+   "url": "https://www.adzuna.es/details/5986092187?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-11-26",
-   "area": "IA",
-   "nivel": "Sin nivel",
+   "fecha": "2026-12-02",
+   "area": "Sistemas",
+   "nivel": "Posible junior",
    "espana": true,
-   "puntos": 48,
+   "puntos": 47,
    "motivos": [
-    "León"
+    "remoto desde España"
    ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
+   "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-30"
+   "vista_desde": "2026-12-03"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [
-    "etl",
-    "python",
-    "spark"
-   ],
-   "id": "846a5c918936",
-   "titulo": "Especialista en Data & Analytics - Híbrido/Teletrabajo",
-   "empresa": "Ntt Data España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5966769997?utm_medium=api",
+   "descartada": "pide 2+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "d372819a3dba",
+   "titulo": "Técnico/a en Ciberseguridad: Remoto parcial y formación",
+   "empresa": "Empresa Confidencial",
+   "ubicacion": "Boadilla del Monte, Madrid, España",
+   "url": "https://www.adzuna.es/details/5986087995?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-11-15",
-   "area": "Datos",
-   "nivel": "Sin nivel",
+   "fecha": "2026-12-02",
+   "area": "Sistemas",
+   "nivel": "Posible junior",
    "espana": true,
-   "puntos": 48,
+   "puntos": 47,
    "motivos": [
-    "León",
-    "encaja: python"
+    "remoto desde España"
    ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
+   "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-30"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -2328,31 +2330,37 @@
    "vista_desde": "2026-11-30"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
    "tecnologias": [
-    "java"
+    "angular",
+    "java",
+    "javascript",
+    "node.js",
+    "python",
+    "react",
+    "scrum"
    ],
-   "id": "a690790eeda7",
-   "titulo": "Software Developer Java & AI | Remoto",
-   "empresa": "Knowmad Mood",
+   "id": "63e62b9fd9df",
+   "titulo": "Desarrollador/a de Software | Innovación y Crecimiento",
+   "empresa": "Empresa Confidencial",
    "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5984514838?utm_medium=api",
+   "url": "https://www.adzuna.es/details/5986086699?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "IA",
-   "nivel": "Sin nivel",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Posible junior",
    "espana": true,
    "puntos": 46,
    "motivos": [
-    "remoto desde España",
-    "encaja: java"
+    "presencial fuera de León",
+    "encaja: python, javascript, java, node, node.js"
    ],
    "avisos": [
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -2508,6 +2516,59 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "gcp"
+   ],
+   "id": "72e19d47174f",
+   "titulo": "Junior Data Platform Engineer (GCP)",
+   "empresa": "NTT DATA Europe & Latam",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5986086840?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 45,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "numpy",
+    "pandas",
+    "python",
+    "sql"
+   ],
+   "id": "344d4bfe7a1e",
+   "titulo": "Especialista Python: Automatización de Datos Club Benefits",
+   "empresa": "Quental",
+   "ubicacion": "Alcobendas, Madrid, España",
+   "url": "https://www.adzuna.es/details/5986086332?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Posible junior",
+   "espana": true,
+   "puntos": 45,
+   "motivos": [
+    "presencial fuera de León",
+    "encaja: python, sql, api"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
    "descartada": "exige otro idioma (german)",
    "zona": "remoto",
    "tecnologias": [],
@@ -2530,18 +2591,18 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "exige otro idioma (danish)",
+   "descartada": "exige otro idioma (german)",
    "zona": "remoto",
    "tecnologias": [
     "llm"
    ],
-   "id": "32a0b41b2f38",
-   "titulo": "AI Trainers Network - Danish",
+   "id": "a9be143a5b3a",
+   "titulo": "AI Trainers Network - German",
    "empresa": "Welo Global",
-   "ubicacion": "Denmark, France, Germany, Spain, Sweden, UK, USA",
-   "url": "https://jobicy.com/jobs/158155-ai-trainers-network-danish",
+   "ubicacion": "Argentina, Austria, Brazil, France, Germany, Italy, Poland, Spain, Switzerland, Türkiye, UK",
+   "url": "https://jobicy.com/jobs/158364-ai-trainers-network-german",
    "fuente": "Jobicy",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "area": "IA",
    "nivel": "Sin nivel",
    "espana": true,
@@ -2551,7 +2612,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2559,13 +2620,13 @@
    "tecnologias": [
     "llm"
    ],
-   "id": "9036eb34634c",
-   "titulo": "AI Trainers Network - Catalan",
+   "id": "d526bc0762aa",
+   "titulo": "AI Trainers Network - Galician",
    "empresa": "Welo Global",
-   "ubicacion": "Italy, Spain",
-   "url": "https://jobicy.com/jobs/157950-ai-trainers-network-catalan",
+   "ubicacion": "Spain",
+   "url": "https://jobicy.com/jobs/158358-ai-trainers-network-galician",
    "fuente": "Jobicy",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-02",
    "area": "IA",
    "nivel": "Sin nivel",
    "espana": true,
@@ -2575,7 +2636,55 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-30"
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "exige otro idioma (french)",
+   "zona": "remoto",
+   "tecnologias": [
+    "llm"
+   ],
+   "id": "b1223c2bfcf6",
+   "titulo": "AI Trainers Network - French",
+   "empresa": "Welo Global",
+   "ubicacion": "Belgium, France, Spain, Switzerland",
+   "url": "https://jobicy.com/jobs/158355-ai-trainers-network-french",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 45,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "exige otro idioma (dutch)",
+   "zona": "remoto",
+   "tecnologias": [
+    "llm"
+   ],
+   "id": "702048005e5d",
+   "titulo": "AI Trainers Network - Dutch Talent Hub",
+   "empresa": "Welo Global",
+   "ubicacion": "Belgium, Canada, France, Germany, Netherlands, Spain, UK",
+   "url": "https://jobicy.com/jobs/158317-ai-trainers-network-dutch-talent-hub",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 45,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2659,6 +2768,116 @@
    "vista_desde": "2026-11-30"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "f39b94bff1f1",
+   "titulo": "Ai Pilot Vibe Coding Specialist",
+   "empresa": "Mindrift",
+   "ubicacion": "Córdoba, Andalucía, España",
+   "url": "https://www.adzuna.es/details/5986091188?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "remoto desde España",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "bfdd3b780a14",
+   "titulo": "Remote Ai Workflow Engineer (Freelance)",
+   "empresa": "Mindrift",
+   "ubicacion": "Santander, Cantabria, España",
+   "url": "https://www.adzuna.es/details/5986085564?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "remoto desde España",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "android",
+    "java"
+   ],
+   "id": "53c137087f92",
+   "titulo": "Desarrollador/a junior para Android",
+   "empresa": "ASIMOB",
+   "ubicacion": "Bilbao, Vizcaya, España",
+   "url": "https://www.adzuna.es/details/5986096382?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "junior",
+    "presencial fuera de León",
+    "encaja: java, api"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "cb320f08e3ad",
+   "titulo": "Remote Ai Automation Consultant",
+   "empresa": "Maisa",
+   "ubicacion": "Gijón, Asturias, España",
+   "url": "https://www.adzuna.es/details/5986074623?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "remoto desde España",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -2685,35 +2904,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [
-    "airflow",
-    "etl",
-    "oracle"
-   ],
-   "id": "aabbc9b90e83",
-   "titulo": "Líder de Ingeniería de Datos OCI | 100% Teletrabajo",
-   "empresa": "Ioon Technologies",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5983294605?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-30",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "León",
-    "encaja: oracle"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2848,31 +3038,28 @@
   },
   {
    "descartada": "no es junior ni prácticas",
-   "zona": "leon",
+   "zona": "remoto",
    "tecnologias": [
-    "java"
+    "sql"
    ],
-   "id": "430dc67f4504",
-   "titulo": "Java Software Engineer",
-   "empresa": "Ntt Data España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5965749664?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-14",
-   "area": "Desarrollo",
+   "id": "03b0de40aded",
+   "titulo": "Fraud Analyst",
+   "empresa": "Pleo",
+   "ubicacion": "Denmark, Germany, Portugal, Spain, Sweden, UK",
+   "url": "https://jobicy.com/jobs/165421-fraud-analyst-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-02",
+   "area": "Datos",
    "nivel": "Sin nivel",
    "espana": true,
    "puntos": 43,
    "motivos": [
-    "León",
-    "encaja: java"
+    "remoto desde España",
+    "encaja: sql"
    ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta",
-    "menciona certificaciones"
-   ],
+   "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -2992,7 +3179,7 @@
    "tecnologias": [],
    "id": "32bcc6b2b235",
    "titulo": "Ingeniero/a de Sistemas y Arquitectura Software I Defensa I HIBRIDA(11292)",
-   "empresa": "NOVA NOTIO S.L.",
+   "empresa": "Nova Notio S.L.",
    "ubicacion": "León, Castilla y León, España",
    "url": "https://www.adzuna.es/details/5974976684?utm_medium=api",
    "fuente": "Adzuna",
@@ -3087,30 +3274,6 @@
   },
   {
    "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "a915609ede6c",
-   "titulo": "Service Support Analyst",
-   "empresa": "Ebury",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5964437627?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-13",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 42,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
     "c++",
@@ -3144,35 +3307,34 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "pide 3+ años de experiencia",
+   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "javascript",
-    "linux",
-    "node.js",
-    "postgresql",
-    "react",
-    "sql",
-    "vue"
+    "aws",
+    "azure",
+    "gcp",
+    "terraform"
    ],
-   "id": "6069de32719e",
-   "titulo": "Support Engineer (EMEA)",
-   "empresa": "Supabase",
-   "ubicacion": "EMEA",
-   "url": "https://jobicy.com/jobs/152053-support-engineer-emea",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-01",
-   "area": "Sistemas",
-   "nivel": "Sin nivel",
-   "espana": false,
+   "id": "575443a079f7",
+   "titulo": "Remote Azure Cloud Engineer — AI Infra & Terraform",
+   "empresa": "Kirey España",
+   "ubicacion": "Marbella, Málaga, España",
+   "url": "https://www.adzuna.es/details/5986086842?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Posible junior",
+   "espana": true,
    "puntos": 41,
    "motivos": [
-    "remoto Europa/global",
-    "encaja: javascript, node, node.js, linux, sql"
+    "remoto desde España"
    ],
-   "avisos": [],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta",
+    "menciona certificaciones"
+   ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -3208,29 +3370,85 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "aws",
-    "devops",
-    "terraform"
+    "java",
+    "react"
    ],
-   "id": "25520ad80002",
-   "titulo": "DevOps Engineer - AWS Enterprise & GitLab CI | Remote",
-   "empresa": "Grupo Ns",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5984514626?utm_medium=api",
+   "id": "77a8ec19113a",
+   "titulo": "Fullstack Java React Remoto",
+   "empresa": "Plexus Tech",
+   "ubicacion": "Barcelona, Cataluña, España",
+   "url": "https://www.adzuna.es/details/5986088231?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Sistemas",
-   "nivel": "Posible junior",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
    "espana": true,
    "puntos": 40,
    "motivos": [
-    "remoto desde España"
+    "remoto desde España",
+    "encaja: java"
    ],
    "avisos": [
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "java",
+    "spring boot"
+   ],
+   "id": "ca7b29a1b93b",
+   "titulo": "Analista Programador/A Java Spring Boot",
+   "empresa": "Profile Software Services",
+   "ubicacion": "Vitoria-Gasteiz, Álava, España",
+   "url": "https://www.adzuna.es/details/5986086550?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 40,
+   "motivos": [
+    "remoto desde España",
+    "encaja: java"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "java",
+    "vue"
+   ],
+   "id": "0a22e80486af",
+   "titulo": "Full Stack Developer (Java Vue.Js)",
+   "empresa": "Realnaut",
+   "ubicacion": "Nava, Asturias, España",
+   "url": "https://www.adzuna.es/details/5986082657?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 40,
+   "motivos": [
+    "remoto desde España",
+    "encaja: java"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -3333,52 +3551,6 @@
    "vista_desde": "2026-11-30"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "0914c79df5a1",
-   "titulo": "Vigilante De Seguridad Centros Comerciales (León)",
-   "empresa": "Securitas España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5979535429?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-26",
-   "area": "Sistemas",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 40,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "pide 2+ años de experiencia",
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "52b5aa6c6f93",
-   "titulo": "Appian Developer (Bpm) - Banking - España (Latam Talent)",
-   "empresa": "Talent Connect Limited",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5984524148?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 39,
-   "motivos": [
-    "remoto desde España"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
-  },
-  {
    "descartada": "pide 7+ años de experiencia",
    "zona": "remoto",
    "tecnologias": [],
@@ -3431,46 +3603,16 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "aws",
-    "java",
-    "mongodb",
-    "spring boot"
-   ],
-   "id": "9e6c6021efd3",
-   "titulo": "Desarrollador/a Java Backend con IA. Spring Boot · MongoDB · AWS",
-   "empresa": "Experience It Solutions",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5984525437?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "presencial fuera de León",
-    "encaja: java, mongodb, agentes"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
-  },
-  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [],
-   "id": "434b04890006",
-   "titulo": "AI / Emerging Tech Security Analyst",
-   "empresa": "Alignerr Corp.",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5984525397?utm_medium=api",
+   "id": "a01d9ceb1ab2",
+   "titulo": "AI-Powered Commercial Analytics Analyst (Remote)",
+   "empresa": "Heymondo",
+   "ubicacion": "Santander, Cantabria, España",
+   "url": "https://www.adzuna.es/details/5986093877?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "area": "IA",
    "nivel": "Sin nivel",
    "espana": true,
@@ -3482,7 +3624,89 @@
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "gcp",
+    "machine learning",
+    "python",
+    "sql"
+   ],
+   "id": "9cf0770060b6",
+   "titulo": "Data Scientist | Machine Learning & Google Cloud Platform (GCP) Enviar solicitud",
+   "empresa": "Tecdata Engineering",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5986086367?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "presencial fuera de León",
+    "encaja: python, sql, machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "c2d2e558aacd",
+   "titulo": "Remote Federated Registry Data Scientist | Omop/Cdm, Rwe",
+   "empresa": "Rhythm Pharmaceuticals Inc.",
+   "ubicacion": "Córdoba, Andalucía, España",
+   "url": "https://www.adzuna.es/details/5986090982?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "remoto desde España",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "ac6a669f75a6",
+   "titulo": "Junior People Operations Data Analyst",
+   "empresa": "Fever",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5984519765?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-01",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "presencial fuera de León",
@@ -3520,158 +3744,6 @@
    "url": "https://www.adzuna.es/details/5982572348?utm_medium=api",
    "fuente": "Adzuna",
    "fecha": "2026-11-29",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "99233de030eb",
-   "titulo": "Junior Software Platform Integration Engineer",
-   "empresa": "Airbus SE",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5982560136?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-29",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "4744e61d138b",
-   "titulo": "Junior Data Strategy & Governance Consultant — Hybrid",
-   "empresa": "Capgemini Invent",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5982553423?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-29",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "f75158dcfa82",
-   "titulo": "Data Junior Consultant - Palantir",
-   "empresa": "Capgemini Invent",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/5982549530?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-29",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "sap"
-   ],
-   "id": "2ec030cfc71d",
-   "titulo": "Ingeniero/A De Datos Junior",
-   "empresa": "Inforges Sl",
-   "ubicacion": "Murcia, España",
-   "url": "https://www.adzuna.es/details/5981700353?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-28",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "98f2a00ae423",
-   "titulo": "Junior Business Process Analyst: Data & Improvement",
-   "empresa": "Es89 Enterprise Solutions Procesos De Negocio España, S.L.U",
-   "ubicacion": "Barcelona, Cataluña, España",
-   "url": "https://www.adzuna.es/details/5980638544?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-27",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "60c28935e50d",
-   "titulo": "Junior IT Service Desk Analyst - Cigna Healthcare",
-   "empresa": "Cigna Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5980560802?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-27",
    "area": "Datos",
    "nivel": "Junior",
    "espana": true,
@@ -3745,6 +3817,36 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
+    "angular",
+    "java",
+    "spring boot",
+    "typescript"
+   ],
+   "id": "19130ddad3e4",
+   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
+   "empresa": "",
+   "ubicacion": "Pozuelo de Alarcón, Madrid, España",
+   "url": "https://www.adzuna.es/details/5984152868?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-01",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "remoto desde España",
+    "encaja: java, rest"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
     "aws",
     "azure",
     "gcp",
@@ -3778,6 +3880,28 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "exige otro idioma (dutch)",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "806569d3eb7c",
+   "titulo": "Dutch-Speaking Fraud Investigator - Banking Security",
+   "empresa": "Mercier Consultancy Md",
+   "ubicacion": "Vitoria-Gasteiz, Álava, España",
+   "url": "https://www.adzuna.es/details/5986092275?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Sistemas",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 37,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -3821,13 +3945,13 @@
     "postgresql",
     "python"
    ],
-   "id": "a3340d0db382",
+   "id": "4c5d203de8f8",
    "titulo": "Software Engineer, Cloud - Sustaining Engineering",
    "empresa": "Canonical",
-   "ubicacion": "Anywhere",
-   "url": "https://jobicy.com/jobs/165128-software-engineer-cloud-sustaining-engineering",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-01",
+   "ubicacion": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/3062022",
+   "fuente": "Greenhouse",
+   "fecha": "2021-07-09",
    "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": false,
@@ -3838,7 +3962,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
+   "vista_desde": "2026-12-03"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -3872,6 +3996,34 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "ci/cd",
+    "sql"
+   ],
+   "id": "6575b6684cbc",
+   "titulo": "Remote Data Engineer — Databricks & Lakehouse",
+   "empresa": "Set Europa",
+   "ubicacion": "Málaga, Andalucía, España",
+   "url": "https://www.adzuna.es/details/5986091061?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 36,
+   "motivos": [
+    "remoto desde España",
+    "encaja: sql"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-03"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -3900,58 +4052,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-28"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "devops",
-    "flutter",
-    "ios"
-   ],
-   "id": "44da21b51013",
-   "titulo": "iOS & Flutter Engineer (Mid Level) - AI-Driven Apps",
-   "empresa": "Cegid",
-   "ubicacion": "Manresa, Barcelona, España",
-   "url": "https://www.adzuna.es/details/5984514680?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "IA",
-   "nivel": "Posible junior",
-   "espana": true,
-   "puntos": 35,
-   "motivos": [
-    "presencial fuera de León",
-    "encaja: rest"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "efc9447d07f5",
-   "titulo": "Especialista En Data",
-   "empresa": "Ntt Data España",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5966772996?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-15",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 35,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta",
-    "menciona certificaciones"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
   },
   {
    "descartada": "no es junior ni prácticas",
