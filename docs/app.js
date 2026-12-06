@@ -32,6 +32,7 @@ let D = {ofertas: [], tecnologias_conocidas: [], alias: {}, mis_tecnologias: []}
 let P = {proyectos: [], linkedin_mejoras: {consejos: []}};   // perfil público
 let PR = {publicar: [], nuevos: []};                          // proyectos
 let R = {recursos: [], buscar_en: []};                        // recursos
+let AG = {items: []};                                         // agenda de convocatorias, cursos y eventos
 let OF = new Map();                                           // id -> oferta
 
 const DEF = {zona: {leon: true, remoto: true}, nivel: {"Prácticas": true, "Junior": true, "Otros": true}, area: [], min: 0,
@@ -48,6 +49,7 @@ let Y = leer("datos", {email: "", telefono: ""});
 let MP = leer("miperfil", null);   // tu perfil real: solo en este dispositivo, nunca en GitHub
 let PE = leer("proyectos", {});   // id -> {estado, f}
 let CARTAS = leer("cartas", {});  // id -> texto editado
+let AGE = leer("agenda", {});     // agenda: id -> "interesa" | "apuntado" | "descartado"
 const vistasPrevias = leer("vistas", null);
 let vista = leer("vista", "hoy");
 
@@ -108,7 +110,7 @@ function carta(o, en) {
   const t = tecDe(o), ps = proyectosPara(o), practicas = o.nivel === "Prácticas";
   if (en) return `Dear ${o.empresa} hiring team,
 
-I am applying for the ${o.titulo} position. I am ${P.nombre}, a ${P.curso === "4.º" ? "final-year" : ""} ${P.titulacion_en} student at the University of León (graduating in ${P.fin_estudios}), and I am particularly interested in this role because [WRITE ONE SPECIFIC REASON ABOUT THE COMPANY OR THE ROLE].
+I am applying for the ${o.titulo} position. I am ${P.nombre}, currently studying for a ${P.titulacion_en} at ${P.universidad_en || P.universidad}, and I am particularly interested in this role because [WRITE ONE SPECIFIC REASON ABOUT THE COMPANY OR THE ROLE].
 ${t.have.length ? `\nI already work with several of the technologies you mention: ${t.have.slice(0, 5).join(", ")}.` : ""}
 Some of my projects:
 ${ps.map(p => `- ${p.nombre_en}: ${p.descripcion_en}`).join("\n")}
@@ -121,7 +123,7 @@ Kind regards,
 ${firma(true)}`;
   return `Estimado equipo de selección de ${o.empresa}:
 
-Me dirijo a ustedes para presentar mi candidatura a ${o.titulo}. Soy ${P.nombre}, estudiante de ${P.curso} del ${P.titulacion} en la ${P.universidad} (finalizo en ${P.fin_estudios}), y me interesa especialmente este puesto porque [ESCRIBE AQUÍ UNA RAZÓN CONCRETA SOBRE LA EMPRESA O EL PUESTO].
+Me dirijo a ustedes para presentar mi candidatura a ${o.titulo}. Soy ${P.nombre}, estudiante ${P.curso ? `de ${P.curso} ` : ""}del ${P.titulacion} en la ${P.universidad}, y me interesa especialmente este puesto porque [ESCRIBE AQUÍ UNA RAZÓN CONCRETA SOBRE LA EMPRESA O EL PUESTO].
 ${t.have.length ? `\nYa trabajo con varias de las tecnologías que mencionan: ${t.have.slice(0, 5).join(", ")}.` : ""}
 Entre mis proyectos destacaría:
 ${ps.map(p => `- ${p.nombre}: ${p.descripcion}`).join("\n")}
@@ -204,6 +206,8 @@ function pintar() {
   const nuevas = D.ofertas.filter(esNueva).length, seg = pendientesSeguimiento().length;
   $("badge-ofertas").hidden = !nuevas; $("badge-ofertas").textContent = nuevas;
   $("badge-cand").hidden = !seg; $("badge-cand").textContent = seg;
+  const ag = agendaUrgentes(7).length + agendaNuevos().length;
+  $("badge-crecer").hidden = !ag; $("badge-crecer").textContent = ag;
 }
 
 // ------------------------------------------------------------------ HOY
@@ -226,6 +230,7 @@ function pintaHoy() {
   const tareas = [];
   if (!MP) tareas.push(["Carga tu perfil", "Ahora ves un perfil de ejemplo: las cartas y respuestas no hablan de ti hasta que cargues el tuyo.", `<button class="btn pri peq" data-ir="yo">Cargar mi perfil</button>`]);
   if (!Y.email || !Y.telefono) tareas.push(["Completa tus datos de contacto", "Así el kit de candidatura te deja copiarlos en cada formulario en un toque.", `<button class="btn pri peq" data-ir="yo">Ir a Mis datos</button>`]);
+  tareas.push(...agendaTareas());
   const top = mejoresOfertas(1)[0];
   if (top) tareas.push([`Prepara la candidatura a «${top.titulo}»`, `${top.empresa} · encaje ${top.puntos}. El kit te da la carta, las respuestas y tus datos listos para copiar.`, `<button class="btn pri peq" data-accion="kit" data-id="${top.id}">Preparar solicitud</button>`]);
   if (nuevas) tareas.push([`Revisa ${plural(nuevas, "oferta nueva", "ofertas nuevas")}`, "Han aparecido desde tu última visita.", `<button class="btn peq" data-ir="ofertas">Ver ofertas</button>`]);
@@ -441,6 +446,7 @@ function promptDifundir(p) {
   return `Acabo de terminar este proyecto y lo he publicado en GitHub. Escríbeme: 1) una publicación de LinkedIn de 120-150 palabras, cercana y sin exagerar, contando qué hace, qué aprendí y con el enlace [ENLACE]; 2) la línea para la sección de proyectos de mi CV; 3) cómo contarlo en 30 segundos en una entrevista.\n\nProyecto: ${p.titulo}\n${p.resumen || p.por_que}\n\n${perfilParaIA()}`;
 }
 function pintaCrecer() {
+  grabar("agendaVista", hoyISO());
   const f = faltasGlobal(), top = Object.entries(f).sort((a, b) => b[1] - a[1]).slice(0, 10);
   const nuevos = nuevosOrdenados();
   PROMPTS.pub = PR.publicar.map(p => ["", promptPublicar(p)]);
@@ -475,6 +481,7 @@ function pintaCrecer() {
     <div class="card"><b>Lo más pedido que aún no tienes</b>
       <div class="fila">${top.length ? top.map(([t, n]) => `<span class="tag falta">${esc(t)}</span>`).join("") : '<span class="ayuda">Nada destacable con las ofertas actuales.</span>'}</div>
       <p class="ayuda" style="margin:0">Calculado sobre todas las ofertas de la búsqueda (las válidas cuentan el doble).</p></div>
+    ${seccionAgenda()}
     <h2 class="sec">1 · Publica lo que ya tienes</h2>
     <p class="ayuda">Tu GitHub es tu escaparate y ahora está casi vacío. Esto es lo que más rápido mejora tus candidaturas.</p>
     ${PR.publicar.map(tarjetaPub).join("")}
@@ -487,6 +494,60 @@ function pintaCrecer() {
     <h2 class="sec">4 · Busca también en</h2>
     <p class="ayuda">Portales que la app no lee automáticamente. Las búsquedas ya van preparadas para ti.</p>
     <div class="card">${R.buscar_en.map(b => `<div class="copiable"><div><span>${esc(b.titulo)}</span></div><a class="btn peq" href="${esc(b.url)}" target="_blank" rel="noopener">Abrir</a></div>`).join("")}</div>`;
+}
+// ------------------------------------------------------------------ AGENDA
+const AG_TIPO = {curso: "Curso", certificacion: "Certificación", beca: "Beca", practicas: "Prácticas", programa: "Programa", evento: "Evento"};
+const AG_EST = [["interesa", "Me interesa"], ["apuntado", "Ya me apunté"], ["descartado", "No me interesa"]];
+const diasA = iso => Math.round((new Date(iso + "T00:00:00") - new Date(hoyISO() + "T00:00:00")) / 86400000);
+const fechaLarga = iso => new Date(iso + "T00:00:00").toLocaleDateString("es-ES", {day: "numeric", month: "long"});
+// Fase de una entrada: abierto (con cierre confirmado), pronto (abre más adelante), previsto (fecha estimada), siempre, cerrado
+function faseAg(it) {
+  if (it.cierra) {
+    const c = diasA(it.cierra);
+    if (c < 0) return {f: "cerrado", n: c, txt: "Plazo cerrado"};
+    if (it.abre && diasA(it.abre) > 0) return {f: "pronto", n: diasA(it.abre), txt: `Abre el ${fechaLarga(it.abre)}`};
+    return {f: "abierto", n: c, txt: c === 0 ? "Cierra hoy" : `Cierra en ${plural(c, "día")} (${fechaLarga(it.cierra)})`};
+  }
+  if (it.fecha) {
+    const n = diasA(it.fecha);
+    return n < -60 ? {f: "cerrado", n, txt: "Fecha prevista ya pasada"} : {f: "previsto", n, txt: it.fecha_txt || "Fecha prevista"};
+  }
+  return {f: "siempre", n: 1e4, txt: it.fecha_txt || "Siempre abierto"};
+}
+const RANGO_AG = {abierto: 0, pronto: 1, previsto: 1, siempre: 2, cerrado: 3};
+const agendaOrdenada = () => (AG.items || []).map(it => ({it, fa: faseAg(it)}))
+  .sort((a, b) => RANGO_AG[a.fa.f] - RANGO_AG[b.fa.f] || a.fa.n - b.fa.n);
+const agendaNuevos = () => { const v = leer("agendaVista", ""); return (AG.items || []).filter(it => (it.anadido || "") > v && !AGE[it.id]); };
+const agendaUrgentes = dias => agendaOrdenada().filter(x => x.fa.f === "abierto" && x.fa.n <= dias && !["apuntado", "descartado"].includes(AGE[x.it.id]));
+function agendaTareas() {
+  const t = [], abrir = it => `<a class="btn pri peq" href="${esc(it.url)}" target="_blank" rel="noopener">Abrir</a> <button class="btn peq" data-ir="crecer">Ver agenda</button>`;
+  agendaUrgentes(21).slice(0, 2).forEach(({it, fa}) => t.push([`${fa.txt}: ${it.titulo}`, it.que, abrir(it)]));
+  const prox = agendaOrdenada().find(x => x.fa.f === "previsto" && x.fa.n >= 0 && x.fa.n <= 30 && !["apuntado", "descartado"].includes(AGE[x.it.id]));
+  if (prox) t.push([`Se acerca: ${prox.it.titulo}`, `${prox.fa.txt}. ${prox.it.que}`, abrir(prox.it)]);
+  const nuevos = agendaNuevos().length;
+  if (nuevos) t.push([`Nuevo en la agenda: ${plural(nuevos, "oportunidad", "oportunidades")}`, "Cursos gratis, becas, programas y eventos con fecha. Márcalos y la app te recordará los plazos.", `<button class="btn pri peq" data-ir="crecer">Ver agenda</button>`]);
+  return t;
+}
+function tarjetaAgenda({it, fa}) {
+  const e = AGE[it.id], urg = fa.f === "abierto" && fa.n <= 21;
+  return `<div class="card">
+    <h4>${esc(it.titulo)}</h4>
+    <div class="sub">${esc(AG_TIPO[it.tipo] || it.tipo)}${it.gratis ? " · gratis" : ""}${it.remoto ? " · remoto" : ""}${it.lugar ? " · " + esc(it.lugar) : ""}</div>
+    <div class="fila"><span class="tag ${urg ? "falta" : fa.f === "cerrado" ? "" : "ok"}">${esc(fa.txt)}</span>${it.confirmado === false ? '<span class="tag">sin confirmar</span>' : ""}</div>
+    <p class="ayuda" style="margin:6px 0">${esc(it.que)}</p>
+    ${it.para ? `<p class="ayuda" style="margin:0 0 6px"><b>Para quién:</b> ${esc(it.para)}</p>` : ""}
+    <div class="fila"><a class="btn pri peq" href="${esc(it.url)}" target="_blank" rel="noopener">Abrir</a>
+      ${AG_EST.map(([k, txt]) => `<button class="chip peq" aria-pressed="${e === k}" data-accion="agenda" data-id="${esc(it.id)}" data-e="${k}">${txt}</button>`).join("")}</div>
+  </div>`;
+}
+function seccionAgenda() {
+  const todo = agendaOrdenada(); if (!todo.length) return "";
+  const activos = todo.filter(x => x.fa.f !== "cerrado" && AGE[x.it.id] !== "descartado"), resto = todo.filter(x => !activos.includes(x));
+  return `<h2 class="sec">Agenda: plazos, cursos y eventos</h2>
+    <p class="ayuda">Ordenada por urgencia. «Sin confirmar» es una fecha prevista a partir de ediciones anteriores: compruébala en la fuente.${AG.revisado ? ` Revisada el ${fechaCorta(AG.revisado)}.` : ""}</p>
+    ${activos.slice(0, 6).map(tarjetaAgenda).join("")}
+    ${activos.length > 6 ? `<details class="panel"><summary>Ver ${activos.length - 6} más</summary><div>${activos.slice(6).map(tarjetaAgenda).join("")}</div></details>` : ""}
+    ${resto.length ? `<details class="panel"><summary>Cerradas o descartadas (${resto.length})</summary><div>${resto.map(tarjetaAgenda).join("")}</div></details>` : ""}`;
 }
 const tarjetaRecurso = r => { const mine = misTec();
   return `<div class="card"><h4>${esc(r.titulo)}</h4><div class="sub">${esc(r.tipo)}${r.gratis ? " · gratis" : ""}</div>
@@ -590,6 +651,7 @@ function accion(a, d, b) {
   switch (a) {
     case "reset-filtros": { const t = A.tec, ob = A.objetivo; A = Object.assign(JSON.parse(JSON.stringify(DEF)), {tec: t, objetivo: ob}); $("q").value = ""; guardarAjustes(); return pintar(); }
     case "kit": return abrirKit(d.id);
+    case "agenda": { AGE[d.id] === d.e ? delete AGE[d.id] : (AGE[d.id] = d.e); grabar("agenda", AGE); return pintar(); }
     case "kit-idioma": return abrirKit(kit.id, d.en === "1");
     case "cerrar-dlg": return $("dlg").close();
     case "estado": {
@@ -632,7 +694,7 @@ function accion(a, d, b) {
       return;
     }
     case "exportar": {
-      const datos = {version: 1, exportado: new Date().toISOString(), ajustes: A, cands: C, datos: Y, proyectos: PE, cartas: CARTAS, miperfil: MP};
+      const datos = {version: 1, exportado: new Date().toISOString(), ajustes: A, cands: C, datos: Y, proyectos: PE, cartas: CARTAS, agenda: AGE, miperfil: MP};
       const url = URL.createObjectURL(new Blob([JSON.stringify(datos, null, 1)], {type: "application/json"}));
       const a = document.createElement("a"); a.href = url; a.download = `work-analyse-copia-${hoyISO()}.json`; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 2000); toast("Copia exportada"); return;
@@ -673,8 +735,8 @@ document.addEventListener("change", e => {
       const d = JSON.parse(txt);
       if (!d || d.version !== 1) throw new Error("formato");
       if (!confirm("Esto sustituirá tus candidaturas, notas y ajustes de este dispositivo por los de la copia. ¿Continuar?")) return;
-      A = Object.assign(JSON.parse(JSON.stringify(DEF)), d.ajustes); C = d.cands || {}; Y = d.datos || {}; PE = d.proyectos || {}; CARTAS = d.cartas || {}; if (d.miperfil) { MP = d.miperfil; grabar("miperfil", MP); }
-      guardarAjustes(); grabar("cands", C); grabar("datos", Y); grabar("proyectos", PE); grabar("cartas", CARTAS);
+      A = Object.assign(JSON.parse(JSON.stringify(DEF)), d.ajustes); C = d.cands || {}; Y = d.datos || {}; PE = d.proyectos || {}; CARTAS = d.cartas || {}; AGE = d.agenda || {}; if (d.miperfil) { MP = d.miperfil; grabar("miperfil", MP); }
+      guardarAjustes(); grabar("cands", C); grabar("datos", Y); grabar("proyectos", PE); grabar("cartas", CARTAS); grabar("agenda", AGE);
       toast("Copia importada"); d.miperfil ? location.reload() : pintar();
     }).catch(() => toast("Ese archivo no es una copia válida"));
   }
@@ -682,8 +744,9 @@ document.addEventListener("change", e => {
 
 // ------------------------------------------------------------------ arranque
 const cargar = (url, def) => fetch(url, {cache: "no-store"}).then(r => r.ok ? r.json() : def).catch(() => def);
-Promise.all([cargar("data/ofertas.json", null), cargar("data/perfil.json", P), cargar("data/proyectos.json", PR), cargar("data/recursos.json", R)])
-  .then(([of, perfil, proy, rec]) => {
+Promise.all([cargar("data/ofertas.json", null), cargar("data/perfil.json", P), cargar("data/proyectos.json", PR), cargar("data/recursos.json", R), cargar("data/agenda.json", AG)])
+  .then(([of, perfil, proy, rec, ag]) => {
+    AG = ag && Array.isArray(ag.items) ? ag : {items: []};
     P = MP?.perfil ?? perfil; PR = {publicar: MP?.publicar ?? proy.publicar ?? [], nuevos: proy.nuevos ?? []}; R = rec;
     if (of) {
       D = Object.assign({tecnologias_conocidas: [], alias: {}, mis_tecnologias: []}, of);
