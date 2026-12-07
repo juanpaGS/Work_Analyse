@@ -1,6 +1,6 @@
 {
-  "_nota": "Agenda de convocatorias, cursos y eventos. Datos públicos. 'cierra' y 'abre' son fechas confirmadas en la fuente; 'fecha' es una estimación (confirmado: false) que solo sirve para ordenar y avisar con antelación. Revisada el 2026-12-05.",
-  "revisado": "2026-12-05",
+  "_nota": "Agenda de convocatorias, cursos y eventos. Datos públicos. 'cierra' y 'abre' son fechas confirmadas en la fuente; 'fecha' es una estimación (confirmado: false) que solo sirve para ordenar y avisar con antelación. Revisada el 2026-12-07.",
+  "revisado": "2026-12-07",
   "items": [
     {
       "id": "europe-direct-leon",
@@ -216,6 +216,84 @@
       "fecha_txt": "Convocatorias periódicas",
       "url": "https://servicios.unileon.es/oficina-de-practicas-y-empleabilidad/programas-practicas/",
       "anadido": "2026-12-05"
+    },
+    {
+      "id": "ciberliga-gc-2027",
+      "tipo": "evento",
+      "titulo": "Cyber League de la Guardia Civil (modalidad universitaria)",
+      "que": "Competición de retos de ciberseguridad por equipos, con fase clasificatoria por comunidades y una final nacional. Buena para aprender y para el CV.",
+      "para": "Hay una modalidad para estudiantes universitarios y de FP. Comprueba en la web si Castilla y León participa y si la inscripción sigue abierta.",
+      "gratis": true,
+      "fecha": "2027-01-15",
+      "confirmado": false,
+      "fecha_txt": "Inscripción en noviembre y clasificatoria en el primer trimestre de 2027 (previsto): compruébalo ya",
+      "url": "https://web.guardiacivil.es/es/destacados/national-cyberleague/",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "incibe-cybercamp",
+      "tipo": "evento",
+      "titulo": "CyberCamp de INCIBE",
+      "que": "Evento gratuito de ciberseguridad con charlas, talleres y retos, organizado con universidades. Ha tenido ediciones en la ULE.",
+      "para": "Todos los públicos.",
+      "gratis": true,
+      "lugar": "León y otras ciudades",
+      "confirmado": false,
+      "fecha_txt": "Fechas de la próxima edición sin publicar: revisa la web de vez en cuando",
+      "url": "https://www.incibe.es/eventos/cybercamp/",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "tryhackme",
+      "tipo": "curso",
+      "titulo": "TryHackMe: primeros pasos en ciberseguridad",
+      "que": "Laboratorios prácticos en el navegador (redes, Linux, web, pentesting). El plan gratis da salas gratuitas y acceso limitado a las rutas. Buena forma de empezar desde cero.",
+      "para": "Cualquiera. Tiene descuento para estudiantes en el plan de pago.",
+      "gratis": true,
+      "remoto": true,
+      "confirmado": true,
+      "fecha_txt": "Siempre abierto (plan gratis limitado)",
+      "url": "https://tryhackme.com/",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "cylab-picoctf",
+      "tipo": "curso",
+      "titulo": "CyLab Security Academy (antes picoCTF)",
+      "que": "Plataforma gratuita de Carnegie Mellon con retos de ciberseguridad tipo CTF para practicar a tu ritmo. Organiza la competición picoCTF.",
+      "para": "Cualquiera; pensada para estudiantes.",
+      "gratis": true,
+      "remoto": true,
+      "confirmado": true,
+      "fecha_txt": "Siempre abierto (fechas de la competición 2027 sin publicar)",
+      "url": "https://picoctf.org/",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "htb-academy",
+      "tipo": "curso",
+      "titulo": "Hack The Box Academy",
+      "que": "Módulos de ciberseguridad ofensiva y defensiva. Los módulos de nivel 0 son gratis y hay un plan con descuento para estudiantes con correo universitario.",
+      "para": "Cualquiera. Comprueba en Facturación si tu correo de la ULE da derecho al plan de estudiante.",
+      "gratis": true,
+      "remoto": true,
+      "confirmado": true,
+      "fecha_txt": "Siempre abierto",
+      "url": "https://academy.hackthebox.com/",
+      "anadido": "2026-12-07"
+    },
+    {
+      "id": "cisco-netacad-ciber",
+      "tipo": "curso",
+      "titulo": "Cisco Networking Academy: cursos de ciberseguridad",
+      "que": "Cursos gratuitos con insignia, desde introducción a la ciberseguridad hasta hacking ético. Útiles para afianzar redes.",
+      "para": "Cualquiera.",
+      "gratis": true,
+      "remoto": true,
+      "confirmado": false,
+      "fecha_txt": "Siempre abierto (comprueba en la web qué cursos son gratis)",
+      "url": "https://www.netacad.com/cybersecurity",
+      "anadido": "2026-12-07"
     }
   ]
 }

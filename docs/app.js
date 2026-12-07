@@ -58,7 +58,7 @@ const ESTADOS = [["guardada", "Guardada"], ["solicitada", "Solicitada"], ["entre
 const EST_TXT = Object.fromEntries(ESTADOS);
 const ZONAS = [["leon", "León"], ["remoto", "Remoto"]];
 const NIVELES = [["Prácticas", "Prácticas"], ["Junior", "Junior"], ["Otros", "Otros"]];
-const AREAS = ["IA", "Datos", "Desarrollo", "Sistemas", "TI general"];
+const AREAS = ["IA", "Ciberseguridad", "Datos", "Desarrollo", "Sistemas", "TI general"];
 const CASI = [["titulacion", "Piden titulación"], ["presencial", "Presencial fuera de León"], ["experiencia", "Piden experiencia"], ["nojunior", "Sin nivel junior"], ["idioma", "Otro idioma"]];
 const ZONA_TXT = {leon: "León", remoto: "Remoto", otra: "Otra ciudad"};
 
@@ -94,7 +94,8 @@ const pendientesSeguimiento = () => Object.entries(C).filter(([, c]) => c.estado
 
 // ------------------------------------------------------------------ textos generados
 const esIngles = o => !/[áéíóúñ¿]|\b(de|para|con|en|prácticas|practicas|becario|desarrollador|programador|analista|ingenier)\b/i.test(o.titulo + " " + (o.resumen || ""));
-const AREA_PROY = {IA: {"asesor-deportivo": 3, "ml-desde-cero": 3, "work-analyse": 1}, Datos: {"bd-tienda": 3, "ml-desde-cero": 2, "work-analyse": 1},
+const AREA_PROY = {IA: {"asesor-deportivo": 3, "ml-desde-cero": 3, "work-analyse": 1}, Ciberseguridad: {"contenedores": 3, "voluntariado": 2, "work-analyse": 1},
+                   Datos: {"bd-tienda": 3, "ml-desde-cero": 2, "work-analyse": 1},
                    Desarrollo: {"voluntariado": 3, "work-analyse": 2, "gestion-dinero": 1}, Sistemas: {"contenedores": 3, "paralelo": 2, "work-analyse": 1},
                    "TI general": {"work-analyse": 2, "voluntariado": 2, "contenedores": 1}};
 function proyectosPara(o, n = 2) {
@@ -139,7 +140,7 @@ function respuestas(o, en) {
   const t = tecDe(o), ps = proyectosPara(o, 1), practicas = o.nivel === "Prácticas";
   if (en) return [
     ["Tell us about yourself", P.resumen_en],
-    ["Why are you interested in this role?", `It matches what I want to grow into: ${o.area === "IA" ? "applied AI" : o.area === "Datos" ? "data" : o.area === "Sistemas" ? "systems and infrastructure" : "software development"}. ${t.have.length ? `I already use ${t.have.slice(0, 3).join(", ")}, ` : ""}and ${ps[0] ? `in my project "${ps[0].nombre_en}" I ${ps[0].descripcion_en.charAt(0).toLowerCase() + ps[0].descripcion_en.slice(1)}` : "I learn fast through hands-on projects."} [ADD ONE SENTENCE ABOUT THE COMPANY]`],
+    ["Why are you interested in this role?", `It matches what I want to grow into: ${o.area === "IA" ? "applied AI" : o.area === "Datos" ? "data" : o.area === "Ciberseguridad" ? "cybersecurity" : o.area === "Sistemas" ? "systems and infrastructure" : "software development"}. ${t.have.length ? `I already use ${t.have.slice(0, 3).join(", ")}, ` : ""}and ${ps[0] ? `in my project "${ps[0].nombre_en}" I ${ps[0].descripcion_en.charAt(0).toLowerCase() + ps[0].descripcion_en.slice(1)}` : "I learn fast through hands-on projects."} [ADD ONE SENTENCE ABOUT THE COMPANY]`],
     ["Availability", P.disponibilidad_en],
     ["Salary expectations", practicas ? "For an internship, the standard stipend set in the internship agreement or your usual internship policy." : "Open to a salary in line with a junior position in Spain. [CHECK SALARY REFERENCES AND ADD A RANGE]"],
     ["Languages", P.idiomas_en],
@@ -147,7 +148,7 @@ function respuestas(o, en) {
   ];
   return [
     ["Háblanos de ti", P.resumen],
-    ["¿Por qué te interesa este puesto?", `Encaja con lo que quiero desarrollar: ${o.area === "IA" ? "la IA aplicada" : o.area === "Datos" ? "el trabajo con datos" : o.area === "Sistemas" ? "los sistemas y la infraestructura" : "el desarrollo de software"}. ${t.have.length ? `Ya uso ${t.have.slice(0, 3).join(", ")}, ` : ""}y ${ps[0] ? `en mi proyecto «${ps[0].nombre}» ${ps[0].descripcion.charAt(0).toLowerCase() + ps[0].descripcion.slice(1)}` : "aprendo rápido con proyectos prácticos."} [AÑADE UNA FRASE SOBRE LA EMPRESA]`],
+    ["¿Por qué te interesa este puesto?", `Encaja con lo que quiero desarrollar: ${o.area === "IA" ? "la IA aplicada" : o.area === "Datos" ? "el trabajo con datos" : o.area === "Ciberseguridad" ? "la ciberseguridad" : o.area === "Sistemas" ? "los sistemas y la infraestructura" : "el desarrollo de software"}. ${t.have.length ? `Ya uso ${t.have.slice(0, 3).join(", ")}, ` : ""}y ${ps[0] ? `en mi proyecto «${ps[0].nombre}» ${ps[0].descripcion.charAt(0).toLowerCase() + ps[0].descripcion.slice(1)}` : "aprendo rápido con proyectos prácticos."} [AÑADE UNA FRASE SOBRE LA EMPRESA]`],
     ["Disponibilidad", P.disponibilidad],
     ["Pretensión económica", practicas ? "Para unas prácticas, la remuneración o bolsa de ayuda que establezca el convenio o la política habitual de la empresa." : "Abierto a una retribución acorde a un puesto junior. [CONSULTA REFERENCIAS SALARIALES Y PON UNA BANDA]"],
     ["Idiomas", P.idiomas],
