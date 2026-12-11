@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-10T22:53:50+00:00",
- "leidas": 6274,
+ "generado": "2026-12-11T23:38:05+00:00",
+ "leidas": 6292,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 704,
-  "lever": 98,
-  "remotive": 42,
+  "adzuna": 699,
+  "lever": 100,
+  "remotive": 39,
   "jobicy": 150,
-  "arbeitnow": 21,
+  "arbeitnow": 16,
   "himalayas": 20,
-  "greenhouse": 5239
+  "greenhouse": 5268
  },
  "descartes": {
-  "presencial fuera de León": 506,
-  "no es junior ni prácticas": 252,
-  "pide años de experiencia": 26,
+  "no es junior ni prácticas": 262,
+  "presencial fuera de León": 535,
   "pide titulación terminada": 41,
-  "exige otro idioma": 6
+  "pide años de experiencia": 33,
+  "exige otro idioma": 14
  },
  "tecnologias_conocidas": [
   "python",
@@ -170,7 +170,7 @@
    "tecnologias": [],
    "id": "e17f4ecf3847",
    "titulo": "Conversion Engineer Intern",
-   "empresa": "Mondel?Z International",
+   "empresa": "Mondel?z International",
    "ubicacion": "Benavides, León, España",
    "url": "https://www.adzuna.es/details/5979517140?utm_medium=api",
    "fuente": "Adzuna",
@@ -215,32 +215,6 @@
    "a_favor": [],
    "resumen": "¿Te gustaría iniciar tu carrera profesional en un entorno donde cada documento cuenta y cada detalle garantiza la seguridad y calidad de los proyectos? ¿Buscas una oportunidad para aplicar tus conocimientos técnicos en una empresa que apuesta por el aprendizaje continuo y el trab",
    "vista_desde": "2026-12-07"
-  },
-  {
-   "descartada": null,
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "9e5e6c176af7",
-   "titulo": "Taste the Future - People Experience Intern - Orbigo, Spain",
-   "empresa": "Mondelez International",
-   "ubicacion": "Hospital de Órbigo, León, España",
-   "url": "https://www.adzuna.es/details/5971227542?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-19",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 78,
-   "motivos": [
-    "prácticas",
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "resumen": "Orbigo, Spain Full time R-181806 Job Description Are You Ready to Make It Happen at Mondelēz International? Join our Mission to Lead the Future of Snacking. Make It Matter. As an organization we are committed to developing the next generation of Makers and Bakers. Joining us at a",
-   "vista_desde": "2026-11-30"
   },
   {
    "descartada": null,
@@ -481,32 +455,6 @@
    "vista_desde": "2026-11-30"
   },
   {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "bbe8c46a0d38",
-   "titulo": "Junior Data & Performance Analyst — Remote",
-   "empresa": "BayWa r.e. AG",
-   "ubicacion": "Bellprat, Barcelona, España",
-   "url": "https://www.adzuna.es/details/5971538994?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-19",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 60,
-   "motivos": [
-    "junior",
-    "remoto desde España"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "resumen": "BayWa r.e. España S.L.U. busca un Junior Performance Analyst para definir y automatizar la adquisición y análisis de datos de activos renovables. Trabajarás con SCADA y herramientas de Microsoft Power Platform para mejorar rendimiento, reducir tiempos de inactividad y optimizar c",
-   "vista_desde": "2026-11-30"
-  },
-  {
    "descartada": "pide 2+ años de experiencia",
    "zona": "remoto",
    "tecnologias": [
@@ -591,6 +539,42 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "langchain",
+    "llm",
+    "openai",
+    "oracle",
+    "pandas",
+    "python",
+    "pytorch",
+    "rag",
+    "sap",
+    "scikit-learn",
+    "sql"
+   ],
+   "id": "7e3c1723c79e",
+   "titulo": "Associate (AI) Solution Consultant (France) - Orbit Program",
+   "empresa": "Celonis",
+   "ubicacion": "Madrid, Spain",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7885985003?gh_jid=7885985003",
+   "fuente": "Greenhouse",
+   "fecha": "2026-08-31",
+   "area": "IA",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 81,
+   "motivos": [
+    "junior",
+    "presencial fuera de León",
+    "encaja: python, sql, llm, agents, rag"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "presencial fuera de León",
@@ -693,49 +677,6 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "aws",
-    "azure",
-    "docker",
-    "gcp",
-    "java",
-    "kubernetes",
-    "llm",
-    "machine learning",
-    "mlops",
-    "node.js",
-    "postgresql",
-    "python",
-    "pytorch",
-    "react",
-    "scikit-learn",
-    "spark",
-    "sql",
-    "tensorflow"
-   ],
-   "id": "1301b6df0c3f",
-   "titulo": "Fullstack Software Engineer - Core",
-   "empresa": "Dataiku",
-   "ubicacion": "France, Germany, Netherlands, Spain, UK",
-   "url": "https://jobicy.com/jobs/152707-fullstack-software-engineer-core",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-10",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 69,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, java, node, node.js, docker"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-10"
-  },
-  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -799,6 +740,37 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-24"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "ci/cd",
+    "cuda",
+    "kubernetes",
+    "llm",
+    "machine learning",
+    "python",
+    "pytorch"
+   ],
+   "id": "ccf7a1a7deb3",
+   "titulo": "Machine Learning Engineer, Ops",
+   "empresa": "Cantina Labs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/160996-machine-learning-engineer-ops",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Posible junior",
+   "espana": false,
+   "puntos": 63,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: python, llm, machine learning, pytorch"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -868,6 +840,32 @@
   {
    "descartada": "presencial fuera de León",
    "zona": "otra",
+   "tecnologias": [],
+   "id": "411bc2e7bf2c",
+   "titulo": "Developer full stack con Inteligencia Artificial - Prácticas",
+   "empresa": "Jobo People Technologies",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5999895840?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 62,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León",
+    "encaja: agentes"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
    "tecnologias": [
     "aws",
     "azure",
@@ -899,6 +897,38 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "ci/cd",
+    "gcp",
+    "kubernetes",
+    "python",
+    "terraform",
+    "typescript"
+   ],
+   "id": "e2d209503a26",
+   "titulo": "Internal Developer Experience Engineer",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Croatia, Czechia, Hungary, Ireland, Poland, Spain, Switzerland, UK",
+   "url": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 61,
+   "motivos": [
+    "remoto desde España",
+    "encaja: python, agents"
+   ],
+   "avisos": [],
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "presencial fuera de León",
@@ -957,6 +987,37 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-07"
+  },
+  {
+   "descartada": "pide 4+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "azure",
+    "ci/cd",
+    "etl",
+    "gcp",
+    "python",
+    "sql"
+   ],
+   "id": "56880a5fa0fa",
+   "titulo": "Remote Palantir Foundry Data Engineer - AIP Focus",
+   "empresa": "CGC",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5986082406?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "Datos",
+   "nivel": "Posible junior",
+   "espana": true,
+   "puntos": 59,
+   "motivos": [
+    "remoto desde España",
+    "encaja: python, sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "pide 2+ años de experiencia",
@@ -1245,11 +1306,11 @@
     "spark",
     "sql"
    ],
-   "id": "46e7017cf72a",
+   "id": "156b08efa72b",
    "titulo": "Data Engineer Trainee",
    "empresa": "Miratech",
-   "ubicacion": "Barcelona, España",
-   "url": "https://www.adzuna.es/details/5978046806?utm_medium=api",
+   "ubicacion": "Valencia, España",
+   "url": "https://www.adzuna.es/details/5978046795?utm_medium=api",
    "fuente": "Adzuna",
    "fecha": "2026-11-25",
    "area": "Datos",
@@ -1265,7 +1326,7 @@
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-10"
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1319,36 +1380,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-04"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "kubernetes",
-    "python"
-   ],
-   "id": "5be07e54e894",
-   "titulo": "Full-Stack Engineer (Back-End Leaning)",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Bulgaria, Germany, Ireland, Netherlands, Poland, Portugal, Spain, UK, USA",
-   "url": "https://jobicy.com/jobs/154018-full-stack-engineer-back-end-leaning",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-10",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 54,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, agents"
-   ],
-   "avisos": [
-    "menciona certificaciones"
-   ],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-10"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1608,32 +1639,60 @@
    "vista_desde": "2026-12-03"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
    "tecnologias": [
-    "python"
+    "c++",
+    "cuda",
+    "machine learning",
+    "pytorch"
    ],
-   "id": "51bd9a3fc342",
-   "titulo": "Ingeniero/a aeroespacial Junior con Python",
-   "empresa": "The Ct Engineering Group",
-   "ubicacion": "Getafe, Madrid, España",
-   "url": "https://www.adzuna.es/details/5974984571?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-22",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 50,
+   "id": "40af2301c80f",
+   "titulo": "Machine Learning Engineer, TTS",
+   "empresa": "Cantina Labs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/160994-machine-learning-engineer-tts",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 49,
    "motivos": [
-    "junior",
-    "presencial fuera de León",
-    "encaja: python"
+    "remoto Europa/global",
+    "encaja: node, c++, machine learning, pytorch"
    ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
+   "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-11"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "c++",
+    "cuda",
+    "machine learning",
+    "pytorch"
+   ],
+   "id": "b51467490a57",
+   "titulo": "Machine Learning Engineer, Voice Conversion",
+   "empresa": "Cantina Labs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/160999-machine-learning-engineer-voice-conversion",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 49,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: node, c++, machine learning, pytorch"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1724,34 +1783,6 @@
   {
    "descartada": "no es junior ni prácticas",
    "zona": "leon",
-   "tecnologias": [
-    "azure",
-    "oracle"
-   ],
-   "id": "d1a50be4edcf",
-   "titulo": "Experto en Ciberseguridad: Gestión de Accesos | Remoto",
-   "empresa": "Aderen",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5983287433?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-30",
-   "area": "Ciberseguridad",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 48,
-   "motivos": [
-    "León",
-    "encaja: api, oracle"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
    "tecnologias": [],
    "id": "192a5a420b77",
    "titulo": "Remote Commercial Excellence Analyst, AI & Analytics",
@@ -1796,36 +1827,31 @@
    "vista_desde": "2026-11-30"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
    "tecnologias": [
-    "aws",
-    "devops",
-    "javascript",
-    "node.js",
-    "react",
-    "typescript"
+    "jira",
+    "pandas"
    ],
-   "id": "25521fcb8031",
-   "titulo": "Full Stack Engineer",
-   "empresa": "infisical",
-   "ubicacion": "Brazil, Canada, Europe, USA",
-   "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-09",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": false,
+   "id": "c9738e5b7d78",
+   "titulo": "Associate, Business Analyst",
+   "empresa": "Bitpanda",
+   "ubicacion": "Barcelona, Spain",
+   "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5035995101",
+   "fuente": "Greenhouse",
+   "fecha": "2026-11-30",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
    "puntos": 47,
    "motivos": [
-    "remoto Europa/global",
-    "encaja: javascript, node, node.js, rest"
+    "junior",
+    "presencial fuera de León",
+    "encaja: rest"
    ],
    "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-09"
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -1908,31 +1934,6 @@
   {
    "descartada": "presencial fuera de León",
    "zona": "otra",
-   "tecnologias": [],
-   "id": "683fea4e3f8e",
-   "titulo": "Discover I 2027-2028 Operational Quality Horizontal Tail Plane Intern",
-   "empresa": "Randstad España",
-   "ubicacion": "Getafe, Madrid, España",
-   "url": "https://www.adzuna.es/details/5997727202?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-10",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 46,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-10"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
    "tecnologias": [
     "jira"
    ],
@@ -1956,6 +1957,31 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-30"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "683fea4e3f8e",
+   "titulo": "Discover I 2027-2028 Operational Quality Horizontal Tail Plane Intern",
+   "empresa": "Randstad España",
+   "ubicacion": "Getafe, Madrid, España",
+   "url": "https://www.adzuna.es/details/5997727202?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-10",
+   "area": "TI general",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 46,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-10"
   },
   {
    "descartada": "presencial fuera de León",
@@ -2156,6 +2182,61 @@
    "vista_desde": "2026-12-04"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "angular",
+    "oracle",
+    "php",
+    "sql"
+   ],
+   "id": "16286235c53d",
+   "titulo": "Advanced Full-Stack Software Engineer (Angular / PHP / Oracle PL/SQL) | EU Institutions | Remote (EU)",
+   "empresa": "Ayesa Digital",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5999562418?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-11",
+   "area": "Datos",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "remoto desde España",
+    "encaja: sql, oracle"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "b0afb7f194bb",
+   "titulo": "AI Junior Specialist - Madrid based",
+   "empresa": "Radisson Hotel Group",
+   "ubicacion": "Madrid, España",
+   "url": "https://www.adzuna.es/details/5998821939?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
@@ -2256,30 +2337,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-06"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "996ebc0214c0",
-   "titulo": "Experto En Ciberseguridad - €240 - €250 Al Día - Remoto",
-   "empresa": "Aderen",
-   "ubicacion": "León, Castilla y León, España",
-   "url": "https://www.adzuna.es/details/5982567309?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-29",
-   "area": "Ciberseguridad",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-11-30"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2497,6 +2554,37 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "pide 3+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [
+    "javascript",
+    "linux",
+    "node.js",
+    "postgresql",
+    "react",
+    "sql",
+    "vue"
+   ],
+   "id": "62dd677d8de6",
+   "titulo": "Support Engineer (EMEA - Weekends)",
+   "empresa": "Supabase",
+   "ubicacion": "EMEA",
+   "url": "https://jobicy.com/jobs/152811-support-engineer-emea-weekends",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "Sistemas",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 41,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: javascript, node, node.js, linux, sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
+  },
+  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -2545,31 +2633,6 @@
    "motivos": [
     "remoto desde España",
     "encaja: java"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-09"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "4aaa0714b6f9",
-   "titulo": "Junior/Mid CyberSecurity Engineer | Data Loss Prevention (DLP) | €45K - €55K",
-   "empresa": "Joppy",
-   "ubicacion": "Barcelona, Cataluña, España",
-   "url": "https://www.adzuna.es/details/5995887697?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-09",
-   "area": "Ciberseguridad",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 40,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
    ],
    "avisos": [
     "descripción parcial: lee los requisitos completos en la oferta"
@@ -2690,6 +2753,31 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-10"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "3bd3d4d1cd79",
+   "titulo": "Junior Frontend Engineer 100% (f/m/d)",
+   "empresa": "JULIUS BAER",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5997772357?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-10",
+   "area": "Desarrollo",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "presencial fuera de León",
@@ -2819,33 +2907,6 @@
    "vista_desde": "2026-12-08"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "machine learning"
-   ],
-   "id": "62dd57689bf9",
-   "titulo": "Data Scientist",
-   "empresa": "Fujitsu Limited",
-   "ubicacion": "Tarragona, Cataluña, España",
-   "url": "https://www.adzuna.es/details/5993323691?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-07",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "remoto desde España",
-    "encaja: machine learning"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-07"
-  },
-  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
@@ -2948,62 +3009,26 @@
   {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "java",
-    "spring boot",
-    "typescript"
-   ],
-   "id": "8a3e27561225",
-   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
-   "empresa": "Michael Page",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/5984696895?utm_medium=api",
+   "tecnologias": [],
+   "id": "538578274242",
+   "titulo": "Remote AI Cybersecurity Analyst — Flexible Contract",
+   "empresa": "Alignerr Corp.",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5997737658?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Desarrollo",
+   "fecha": "2026-12-10",
+   "area": "IA",
    "nivel": "Sin nivel",
    "espana": true,
    "puntos": 38,
    "motivos": [
-    "remoto desde España",
-    "encaja: java, rest"
+    "remoto desde España"
    ],
    "avisos": [
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-02"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "java",
-    "spring boot",
-    "typescript"
-   ],
-   "id": "19130ddad3e4",
-   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
-   "empresa": "",
-   "ubicacion": "Pozuelo de Alarcón, Madrid, España",
-   "url": "https://www.adzuna.es/details/5984152868?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "remoto desde España",
-    "encaja: java, rest"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-03"
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -3156,6 +3181,31 @@
    "vista_desde": "2026-12-02"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "f0b09128a248",
+   "titulo": "Machine Learning Engineer, Core Evaluations",
+   "empresa": "Cantina Labs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/160991-machine-learning-engineer-core-evaluations",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-11",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 37,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: machine learning"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-11"
+  },
+  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -3251,55 +3301,33 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "oracle"
+    "aws",
+    "graphql",
+    "kotlin",
+    "node.js",
+    "postgresql",
+    "react",
+    "terraform",
+    "typescript"
    ],
-   "id": "8dd1a4f4adb4",
-   "titulo": "Developer Oracle (100% remoto con residencia en Madrid)",
-   "empresa": "TRC INFORMATICA SL",
-   "ubicacion": "Coslada, Madrid, España",
-   "url": "https://www.adzuna.es/details/5996459156?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-09",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 36,
-   "motivos": [
-    "remoto desde España",
-    "encaja: oracle"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-10"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "llm",
-    "python",
-    "sql"
-   ],
-   "id": "47881379edda",
-   "titulo": "Growth Analyst (m/f/d)",
-   "empresa": "Kayzen",
-   "ubicacion": "EMEA, LATAM",
-   "url": "https://jobicy.com/jobs/160694-growth-analyst-m-f-d",
+   "id": "a430e0d66d07",
+   "titulo": "Software Engineer - Console",
+   "empresa": "XBOW",
+   "ubicacion": "Argentina, Europe, USA",
+   "url": "https://jobicy.com/jobs/160794-software-engineer-console",
    "fuente": "Jobicy",
-   "fecha": "2026-12-10",
-   "area": "Datos",
+   "fecha": "2026-12-11",
+   "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": false,
    "puntos": 35,
    "motivos": [
     "remoto Europa/global",
-    "encaja: python, sql, llm"
+    "encaja: node, node.js, rest, api"
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-10"
+   "vista_desde": "2026-12-11"
   },
   {
    "descartada": "no es junior ni prácticas",
