@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-12T22:18:11+00:00",
- "leidas": 6283,
+ "generado": "2026-12-13T21:44:51+00:00",
+ "leidas": 6279,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 696,
+  "adzuna": 688,
   "lever": 100,
   "remotive": 36,
   "jobicy": 150,
-  "arbeitnow": 16,
+  "arbeitnow": 11,
   "himalayas": 20,
-  "greenhouse": 5265
+  "greenhouse": 5274
  },
  "descartes": {
-  "presencial fuera de León": 544,
-  "no es junior ni prácticas": 261,
-  "pide años de experiencia": 29,
-  "exige otro idioma": 16,
-  "pide titulación terminada": 40
+  "presencial fuera de León": 555,
+  "no es junior ni prácticas": 260,
+  "pide años de experiencia": 26,
+  "pide titulación terminada": 44,
+  "exige otro idioma": 15
  },
  "tecnologias_conocidas": [
   "python",
@@ -773,38 +773,6 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "ci/cd",
-    "gcp",
-    "kubernetes",
-    "python",
-    "terraform",
-    "typescript"
-   ],
-   "id": "e2d209503a26",
-   "titulo": "Internal Developer Experience Engineer",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Croatia, Czechia, Hungary, Ireland, Poland, Spain, Switzerland, UK",
-   "url": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-11",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 61,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, agents"
-   ],
-   "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-11"
-  },
-  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -1158,34 +1126,6 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "ci/cd",
-    "elasticsearch",
-    "gcp",
-    "langchain",
-    "llm"
-   ],
-   "id": "45e7d1338418",
-   "titulo": "AI Engineer - Remote Europe",
-   "empresa": "Reedsy",
-   "ubicacion": "France, Netherlands, Poland, Portugal, Spain, UK",
-   "url": "https://jobicy.com/jobs/161268-ai-engineer-remote-europe",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-12",
-   "area": "IA",
-   "nivel": "Posible junior",
-   "espana": true,
-   "puntos": 55,
-   "motivos": [
-    "remoto desde España"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-12"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
     "aws",
     "python"
    ],
@@ -1421,13 +1361,13 @@
     "python",
     "rust"
    ],
-   "id": "59489850b80f",
+   "id": "9c76be011e6c",
    "titulo": "Junior Ubuntu Software Engineer",
    "empresa": "Canonical",
-   "ubicacion": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
-   "fuente": "Greenhouse",
-   "fecha": "2025-11-07",
+   "ubicacion": "EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-13",
    "area": "Desarrollo",
    "nivel": "Junior",
    "espana": false,
@@ -1441,7 +1381,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-11-24"
+   "vista_desde": "2026-12-13"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1611,6 +1551,34 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "llm",
+    "rag"
+   ],
+   "id": "55c8783475e5",
+   "titulo": "Fullstack Ia & Microservicios Watson, 100% En Remoto",
+   "empresa": "Jobbydoo",
+   "ubicacion": "Málaga, Andalucía, España",
+   "url": "https://www.adzuna.es/details/5986076040?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 48,
+   "motivos": [
+    "remoto desde España",
+    "encaja: agentes, rag"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-13"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1994,34 +1962,6 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
-    "aws",
-    "llm",
-    "python",
-    "rag"
-   ],
-   "id": "5080351fdaf6",
-   "titulo": "AI Engineer – IA Generativa, LLMs y Sistemas Multiagente | Python & AWS",
-   "empresa": "BCNC Group",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/6000626928?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-12",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 45,
-   "motivos": [
-    "presencial fuera de León",
-    "encaja: python, agentes, rag"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-12"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
     "salesforce",
     "tableau"
    ],
@@ -2147,6 +2087,31 @@
   {
    "descartada": "presencial fuera de León",
    "zona": "otra",
+   "tecnologias": [],
+   "id": "3b328ba66e18",
+   "titulo": "Junior AI Engineer (H/F) - CDI - Madrid",
+   "empresa": "Selectra",
+   "ubicacion": "Madrid, Comunidad de Madrid, España",
+   "url": "https://www.adzuna.es/details/5993316297?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-07",
+   "area": "IA",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-13"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
    "tecnologias": [
     "python"
    ],
@@ -2267,31 +2232,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-06"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "javascript"
-   ],
-   "id": "bd151d545489",
-   "titulo": "Programador/a OpenText Exstream / StreamServe – 100% Remoto",
-   "empresa": "TECDATA ENGINEERING",
-   "ubicacion": "Spain",
-   "url": "https://himalayas.app/companies/tecdata-engineering/jobs/programador-a-opentext-exstream-streamserve-100-remoto?utm_source=api",
-   "fuente": "Himalayas",
-   "fecha": "2026-12-12",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 43,
-   "motivos": [
-    "remoto desde España",
-    "encaja: javascript"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-12"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2494,34 +2434,6 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    ".net",
-    "javascript"
-   ],
-   "id": "0e2d882d6459",
-   "titulo": "Full Stack (.Net Core/Javascript)",
-   "empresa": "Aubay",
-   "ubicacion": "Vitoria-Gasteiz, Álava, España",
-   "url": "https://www.adzuna.es/details/5994466423?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-08",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 40,
-   "motivos": [
-    "remoto desde España",
-    "encaja: javascript"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-10"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
     "ci/cd",
     "git",
     "javascript",
@@ -2547,6 +2459,30 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "1ff61663cdac",
+   "titulo": "Remote AI Security Engineer — Secure AI from the Start",
+   "empresa": "Tec Gurus",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6002475323?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-13",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-13"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2751,6 +2687,36 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-11"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "angular",
+    "java",
+    "spring boot",
+    "typescript"
+   ],
+   "id": "8a3e27561225",
+   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
+   "empresa": "Michael Page",
+   "ubicacion": "Madrid, España",
+   "url": "https://www.adzuna.es/details/5984696895?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-01",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "remoto desde España",
+    "encaja: java, rest"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-13"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2995,27 +2961,31 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "bfe350ad47e4",
-   "titulo": "Consultor Microsoft Copilot Studio & Power Platform | Desarrollo de Agentes IA (H/M/X). Inglés B2. Híbrido Madrid.",
-   "empresa": "Experis España",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/6000620706?utm_medium=api",
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "oracle"
+   ],
+   "id": "f3d020203a6f",
+   "titulo": "Developer Oracle (100% remoto con residencia en Madrid)",
+   "empresa": "Trc Informatica Sl",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6001004150?utm_medium=api",
    "fuente": "Adzuna",
    "fecha": "2026-12-12",
-   "area": "IA",
+   "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": true,
-   "puntos": 35,
+   "puntos": 36,
    "motivos": [
-    "presencial fuera de León",
-    "encaja: agentes"
+    "remoto desde España",
+    "encaja: oracle"
    ],
-   "avisos": [],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
    "a_favor": [],
-   "vista_desde": "2026-12-12"
+   "vista_desde": "2026-12-13"
   },
   {
    "descartada": "no es junior ni prácticas",
