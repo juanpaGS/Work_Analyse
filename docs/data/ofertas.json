@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-15T01:54:26+00:00",
- "leidas": 6240,
+ "generado": "2026-12-16T02:25:04+00:00",
+ "leidas": 6210,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 674,
+  "adzuna": 676,
   "lever": 99,
-  "remotive": 36,
+  "remotive": 33,
   "jobicy": 150,
   "arbeitnow": 20,
   "himalayas": 20,
-  "greenhouse": 5241
+  "greenhouse": 5212
  },
  "descartes": {
-  "presencial fuera de León": 528,
-  "no es junior ni prácticas": 273,
-  "pide años de experiencia": 40,
-  "pide titulación terminada": 43,
-  "exige otro idioma": 14
+  "presencial fuera de León": 533,
+  "no es junior ni prácticas": 263,
+  "pide años de experiencia": 31,
+  "pide titulación terminada": 41,
+  "exige otro idioma": 15
  },
  "tecnologias_conocidas": [
   "python",
@@ -324,7 +324,7 @@
    "tecnologias": [],
    "id": "75fafff25613",
    "titulo": "Técnico/A Junior De Reporting Y Data Analytics",
-   "empresa": "Schindler, S.A.",
+   "empresa": "Schindler",
    "ubicacion": "Madrid, Comunidad de Madrid, España",
    "url": "https://www.adzuna.es/details/5994475865?utm_medium=api",
    "fuente": "Adzuna",
@@ -694,7 +694,7 @@
    ],
    "id": "1bdd63c36514",
    "titulo": "AppSec Engineer",
-   "empresa": "FeverUp",
+   "empresa": "Fever",
    "ubicacion": "Remote Spain",
    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048585101",
    "fuente": "Greenhouse",
@@ -1170,6 +1170,33 @@
    "vista_desde": "2026-12-15"
   },
   {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "python",
+    "sql"
+   ],
+   "id": "1274898a26d6",
+   "titulo": "Junior Treasury ALM Analyst",
+   "empresa": "Ebury",
+   "ubicacion": "Madrid",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5073646101",
+   "fuente": "Greenhouse",
+   "fecha": "2026-12-10",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 55,
+   "motivos": [
+    "junior",
+    "presencial fuera de León",
+    "encaja: python, sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
+  },
+  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -1205,7 +1232,7 @@
    ],
    "id": "b2ead836577f",
    "titulo": "Embedded Software Intern - R&D (Granada, Wireless Timing)",
-   "empresa": "Safran - Navigation & Timing",
+   "empresa": "Safran Group",
    "ubicacion": "España, España",
    "url": "https://www.adzuna.es/details/5986096607?utm_medium=api",
    "fuente": "Adzuna",
@@ -1408,13 +1435,13 @@
     "python",
     "rust"
    ],
-   "id": "9c76be011e6c",
+   "id": "59489850b80f",
    "titulo": "Junior Ubuntu Software Engineer",
    "empresa": "Canonical",
-   "ubicacion": "EMEA, LATAM, Canada, USA",
-   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-13",
+   "ubicacion": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+   "fuente": "Greenhouse",
+   "fecha": "2025-11-07",
    "area": "Desarrollo",
    "nivel": "Junior",
    "espana": false,
@@ -1428,7 +1455,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-13"
+   "vista_desde": "2026-12-16"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1448,7 +1475,7 @@
    ],
    "id": "3b566bf23e15",
    "titulo": "Graduate Software Engineer",
-   "empresa": "FeverUp",
+   "empresa": "Fever",
    "ubicacion": "Spain",
    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4951979101",
    "fuente": "Greenhouse",
@@ -1500,7 +1527,7 @@
    ],
    "id": "4c73d2c9c6c9",
    "titulo": "GRC Engineer",
-   "empresa": "FeverUp",
+   "empresa": "Fever",
    "ubicacion": "Remote Spain",
    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048544101",
    "fuente": "Greenhouse",
@@ -1548,7 +1575,7 @@
    "tecnologias": [],
    "id": "8358f32b8930",
    "titulo": "Embedded Software Engineer (Internship) Granada, Spain",
-   "empresa": "Safran - Navigation & Timing",
+   "empresa": "Safran Group",
    "ubicacion": "España, España",
    "url": "https://www.adzuna.es/details/5986082996?utm_medium=api",
    "fuente": "Adzuna",
@@ -1736,7 +1763,7 @@
    ],
    "id": "8c9d6eb7f5a4",
    "titulo": "Cybersecurity Engineer",
-   "empresa": "FeverUp",
+   "empresa": "Fever",
    "ubicacion": "Remote Spain",
    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048003101",
    "fuente": "Greenhouse",
@@ -1976,6 +2003,28 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "exige otro idioma (german)",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "8649f2139d31",
+   "titulo": "HQ - AI Business Analyst (German-speaking)",
+   "empresa": "Jobandtalent",
+   "ubicacion": "Madrid HQ, ES (remote)",
+   "url": "https://jobs.lever.co/jobandtalent/f3a0f9dc-e563-42a0-8c2d-f2d7264ce3a3",
+   "fuente": "Lever",
+   "fecha": "2026-07-02",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 45,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2228,6 +2277,30 @@
   },
   {
    "descartada": "no es junior ni prácticas",
+   "zona": "leon",
+   "tecnologias": [],
+   "id": "1550a2bd34ed",
+   "titulo": "Ingeniero/A De Software Frontend (Web/Cloud)",
+   "empresa": "HP",
+   "ubicacion": "León, España",
+   "url": "https://www.adzuna.es/details/6005650145?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-16",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 42,
+   "motivos": [
+    "León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
     "c++",
@@ -2264,6 +2337,33 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
+    "java"
+   ],
+   "id": "a05d3509e649",
+   "titulo": "Ingeniero/a de Software Java y Cloud. Remoto",
+   "empresa": "eXperience IT Solutions",
+   "ubicacion": "Andalucía, España, España",
+   "url": "https://www.adzuna.es/details/6004986567?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-15",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 40,
+   "motivos": [
+    "remoto desde España",
+    "encaja: java"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
     "angular",
     "java"
    ],
@@ -2287,6 +2387,59 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-09"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "bash",
+    "git",
+    "jira",
+    "linux",
+    "powershell",
+    "python",
+    "wireshark"
+   ],
+   "id": "68857248dd77",
+   "titulo": "Offensive Security Engineer",
+   "empresa": "Sporty Group",
+   "ubicacion": "Europe",
+   "url": "https://jobicy.com/jobs/149060-offensive-security-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-15",
+   "area": "Ciberseguridad",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 39,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: python, linux, git, api, wireshark"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
+  },
+  {
+   "descartada": "pide 5+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "4805ac3efee9",
+   "titulo": "Adobe Customer Journey Analytics (CJA)",
+   "empresa": "IRIUM",
+   "ubicacion": "Spain",
+   "url": "https://himalayas.app/companies/irium/jobs/adobe-customer-journey-analytics-cja?utm_source=api",
+   "fuente": "Himalayas",
+   "fecha": "2026-12-16",
+   "area": "Datos",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 39,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -2317,6 +2470,34 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "llm",
+    "ruby"
+   ],
+   "id": "59345d1dff8f",
+   "titulo": "Ruby Developer (Remote)",
+   "empresa": "Hire Feed",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6004986683?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-15",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "remoto desde España",
+    "encaja: llm"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-16"
   },
   {
    "descartada": "presencial fuera de León",
