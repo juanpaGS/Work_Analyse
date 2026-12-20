@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-19T12:17:27+00:00",
- "leidas": 6088,
+ "generado": "2026-12-20T12:25:41+00:00",
+ "leidas": 6098,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 650,
+  "adzuna": 661,
   "lever": 94,
-  "remotive": 39,
+  "remotive": 42,
   "jobicy": 150,
-  "arbeitnow": 12,
+  "arbeitnow": 16,
   "himalayas": 20,
-  "greenhouse": 5123
+  "greenhouse": 5115
  },
  "descartes": {
-  "presencial fuera de León": 510,
-  "no es junior ni prácticas": 263,
-  "pide años de experiencia": 31,
+  "presencial fuera de León": 511,
+  "no es junior ni prácticas": 294,
+  "pide años de experiencia": 26,
   "exige otro idioma": 16,
   "pide titulación terminada": 40
  },
@@ -598,38 +598,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-19"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "airflow",
-    "etl",
-    "gcp",
-    "python",
-    "sql",
-    "terraform"
-   ],
-   "id": "a7eb86076eb1",
-   "titulo": "Data Engineer",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Bulgaria, France, Hungary, Italy, Netherlands, Poland, Spain, UK",
-   "url": "https://jobicy.com/jobs/169638-data-engineer-8",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-17",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 65,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, sql, agents"
-   ],
-   "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-18"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -1277,43 +1245,6 @@
    "vista_desde": "2026-11-30"
   },
   {
-   "descartada": "pide 5+ años de experiencia",
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "azure",
-    "gcp",
-    "langchain",
-    "llm",
-    "machine learning",
-    "numpy",
-    "pandas",
-    "python",
-    "pytorch",
-    "rag",
-    "scikit-learn",
-    "tensorflow"
-   ],
-   "id": "678f18bdaa77",
-   "titulo": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
-   "empresa": "Udacity",
-   "ubicacion": "APAC, EMEA, Canada, Europe, USA",
-   "url": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-18",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 51,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: python, api, rag, machine learning, pytorch"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-18"
-  },
-  {
    "descartada": "pide 3+ años de experiencia",
    "zona": "remoto",
    "tecnologias": [
@@ -1339,6 +1270,31 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-12-07"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "e2036dfeaa7a",
+   "titulo": "Software Engineering Intern",
+   "empresa": "Akamai",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6012197744?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-20",
+   "area": "Desarrollo",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 50,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-20"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1427,30 +1383,6 @@
   },
   {
    "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "71c291f67ca1",
-   "titulo": "Cloud Security & AI Security Engineer – Remoto",
-   "empresa": "IT Partner",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/6009623738?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-18",
-   "area": "IA",
-   "nivel": "Posible junior",
-   "espana": true,
-   "puntos": 48,
-   "motivos": [
-    "remoto desde España"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-18"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
    "zona": "leon",
    "tecnologias": [
     "typescript"
@@ -1527,6 +1459,31 @@
    "vista_desde": "2026-11-30"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "477fbabec90d",
+   "titulo": "Full-Stack Engineer - Creative Agents",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Europe",
+   "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-20",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 47,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: agents"
+   ],
+   "avisos": [],
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-12-20"
+  },
+  {
    "descartada": "pide 3+ años de experiencia",
    "zona": "remoto",
    "tecnologias": [
@@ -1553,31 +1510,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-30"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "0ed204c0379b",
-   "titulo": "Becario/a - Selección & Talent Acquisition",
-   "empresa": "GHC",
-   "ubicacion": "Barcelona, España",
-   "url": "https://www.adzuna.es/details/5998187690?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-10",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 46,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-10"
   },
   {
    "descartada": "presencial fuera de León",
@@ -2502,6 +2434,31 @@
    "vista_desde": "2026-12-02"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "39dc3c105ddf",
+   "titulo": "Developer Experience Engineer",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/155936-developer-experience-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-20",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 37,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: api, agents"
+   ],
+   "avisos": [],
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-12-20"
+  },
+  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -2620,6 +2577,36 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-19"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "kubernetes",
+    "python"
+   ],
+   "id": "dd871e684c3a",
+   "titulo": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Europe, USA",
+   "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-20",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 36,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: python, api, agents"
+   ],
+   "avisos": [
+    "menciona certificaciones"
+   ],
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-12-20"
   },
   {
    "descartada": "no es junior ni prácticas",
