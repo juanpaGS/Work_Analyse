@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-21T15:31:07+00:00",
- "leidas": 5759,
- "nuevas": 1,
+ "generado": "2026-12-22T14:08:29+00:00",
+ "leidas": 5735,
+ "nuevas": 0,
  "fuentes": {
-  "adzuna": 358,
-  "lever": 93,
+  "adzuna": 352,
+  "lever": 96,
   "remotive": 39,
   "jobicy": 150,
-  "arbeitnow": 7,
+  "arbeitnow": 19,
   "himalayas": 20,
-  "greenhouse": 5092
+  "greenhouse": 5059
  },
  "descartes": {
-  "presencial fuera de León": 467,
-  "no es junior ni prácticas": 241,
-  "pide años de experiencia": 19,
+  "presencial fuera de León": 456,
+  "no es junior ni prácticas": 240,
+  "pide años de experiencia": 18,
   "exige otro idioma": 14,
-  "pide titulación terminada": 40
+  "pide titulación terminada": 42
  },
  "tecnologias_conocidas": [
   "python",
@@ -161,39 +161,6 @@
    "a_favor": [],
    "resumen": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [
-    "android",
-    "ios",
-    "llm",
-    "python"
-   ],
-   "id": "e5bfc535c2f5",
-   "titulo": "Product Security Engineer - Junior+",
-   "empresa": "Banco Plata, S.A., Institución de Banca Múltiple",
-   "ubicacion": "Worldwide",
-   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
-   "fuente": "Himalayas",
-   "fecha": "2026-12-21",
-   "area": "Ciberseguridad",
-   "nivel": "Junior",
-   "espana": false,
-   "puntos": 55,
-   "motivos": [
-    "junior",
-    "remoto Europa/global",
-    "encaja: python, api, llm, agents"
-   ],
-   "avisos": [
-    "pide 1 año de experiencia",
-    "menciona certificaciones"
-   ],
-   "a_favor": [],
-   "resumen": "We are looking for a Product Security Engineer to join our Product Security team. The Product Security team serves as the single point of contact for product security matters and owns security risks across Plata’s customer-facing products, including web applications, iOS and Andr",
-   "vista_desde": "2026-12-21"
   },
   {
    "descartada": "presencial fuera de León",
@@ -654,13 +621,13 @@
     "linux",
     "ruby"
    ],
-   "id": "7a4906dc6bf5",
+   "id": "ed9228265ff5",
    "titulo": "Associate Linux Support Engineer",
    "empresa": "Canonical",
-   "ubicacion": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
-   "fuente": "Greenhouse",
-   "fecha": "2025-02-10",
+   "ubicacion": "Anywhere",
+   "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-22",
    "area": "Sistemas",
    "nivel": "Junior",
    "espana": false,
@@ -674,7 +641,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-11-24"
+   "vista_desde": "2026-12-22"
   },
   {
    "descartada": "pide titulación terminada",
@@ -1039,6 +1006,41 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "pide 3+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "azure",
+    "ci/cd",
+    "devops",
+    "docker",
+    "gcp",
+    "kubernetes",
+    "node.js",
+    "python",
+    "rest api",
+    "sql"
+   ],
+   "id": "aa95c0602bc9",
+   "titulo": "Backend Software Engineer",
+   "empresa": "Northflank",
+   "ubicacion": "Europe",
+   "url": "https://jobicy.com/jobs/150975-backend-software-engineer-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-22",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": false,
+   "puntos": 45,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: python, node, node.js, docker, sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-22"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -1088,84 +1090,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-11"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "31e60d6667c9",
-   "titulo": "Junior AI Engineer (H/F) - VIE- Madrid",
-   "empresa": "Selectra",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5995846910?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-09",
-   "area": "IA",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "abd29907649f",
-   "titulo": "Junior AI Engineer (H/F) - CDI - Madrid",
-   "empresa": "Selectra",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5992212449?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-06",
-   "area": "IA",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "python"
-   ],
-   "id": "0a4b6a653117",
-   "titulo": "Desarrollador/a de software junior",
-   "empresa": "Gauss Research SL",
-   "ubicacion": "Alcalá de Henares, Madrid, España",
-   "url": "https://www.adzuna.es/details/5983274770?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-11-30",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "junior",
-    "presencial fuera de León",
-    "encaja: python"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-07"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1329,31 +1253,6 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "react",
-    "vue"
-   ],
-   "id": "826b745bcddb",
-   "titulo": "Full Stack Engineer",
-   "empresa": "BJAK",
-   "ubicacion": "Spain",
-   "url": "https://jobicy.com/jobs/163116-full-stack-engineer-10",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-19",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 39,
-   "motivos": [
-    "remoto desde España"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-19"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
     "ci/cd",
     "git",
     "javascript",
@@ -1384,13 +1283,13 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
-   "id": "ad99c826fbbf",
-   "titulo": "Junior Software Engineer",
-   "empresa": "Prima",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/6008088202?utm_medium=api",
+   "id": "a3a12acc6dd9",
+   "titulo": "Desarrollador/a COBOL Mainframe Junior",
+   "empresa": "Excelia, SL",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6016221348?utm_medium=api",
    "fuente": "Adzuna",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "area": "Desarrollo",
    "nivel": "Junior",
    "espana": true,
@@ -1403,32 +1302,7 @@
     "descripción parcial: lee los requisitos completos en la oferta"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "2a5ff18863e2",
-   "titulo": "Junior Data Management Developer",
-   "empresa": "Havas Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6006172068?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-16",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
+   "vista_desde": "2026-12-22"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1466,31 +1340,6 @@
    "url": "https://www.adzuna.es/details/5990934371?utm_medium=api",
    "fuente": "Adzuna",
    "fecha": "2026-12-05",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "9230a1df6444",
-   "titulo": "Junior Business Developer",
-   "empresa": "Clubfunding-Group",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/5987627464?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-03",
    "area": "Desarrollo",
    "nivel": "Junior",
    "espana": true,
@@ -1661,31 +1510,6 @@
    "vista_desde": "2026-12-02"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "39dc3c105ddf",
-   "titulo": "Developer Experience Engineer",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Europe, USA",
-   "url": "https://jobicy.com/jobs/155936-developer-experience-engineer",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-20",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 37,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: api, agents"
-   ],
-   "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-20"
-  },
-  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -1820,13 +1644,13 @@
     "python",
     "terraform"
    ],
-   "id": "c6f8e4c47052",
+   "id": "3abd74e7db23",
    "titulo": "Distributed Systems Testing Software Engineer, Python / Go",
    "empresa": "Canonical",
-   "ubicacion": "Home Based - Americas; Home based - EMEA",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/2969042",
-   "fuente": "Greenhouse",
-   "fecha": "2021-03-18",
+   "ubicacion": "Anywhere",
+   "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-22",
    "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": false,
@@ -1837,7 +1661,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-22"
   },
   {
    "descartada": "no es junior ni prácticas",
