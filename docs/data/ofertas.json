@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-22T14:08:29+00:00",
- "leidas": 5735,
+ "generado": "2026-12-23T13:55:08+00:00",
+ "leidas": 5694,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 352,
-  "lever": 96,
-  "remotive": 39,
+  "adzuna": 355,
+  "lever": 94,
+  "remotive": 36,
   "jobicy": 150,
-  "arbeitnow": 19,
+  "arbeitnow": 27,
   "himalayas": 20,
-  "greenhouse": 5059
+  "greenhouse": 5012
  },
  "descartes": {
-  "presencial fuera de León": 456,
-  "no es junior ni prácticas": 240,
-  "pide años de experiencia": 18,
+  "presencial fuera de León": 463,
+  "no es junior ni prácticas": 239,
+  "pide años de experiencia": 22,
   "exige otro idioma": 14,
   "pide titulación terminada": 42
  },
@@ -567,13 +567,13 @@
     "kubernetes",
     "python"
    ],
-   "id": "2e0aff419689",
+   "id": "4acf90abbb71",
    "titulo": "Security Engineer - Penetration Tester",
    "empresa": "Ebury",
    "ubicacion": "León",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5056786101",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5087693101",
    "fuente": "Greenhouse",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-23",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -584,7 +584,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-03"
+   "vista_desde": "2026-12-23"
   },
   {
    "descartada": "presencial fuera de León",
@@ -610,6 +610,31 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-12"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "3a9289edfcbf",
+   "titulo": "Advance Analytics & AI Trainee",
+   "empresa": "Almirall",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/5987629560?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-03",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 56,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-23"
   },
   {
    "descartada": "pide titulación terminada",
@@ -701,32 +726,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-12-16"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "62ff31905721",
-   "titulo": "Software Engineering INTERN",
-   "empresa": "Microsoft",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6008084620?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-17",
-   "area": "Desarrollo",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 52,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León",
-    "encaja: api"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
   },
   {
    "descartada": "pide titulación terminada",
@@ -882,31 +881,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "477fbabec90d",
-   "titulo": "Full-Stack Engineer - Creative Agents",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Europe",
-   "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-20",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 47,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: agents"
-   ],
-   "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-20"
   },
   {
    "descartada": "pide 3+ años de experiencia",
@@ -1308,6 +1282,31 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
+   "id": "2a5ff18863e2",
+   "titulo": "Junior Data Management Developer",
+   "empresa": "Havas Group",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6006172068?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-16",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-23"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
    "id": "37903dd470b3",
    "titulo": "FullStack Developer Junior",
    "empresa": "Sopra Steria",
@@ -1383,36 +1382,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-18"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "java",
-    "spring boot",
-    "typescript"
-   ],
-   "id": "19130ddad3e4",
-   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
-   "empresa": "",
-   "ubicacion": "Pozuelo de Alarcón, Madrid, España",
-   "url": "https://www.adzuna.es/details/5984152868?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-01",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "remoto desde España",
-    "encaja: java, rest"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1600,36 +1569,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "kubernetes",
-    "python"
-   ],
-   "id": "dd871e684c3a",
-   "titulo": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Europe, USA",
-   "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-20",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 36,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: python, api, agents"
-   ],
-   "avisos": [
-    "menciona certificaciones"
-   ],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-20"
   },
   {
    "descartada": "no es junior ni prácticas",
