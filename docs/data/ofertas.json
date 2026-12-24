@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-23T13:55:08+00:00",
- "leidas": 5694,
- "nuevas": 0,
+ "generado": "2026-12-24T13:58:37+00:00",
+ "leidas": 5656,
+ "nuevas": 1,
  "fuentes": {
   "adzuna": 355,
-  "lever": 94,
+  "lever": 91,
   "remotive": 36,
   "jobicy": 150,
-  "arbeitnow": 27,
+  "arbeitnow": 7,
   "himalayas": 20,
-  "greenhouse": 5012
+  "greenhouse": 4997
  },
  "descartes": {
-  "presencial fuera de León": 463,
+  "presencial fuera de León": 461,
   "no es junior ni prácticas": 239,
-  "pide años de experiencia": 22,
-  "exige otro idioma": 14,
+  "pide años de experiencia": 23,
+  "exige otro idioma": 15,
   "pide titulación terminada": 42
  },
  "tecnologias_conocidas": [
@@ -161,6 +161,34 @@
    "a_favor": [],
    "resumen": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": null,
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "b06434fe4bc8",
+   "titulo": "Social Media Management Intern",
+   "empresa": "Web Redefine",
+   "ubicacion": "Worldwide",
+   "url": "https://himalayas.app/companies/web-redefine/jobs/social-media-management-intern?utm_source=api",
+   "fuente": "Himalayas",
+   "fecha": "2026-12-24",
+   "area": "TI general",
+   "nivel": "Prácticas",
+   "espana": false,
+   "puntos": 58,
+   "motivos": [
+    "prácticas",
+    "remoto Europa/global"
+   ],
+   "avisos": [
+    "prácticas posiblemente NO remuneradas"
+   ],
+   "a_favor": [
+    "admite estudiantes o perfiles sin experiencia"
+   ],
+   "resumen": "Learn to run social media for brands, from idea to post to results. About Web Redefine Web Redefine is a Lucknow-based agency that builds business websites and provides SEO, AI-assisted content, workflow automation and digital marketing. Role overview You will help manage social ",
+   "vista_desde": "2026-12-24"
   },
   {
    "descartada": "presencial fuera de León",
@@ -355,35 +383,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "deep learning",
-    "llm",
-    "machine learning"
-   ],
-   "id": "9197d3c26106",
-   "titulo": "Machine Learning Engineer",
-   "empresa": "Jobgether",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6008091383?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-17",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 66,
-   "motivos": [
-    "remoto desde España",
-    "encaja: llm, agents, machine learning, deep learning"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
   },
   {
    "descartada": "presencial fuera de León",
@@ -612,31 +611,6 @@
    "vista_desde": "2026-12-12"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "3a9289edfcbf",
-   "titulo": "Advance Analytics & AI Trainee",
-   "empresa": "Almirall",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5987629560?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-03",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-23"
-  },
-  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -699,6 +673,43 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-28"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "angular",
+    "aws",
+    "elasticsearch",
+    "java",
+    "javascript",
+    "junit",
+    "kubernetes",
+    "mongodb",
+    "react",
+    "redis",
+    "spring boot",
+    "typescript",
+    "vue"
+   ],
+   "id": "f08d5b16aa83",
+   "titulo": "Full Stack Developer - Java & React (f/m/d)",
+   "empresa": "ecosio",
+   "ubicacion": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+   "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-24",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 55,
+   "motivos": [
+    "remoto desde España",
+    "encaja: javascript, java, mongodb"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-24"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1044,6 +1055,31 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
+   "id": "ec9ef7080f90",
+   "titulo": "Group AI Transformation Associate",
+   "empresa": "Verisure",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6019717144?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-24",
+   "area": "IA",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 44,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-24"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
    "id": "b0afb7f194bb",
    "titulo": "AI Junior Specialist - Madrid based",
    "empresa": "Radisson Hotel Group",
@@ -1307,31 +1343,6 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
-   "id": "37903dd470b3",
-   "titulo": "FullStack Developer Junior",
-   "empresa": "Sopra Steria",
-   "ubicacion": "Valencia, España",
-   "url": "https://www.adzuna.es/details/5993641496?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-07",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
    "id": "6c44c2ddf441",
    "titulo": "Junior Software Platform Integration Engineer",
    "empresa": "Airbus",
@@ -1352,6 +1363,31 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-21"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "9230a1df6444",
+   "titulo": "Junior Business Developer",
+   "empresa": "Clubfunding-Group",
+   "ubicacion": "Madrid, España",
+   "url": "https://www.adzuna.es/details/5987627464?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-03",
+   "area": "Desarrollo",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-24"
   },
   {
    "descartada": "no es junior ni prácticas",
