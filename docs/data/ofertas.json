@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T13:58:37+00:00",
- "leidas": 5656,
- "nuevas": 1,
+ "generado": "2026-12-25T13:54:11+00:00",
+ "leidas": 5651,
+ "nuevas": 0,
  "fuentes": {
-  "adzuna": 355,
+  "adzuna": 354,
   "lever": 91,
   "remotive": 36,
   "jobicy": 150,
-  "arbeitnow": 7,
+  "arbeitnow": 13,
   "himalayas": 20,
-  "greenhouse": 4997
+  "greenhouse": 4987
  },
  "descartes": {
-  "presencial fuera de León": 461,
-  "no es junior ni prácticas": 239,
-  "pide años de experiencia": 23,
+  "presencial fuera de León": 464,
+  "no es junior ni prácticas": 226,
+  "pide años de experiencia": 18,
   "exige otro idioma": 15,
   "pide titulación terminada": 42
  },
@@ -161,34 +161,6 @@
    "a_favor": [],
    "resumen": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": null,
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "b06434fe4bc8",
-   "titulo": "Social Media Management Intern",
-   "empresa": "Web Redefine",
-   "ubicacion": "Worldwide",
-   "url": "https://himalayas.app/companies/web-redefine/jobs/social-media-management-intern?utm_source=api",
-   "fuente": "Himalayas",
-   "fecha": "2026-12-24",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": false,
-   "puntos": 58,
-   "motivos": [
-    "prácticas",
-    "remoto Europa/global"
-   ],
-   "avisos": [
-    "prácticas posiblemente NO remuneradas"
-   ],
-   "a_favor": [
-    "admite estudiantes o perfiles sin experiencia"
-   ],
-   "resumen": "Learn to run social media for brands, from idea to post to results. About Web Redefine Web Redefine is a Lucknow-based agency that builds business websites and provides SEO, AI-assisted content, workflow automation and digital marketing. Role overview You will help manage social ",
-   "vista_desde": "2026-12-24"
   },
   {
    "descartada": "presencial fuera de León",
@@ -383,6 +355,34 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "machine learning"
+   ],
+   "id": "ca9c1828961c",
+   "titulo": "Beca Ingeniero/A De Machine Learning Para Robótica | Renault",
+   "empresa": "Renault Group",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6020681872?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-25",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 68,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León",
+    "encaja: machine learning"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-25"
   },
   {
    "descartada": "presencial fuera de León",
@@ -609,6 +609,56 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-12"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "8220dbb08f59",
+   "titulo": "Beca Ingeniero/A De Ia Agéntica Industrial | Renault",
+   "empresa": "Renault Group",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6020680000?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-25",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 56,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-25"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "e6c183c130b4",
+   "titulo": "BECA INGENIERO/A DE IA AGÉNTICA INDUSTRIAL | RENAULT",
+   "empresa": "Renault Group España",
+   "ubicacion": "Palencia, España",
+   "url": "https://www.adzuna.es/details/6020007964?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-24",
+   "area": "IA",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 56,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-25"
   },
   {
    "descartada": "pide titulación terminada",
@@ -922,6 +972,33 @@
    "vista_desde": "2026-11-30"
   },
   {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "computer vision"
+   ],
+   "id": "0134d6f2ca30",
+   "titulo": "BECA INGENIERO/A DE VISIÓN Y PERCEPCIÓN INDUSTRIAL | RENAULT",
+   "empresa": "Renault Group España",
+   "ubicacion": "Palencia, España",
+   "url": "https://www.adzuna.es/details/6020007961?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-24",
+   "area": "TI general",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 46,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-25"
+  },
+  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -989,41 +1066,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "pide 3+ años de experiencia",
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "azure",
-    "ci/cd",
-    "devops",
-    "docker",
-    "gcp",
-    "kubernetes",
-    "node.js",
-    "python",
-    "rest api",
-    "sql"
-   ],
-   "id": "aa95c0602bc9",
-   "titulo": "Backend Software Engineer",
-   "empresa": "Northflank",
-   "ubicacion": "Europe",
-   "url": "https://jobicy.com/jobs/150975-backend-software-engineer-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-22",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 45,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: python, node, node.js, docker, sql"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-22"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1293,6 +1335,31 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [],
+   "id": "9e04a4c6506c",
+   "titulo": "FullStack Developer Junior",
+   "empresa": "Sopra Steria",
+   "ubicacion": "Valencia, España",
+   "url": "https://www.adzuna.es/details/6019617443?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-24",
+   "area": "Desarrollo",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-25"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
    "id": "a3a12acc6dd9",
    "titulo": "Desarrollador/a COBOL Mainframe Junior",
    "empresa": "Excelia, SL",
@@ -1363,31 +1430,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-21"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "9230a1df6444",
-   "titulo": "Junior Business Developer",
-   "empresa": "Clubfunding-Group",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/5987627464?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-03",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-24"
   },
   {
    "descartada": "no es junior ni prácticas",
@@ -1619,13 +1661,13 @@
     "python",
     "terraform"
    ],
-   "id": "3abd74e7db23",
+   "id": "c6f8e4c47052",
    "titulo": "Distributed Systems Testing Software Engineer, Python / Go",
    "empresa": "Canonical",
-   "ubicacion": "Anywhere",
-   "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-22",
+   "ubicacion": "Home Based - Americas; Home based - EMEA",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/2969042",
+   "fuente": "Greenhouse",
+   "fecha": "2021-03-18",
    "area": "Desarrollo",
    "nivel": "Sin nivel",
    "espana": false,
@@ -1636,7 +1678,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-22"
+   "vista_desde": "2026-12-25"
   },
   {
    "descartada": "no es junior ni prácticas",
