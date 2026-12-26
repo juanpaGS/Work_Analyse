@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-25T13:54:11+00:00",
- "leidas": 5651,
+ "generado": "2026-12-26T13:12:31+00:00",
+ "leidas": 5630,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 354,
+  "adzuna": 337,
   "lever": 91,
-  "remotive": 36,
+  "remotive": 33,
   "jobicy": 150,
-  "arbeitnow": 13,
+  "arbeitnow": 14,
   "himalayas": 20,
-  "greenhouse": 4987
+  "greenhouse": 4985
  },
  "descartes": {
-  "presencial fuera de León": 464,
-  "no es junior ni prácticas": 226,
-  "pide años de experiencia": 18,
+  "presencial fuera de León": 463,
+  "no es junior ni prácticas": 207,
+  "pide años de experiencia": 17,
   "exige otro idioma": 15,
-  "pide titulación terminada": 42
+  "pide titulación terminada": 41
  },
  "tecnologias_conocidas": [
   "python",
@@ -357,6 +357,38 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "ci/cd",
+    "llm",
+    "machine learning",
+    "node.js",
+    "python",
+    "spark",
+    "typescript"
+   ],
+   "id": "16794ea9106b",
+   "titulo": "AI Engineer",
+   "empresa": "ShopFully",
+   "ubicacion": "Italy, Spain",
+   "url": "https://jobicy.com/jobs/171566-ai-engineer-9",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-25",
+   "area": "IA",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 73,
+   "motivos": [
+    "remoto desde España",
+    "encaja: python, node, node.js, rest, api"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-26"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -670,13 +702,13 @@
     "linux",
     "ruby"
    ],
-   "id": "ed9228265ff5",
+   "id": "7a4906dc6bf5",
    "titulo": "Associate Linux Support Engineer",
    "empresa": "Canonical",
-   "ubicacion": "Anywhere",
-   "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-22",
+   "ubicacion": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
+   "fuente": "Greenhouse",
+   "fecha": "2025-02-10",
    "area": "Sistemas",
    "nivel": "Junior",
    "espana": false,
@@ -690,7 +722,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-22"
+   "vista_desde": "2026-12-26"
   },
   {
    "descartada": "pide titulación terminada",
@@ -977,6 +1009,33 @@
    "tecnologias": [
     "computer vision"
    ],
+   "id": "052fdf1ce7fd",
+   "titulo": "Beca Ingeniero/A De Visión Y Percepción Industrial | Renault",
+   "empresa": "Renault Group",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6020681153?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-25",
+   "area": "TI general",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 46,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-26"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [
+    "computer vision"
+   ],
    "id": "0134d6f2ca30",
    "titulo": "BECA INGENIERO/A DE VISIÓN Y PERCEPCIÓN INDUSTRIAL | RENAULT",
    "empresa": "Renault Group España",
@@ -1217,30 +1276,6 @@
   },
   {
    "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "8c84914dad47",
-   "titulo": "Data Center Technician - Spain - León - On-site",
-   "empresa": "RM Staffing B.V.",
-   "ubicacion": "León, España",
-   "url": "https://www.adzuna.es/details/5989392594?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-04",
-   "area": "Datos",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 42,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-05"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
     "c++",
@@ -1478,13 +1513,13 @@
     "spark",
     "sql"
    ],
-   "id": "f4088aaad9bc",
+   "id": "806a3ed3eca8",
    "titulo": "MLOps Field Engineer",
    "empresa": "Canonical",
-   "ubicacion": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/6783943",
-   "fuente": "Greenhouse",
-   "fecha": "2025-04-10",
+   "ubicacion": "APAC, EMEA, LATAM, Canada, USA",
+   "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-25",
    "area": "IA",
    "nivel": "Sin nivel",
    "espana": false,
@@ -1497,7 +1532,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
+   "vista_desde": "2026-12-26"
   },
   {
    "descartada": "no es junior ni prácticas",
