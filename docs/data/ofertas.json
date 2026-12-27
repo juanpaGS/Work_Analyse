@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T13:12:31+00:00",
- "leidas": 5630,
+ "generado": "2026-12-27T13:25:18+00:00",
+ "leidas": 5621,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 337,
+  "adzuna": 328,
   "lever": 91,
   "remotive": 33,
   "jobicy": 150,
-  "arbeitnow": 14,
+  "arbeitnow": 17,
   "himalayas": 20,
-  "greenhouse": 4985
+  "greenhouse": 4982
  },
  "descartes": {
-  "presencial fuera de León": 463,
-  "no es junior ni prácticas": 207,
-  "pide años de experiencia": 17,
+  "presencial fuera de León": 460,
+  "no es junior ni prácticas": 224,
+  "pide años de experiencia": 29,
   "exige otro idioma": 15,
   "pide titulación terminada": 41
  },
@@ -362,31 +362,34 @@
    "tecnologias": [
     "aws",
     "ci/cd",
-    "llm",
+    "gcp",
+    "kubernetes",
+    "linux",
     "machine learning",
-    "node.js",
     "python",
-    "spark",
+    "terraform",
     "typescript"
    ],
-   "id": "16794ea9106b",
-   "titulo": "AI Engineer",
-   "empresa": "ShopFully",
-   "ubicacion": "Italy, Spain",
-   "url": "https://jobicy.com/jobs/171566-ai-engineer-9",
+   "id": "d582cd22fc57",
+   "titulo": "Infrastructure Security Engineer",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Belgium, Bulgaria, Croatia, Czechia, Denmark, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Spain, Sweden, UK",
+   "url": "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2",
    "fuente": "Jobicy",
-   "fecha": "2026-12-25",
-   "area": "IA",
+   "fecha": "2026-12-27",
+   "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
    "puntos": 73,
    "motivos": [
     "remoto desde España",
-    "encaja: python, node, node.js, rest, api"
+    "encaja: python, linux, agents, machine learning"
    ],
    "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-26"
+   "a_favor": [
+    "indica remuneración"
+   ],
+   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "presencial fuera de León",
@@ -534,6 +537,40 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-11"
+  },
+  {
+   "descartada": "pide 5+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "ci/cd",
+    "docker",
+    "gcp",
+    "kafka",
+    "kubernetes",
+    "llm",
+    "python",
+    "react",
+    "redis"
+   ],
+   "id": "c30cb61ba689",
+   "titulo": "Safety Engineer (Backend Leaning)",
+   "empresa": "Elevenlabs",
+   "ubicacion": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA",
+   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-27",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 61,
+   "motivos": [
+    "remoto desde España",
+    "encaja: python, docker, llm, agents"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "pide 2+ años de experiencia",
@@ -757,43 +794,6 @@
    "vista_desde": "2026-11-28"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "aws",
-    "elasticsearch",
-    "java",
-    "javascript",
-    "junit",
-    "kubernetes",
-    "mongodb",
-    "react",
-    "redis",
-    "spring boot",
-    "typescript",
-    "vue"
-   ],
-   "id": "f08d5b16aa83",
-   "titulo": "Full Stack Developer - Java & React (f/m/d)",
-   "empresa": "ecosio",
-   "ubicacion": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
-   "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-24",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 55,
-   "motivos": [
-    "remoto desde España",
-    "encaja: javascript, java, mongodb"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-24"
-  },
-  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -899,13 +899,13 @@
     "bash",
     "python"
    ],
-   "id": "4c73d2c9c6c9",
+   "id": "611f3bdda349",
    "titulo": "GRC Engineer",
    "empresa": "Fever",
-   "ubicacion": "Remote Spain",
-   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048544101",
-   "fuente": "Greenhouse",
-   "fecha": "2026-11-25",
+   "ubicacion": "Spain",
+   "url": "https://jobicy.com/jobs/172091-grc-engineer-2",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-27",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -916,7 +916,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-07"
+   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "presencial fuera de León",
@@ -984,13 +984,13 @@
     "python",
     "terraform"
    ],
-   "id": "8c9d6eb7f5a4",
+   "id": "590e7f67ecb5",
    "titulo": "Cybersecurity Engineer",
    "empresa": "Fever",
-   "ubicacion": "Remote Spain",
-   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048003101",
-   "fuente": "Greenhouse",
-   "fecha": "2026-11-25",
+   "ubicacion": "Spain",
+   "url": "https://jobicy.com/jobs/172088-cybersecurity-engineer-4",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-27",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -1001,7 +1001,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-30"
+   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1309,6 +1309,28 @@
    "vista_desde": "2026-11-27"
   },
   {
+   "descartada": "pide 3+ años de experiencia",
+   "zona": "remoto",
+   "tecnologias": [],
+   "id": "31b4b89ba048",
+   "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
+   "empresa": "Mercor",
+   "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
+   "fuente": "Himalayas",
+   "fecha": "2026-12-27",
+   "area": "Ciberseguridad",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 41,
+   "motivos": [
+    "remoto desde España"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-27"
+  },
+  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -1417,56 +1439,6 @@
    "vista_desde": "2026-12-22"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "2a5ff18863e2",
-   "titulo": "Junior Data Management Developer",
-   "empresa": "Havas Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6006172068?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-16",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-23"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "6c44c2ddf441",
-   "titulo": "Junior Software Platform Integration Engineer",
-   "empresa": "Airbus",
-   "ubicacion": "Getafe, Madrid, España",
-   "url": "https://www.adzuna.es/details/5990934371?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-05",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-21"
-  },
-  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -1513,13 +1485,13 @@
     "spark",
     "sql"
    ],
-   "id": "806a3ed3eca8",
+   "id": "f4088aaad9bc",
    "titulo": "MLOps Field Engineer",
    "empresa": "Canonical",
-   "ubicacion": "APAC, EMEA, LATAM, Canada, USA",
-   "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-25",
+   "ubicacion": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/6783943",
+   "fuente": "Greenhouse",
+   "fecha": "2025-04-10",
    "area": "IA",
    "nivel": "Sin nivel",
    "espana": false,
@@ -1532,7 +1504,7 @@
     "pide titulación terminada (tú terminas en 2028)"
    ],
    "a_favor": [],
-   "vista_desde": "2026-12-26"
+   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "no es junior ni prácticas",
