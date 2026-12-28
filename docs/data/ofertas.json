@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T13:25:18+00:00",
- "leidas": 5621,
+ "generado": "2026-12-28T16:46:40+00:00",
+ "leidas": 5625,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 328,
-  "lever": 91,
-  "remotive": 33,
+  "adzuna": 335,
+  "lever": 92,
+  "remotive": 30,
   "jobicy": 150,
-  "arbeitnow": 17,
+  "arbeitnow": 19,
   "himalayas": 20,
-  "greenhouse": 4982
+  "greenhouse": 4979
  },
  "descartes": {
-  "presencial fuera de León": 460,
-  "no es junior ni prácticas": 224,
-  "pide años de experiencia": 29,
+  "presencial fuera de León": 461,
+  "no es junior ni prácticas": 214,
+  "pide años de experiencia": 26,
   "exige otro idioma": 15,
   "pide titulación terminada": 41
  },
@@ -493,13 +493,13 @@
     "python",
     "typescript"
    ],
-   "id": "1bdd63c36514",
+   "id": "c53bb80f00a4",
    "titulo": "AppSec Engineer",
    "empresa": "Fever",
-   "ubicacion": "Remote Spain",
-   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048585101",
-   "fuente": "Greenhouse",
-   "fecha": "2026-11-26",
+   "ubicacion": "Spain",
+   "url": "https://jobicy.com/jobs/172370-appsec-engineer-3",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-28",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -510,7 +510,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-07"
+   "vista_desde": "2026-12-28"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1307,28 +1307,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "pide 3+ años de experiencia",
-   "zona": "remoto",
-   "tecnologias": [],
-   "id": "31b4b89ba048",
-   "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-   "empresa": "Mercor",
-   "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
-   "fuente": "Himalayas",
-   "fecha": "2026-12-27",
-   "area": "Ciberseguridad",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 41,
-   "motivos": [
-    "remoto desde España"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-27"
   },
   {
    "descartada": "presencial fuera de León",
