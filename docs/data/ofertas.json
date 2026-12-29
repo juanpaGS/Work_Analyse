@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-28T16:46:40+00:00",
- "leidas": 5625,
+ "generado": "2026-12-29T15:06:19+00:00",
+ "leidas": 5595,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 335,
-  "lever": 92,
+  "adzuna": 336,
+  "lever": 93,
   "remotive": 30,
   "jobicy": 150,
   "arbeitnow": 19,
   "himalayas": 20,
-  "greenhouse": 4979
+  "greenhouse": 4947
  },
  "descartes": {
-  "presencial fuera de León": 461,
-  "no es junior ni prácticas": 214,
-  "pide años de experiencia": 26,
-  "exige otro idioma": 15,
-  "pide titulación terminada": 41
+  "presencial fuera de León": 454,
+  "no es junior ni prácticas": 211,
+  "pide años de experiencia": 25,
+  "exige otro idioma": 13,
+  "pide titulación terminada": 40
  },
  "tecnologias_conocidas": [
   "python",
@@ -272,13 +272,13 @@
     "scikit-learn",
     "sql"
    ],
-   "id": "a65909360df1",
-   "titulo": "Associate (AI) Solution Consultant - Orbit Program",
+   "id": "dd20b2aec8b5",
+   "titulo": "Associate Applied (AI) Value Engineer (France) - Orbit Program",
    "empresa": "Celonis",
    "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003",
    "fuente": "Greenhouse",
-   "fecha": "2026-11-09",
+   "fecha": "2026-12-16",
    "area": "IA",
    "nivel": "Junior",
    "espana": true,
@@ -290,43 +290,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "langchain",
-    "llm",
-    "openai",
-    "oracle",
-    "pandas",
-    "python",
-    "pytorch",
-    "rag",
-    "sap",
-    "scikit-learn",
-    "sql"
-   ],
-   "id": "843ff68e058d",
-   "titulo": "Associate Applied (AI) Value Engineer (DACH) - Orbit Program",
-   "empresa": "Celonis",
-   "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003",
-   "fuente": "Greenhouse",
-   "fecha": "2026-11-09",
-   "area": "IA",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 81,
-   "motivos": [
-    "junior",
-    "presencial fuera de León",
-    "encaja: python, sql, llm, agents, rag"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-19"
+   "vista_desde": "2026-12-29"
   },
   {
    "descartada": "presencial fuera de León",
@@ -819,6 +783,32 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-12-16"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "62ff31905721",
+   "titulo": "Software Engineering INTERN",
+   "empresa": "Microsoft",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6008084620?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-17",
+   "area": "Desarrollo",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 52,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León",
+    "encaja: api"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-29"
   },
   {
    "descartada": "pide titulación terminada",
