@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T15:06:19+00:00",
- "leidas": 5595,
+ "generado": "2026-12-30T14:25:35+00:00",
+ "leidas": 5584,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 336,
-  "lever": 93,
+  "adzuna": 340,
+  "lever": 92,
   "remotive": 30,
   "jobicy": 150,
-  "arbeitnow": 19,
+  "arbeitnow": 35,
   "himalayas": 20,
-  "greenhouse": 4947
+  "greenhouse": 4917
  },
  "descartes": {
-  "presencial fuera de León": 454,
+  "presencial fuera de León": 458,
   "no es junior ni prácticas": 211,
-  "pide años de experiencia": 25,
+  "pide años de experiencia": 19,
   "exige otro idioma": 13,
   "pide titulación terminada": 40
  },
@@ -138,30 +138,6 @@
  },
  "mis_tecnologias": [],
  "ofertas": [
-  {
-   "descartada": null,
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "82dded288912",
-   "titulo": "Junior Operations Analyst",
-   "empresa": "Ebury",
-   "ubicacion": "León",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4921129101",
-   "fuente": "Greenhouse",
-   "fecha": "2026-07-07",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 77,
-   "motivos": [
-    "junior",
-    "León"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "resumen": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people. We encourage innovation and movement, collaboration and problem-solving, and foster an environment where everyone can feel they belong, are valued, supported and empowered to suc",
-   "vista_desde": "2026-11-27"
-  },
   {
    "descartada": "presencial fuera de León",
    "zona": "otra",
@@ -321,41 +297,6 @@
    "vista_desde": "2026-11-27"
   },
   {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "ci/cd",
-    "gcp",
-    "kubernetes",
-    "linux",
-    "machine learning",
-    "python",
-    "terraform",
-    "typescript"
-   ],
-   "id": "d582cd22fc57",
-   "titulo": "Infrastructure Security Engineer",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Belgium, Bulgaria, Croatia, Czechia, Denmark, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Spain, Sweden, UK",
-   "url": "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-27",
-   "area": "Ciberseguridad",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 73,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, linux, agents, machine learning"
-   ],
-   "avisos": [],
-   "a_favor": [
-    "indica remuneración"
-   ],
-   "vista_desde": "2026-12-27"
-  },
-  {
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
@@ -503,38 +444,34 @@
    "vista_desde": "2026-12-11"
   },
   {
-   "descartada": "pide 5+ años de experiencia",
+   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
-    "aws",
-    "ci/cd",
-    "docker",
-    "gcp",
-    "kafka",
-    "kubernetes",
+    "devops",
     "llm",
     "python",
-    "react",
-    "redis"
+    "pytorch"
    ],
-   "id": "c30cb61ba689",
-   "titulo": "Safety Engineer (Backend Leaning)",
-   "empresa": "Elevenlabs",
-   "ubicacion": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA",
-   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "id": "5b176b15a991",
+   "titulo": "LLM Engineer — Post-Training (Remote - Spain)",
+   "empresa": "EverAI",
+   "ubicacion": "Spain",
+   "url": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
    "fuente": "Jobicy",
-   "fecha": "2026-12-27",
-   "area": "Desarrollo",
+   "fecha": "2026-12-30",
+   "area": "IA",
    "nivel": "Sin nivel",
    "espana": true,
-   "puntos": 61,
+   "puntos": 60,
    "motivos": [
     "remoto desde España",
-    "encaja: python, docker, llm, agents"
+    "encaja: python, llm, pytorch"
    ],
-   "avisos": [],
+   "avisos": [
+    "menciona certificaciones"
+   ],
    "a_favor": [],
-   "vista_desde": "2026-12-27"
+   "vista_desde": "2026-12-30"
   },
   {
    "descartada": "pide 2+ años de experiencia",
@@ -785,32 +722,6 @@
    "vista_desde": "2026-12-16"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "62ff31905721",
-   "titulo": "Software Engineering INTERN",
-   "empresa": "Microsoft",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6008084620?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-17",
-   "area": "Desarrollo",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 52,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León",
-    "encaja: api"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-29"
-  },
-  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -889,13 +800,13 @@
     "bash",
     "python"
    ],
-   "id": "611f3bdda349",
+   "id": "4c73d2c9c6c9",
    "titulo": "GRC Engineer",
    "empresa": "Fever",
-   "ubicacion": "Spain",
-   "url": "https://jobicy.com/jobs/172091-grc-engineer-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-27",
+   "ubicacion": "Remote Spain",
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048544101",
+   "fuente": "Greenhouse",
+   "fecha": "2026-11-25",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -906,7 +817,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-27"
+   "vista_desde": "2026-12-30"
   },
   {
    "descartada": "presencial fuera de León",
@@ -974,13 +885,13 @@
     "python",
     "terraform"
    ],
-   "id": "590e7f67ecb5",
+   "id": "8c9d6eb7f5a4",
    "titulo": "Cybersecurity Engineer",
    "empresa": "Fever",
-   "ubicacion": "Spain",
-   "url": "https://jobicy.com/jobs/172088-cybersecurity-engineer-4",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-27",
+   "ubicacion": "Remote Spain",
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048003101",
+   "fuente": "Greenhouse",
+   "fecha": "2026-11-25",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -991,7 +902,32 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-27"
+   "vista_desde": "2026-12-30"
+  },
+  {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "dccb50ccd03e",
+   "titulo": "CFD Workflow Automation Intern",
+   "empresa": "Pangea Propulsion",
+   "ubicacion": "Barcelona, España",
+   "url": "https://www.adzuna.es/details/6024476742?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-29",
+   "area": "TI general",
+   "nivel": "Prácticas",
+   "espana": true,
+   "puntos": 46,
+   "motivos": [
+    "prácticas",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-30"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1622,6 +1558,44 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
+    "aws",
+    "ci/cd",
+    "git",
+    "github actions",
+    "java",
+    "junit",
+    "machine learning",
+    "react",
+    "rest api",
+    "spring boot",
+    "terraform",
+    "typescript"
+   ],
+   "id": "f2210f0803e0",
+   "titulo": "Software Engineer II, Risk Engineering",
+   "empresa": "Flex",
+   "ubicacion": "Anywhere",
+   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-30",
+   "area": "Desarrollo",
+   "nivel": "Posible junior",
+   "espana": false,
+   "puntos": 36,
+   "motivos": [
+    "remoto Europa/global",
+    "encaja: java, git, rest, machine learning"
+   ],
+   "avisos": [
+    "pide 1 año de experiencia"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-30"
   },
   {
    "descartada": "no es junior ni prácticas",
