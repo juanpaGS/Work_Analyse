@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-30T14:25:35+00:00",
- "leidas": 5584,
+ "generado": "2026-12-31T14:38:07+00:00",
+ "leidas": 5555,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 340,
+  "adzuna": 337,
   "lever": 92,
-  "remotive": 30,
+  "remotive": 27,
   "jobicy": 150,
-  "arbeitnow": 35,
+  "arbeitnow": 24,
   "himalayas": 20,
-  "greenhouse": 4917
+  "greenhouse": 4905
  },
  "descartes": {
-  "presencial fuera de León": 458,
-  "no es junior ni prácticas": 211,
-  "pide años de experiencia": 19,
-  "exige otro idioma": 13,
-  "pide titulación terminada": 40
+  "presencial fuera de León": 443,
+  "no es junior ni prácticas": 213,
+  "pide años de experiencia": 11,
+  "exige otro idioma": 11,
+  "pide titulación terminada": 46
  },
  "tecnologias_conocidas": [
   "python",
@@ -142,64 +142,6 @@
    "descartada": "presencial fuera de León",
    "zona": "otra",
    "tecnologias": [
-    "llm",
-    "python",
-    "salesforce",
-    "sql"
-   ],
-   "id": "9ad283f369cc",
-   "titulo": "Intern AI & Management Consulting (Agentic Customer Journey)",
-   "empresa": "Celonis",
-   "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
-   "fuente": "Greenhouse",
-   "fecha": "2026-12-02",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 85,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León",
-    "encaja: python, sql, llm, agents"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-03"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "llm",
-    "python",
-    "salesforce",
-    "sql"
-   ],
-   "id": "0dc5bb0f1991",
-   "titulo": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
-   "empresa": "Celonis",
-   "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003",
-   "fuente": "Greenhouse",
-   "fecha": "2026-11-27",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 85,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León",
-    "encaja: python, sql, llm, agents"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
     "langchain",
     "llm",
     "openai",
@@ -212,13 +154,13 @@
     "scikit-learn",
     "sql"
    ],
-   "id": "e0e36e7b6c87",
-   "titulo": "Associate (AI) Solution Consultant (France) - Orbit Program",
+   "id": "4752fd2c2acb",
+   "titulo": "Associate Applied (AI) Value Engineer (Japan) - Orbit Program",
    "empresa": "Celonis",
    "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7786762003?gh_jid=7786762003",
    "fuente": "Greenhouse",
-   "fecha": "2026-12-16",
+   "fecha": "2026-09-09",
    "area": "IA",
    "nivel": "Junior",
    "espana": true,
@@ -230,43 +172,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-16"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "langchain",
-    "llm",
-    "openai",
-    "oracle",
-    "pandas",
-    "python",
-    "pytorch",
-    "rag",
-    "sap",
-    "scikit-learn",
-    "sql"
-   ],
-   "id": "dd20b2aec8b5",
-   "titulo": "Associate Applied (AI) Value Engineer (France) - Orbit Program",
-   "empresa": "Celonis",
-   "ubicacion": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003",
-   "fuente": "Greenhouse",
-   "fecha": "2026-12-16",
-   "area": "IA",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 81,
-   "motivos": [
-    "junior",
-    "presencial fuera de León",
-    "encaja: python, sql, llm, agents, rag"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-29"
+   "vista_desde": "2026-12-31"
   },
   {
    "descartada": "presencial fuera de León",
@@ -398,13 +304,13 @@
     "python",
     "typescript"
    ],
-   "id": "c53bb80f00a4",
+   "id": "1bdd63c36514",
    "titulo": "AppSec Engineer",
    "empresa": "Fever",
-   "ubicacion": "Spain",
-   "url": "https://jobicy.com/jobs/172370-appsec-engineer-3",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-28",
+   "ubicacion": "Remote Spain",
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5048585101",
+   "fuente": "Greenhouse",
+   "fecha": "2026-11-26",
    "area": "Ciberseguridad",
    "nivel": "Sin nivel",
    "espana": true,
@@ -415,7 +321,7 @@
    ],
    "avisos": [],
    "a_favor": [],
-   "vista_desde": "2026-12-28"
+   "vista_desde": "2026-12-31"
   },
   {
    "descartada": "presencial fuera de León",
@@ -1204,6 +1110,55 @@
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
+    "sql"
+   ],
+   "id": "d38a0830c104",
+   "titulo": "Fraud Analyst",
+   "empresa": "Pleo",
+   "ubicacion": "Denmark, Portugal, Spain, UK",
+   "url": "https://jobicy.com/jobs/173494-fraud-analyst",
+   "fuente": "Jobicy",
+   "fecha": "2026-12-30",
+   "area": "Datos",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 43,
+   "motivos": [
+    "remoto desde España",
+    "encaja: sql"
+   ],
+   "avisos": [],
+   "a_favor": [],
+   "vista_desde": "2026-12-31"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "leon",
+   "tecnologias": [],
+   "id": "74c4d28a9af9",
+   "titulo": "Ingeniero/A De Software Frontend (Web/Cloud)",
+   "empresa": "HP",
+   "ubicacion": "León, España",
+   "url": "https://www.adzuna.es/details/6026012834?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-31",
+   "area": "Desarrollo",
+   "nivel": "Sin nivel",
+   "espana": true,
+   "puntos": 42,
+   "motivos": [
+    "León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-31"
+  },
+  {
+   "descartada": "no es junior ni prácticas",
+   "zona": "remoto",
+   "tecnologias": [
     "c++",
     "docker",
     "flutter",
@@ -1343,6 +1298,31 @@
    "vista_desde": "2026-12-22"
   },
   {
+   "descartada": "presencial fuera de León",
+   "zona": "otra",
+   "tecnologias": [],
+   "id": "2a5ff18863e2",
+   "titulo": "Junior Data Management Developer",
+   "empresa": "Havas Group",
+   "ubicacion": "España, España",
+   "url": "https://www.adzuna.es/details/6006172068?utm_medium=api",
+   "fuente": "Adzuna",
+   "fecha": "2026-12-16",
+   "area": "Datos",
+   "nivel": "Junior",
+   "espana": true,
+   "puntos": 38,
+   "motivos": [
+    "junior",
+    "presencial fuera de León"
+   ],
+   "avisos": [
+    "descripción parcial: lee los requisitos completos en la oferta"
+   ],
+   "a_favor": [],
+   "vista_desde": "2026-12-31"
+  },
+  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -1436,36 +1416,6 @@
    ],
    "a_favor": [],
    "vista_desde": "2026-12-05"
-  },
-  {
-   "descartada": "pide 3+ años de experiencia",
-   "zona": "remoto",
-   "tecnologias": [
-    "aws",
-    "docker",
-    "javascript",
-    "llm",
-    "react",
-    "typescript"
-   ],
-   "id": "78cbebee66c3",
-   "titulo": "Full-Stack Developer",
-   "empresa": "Fluence International, Inc.",
-   "ubicacion": "Worldwide",
-   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "fuente": "Remotive",
-   "fecha": "2026-11-29",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": false,
-   "puntos": 37,
-   "motivos": [
-    "remoto Europa/global",
-    "encaja: javascript, docker, rest, api, llm"
-   ],
-   "avisos": [],
-   "a_favor": [],
-   "vista_desde": "2026-12-02"
   },
   {
    "descartada": "pide titulación terminada",
