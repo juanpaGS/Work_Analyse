@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-31T14:38:07+00:00",
- "leidas": 5555,
+ "generado": "2027-01-01T15:00:52+00:00",
+ "leidas": 5404,
  "nuevas": 0,
  "fuentes": {
-  "adzuna": 337,
+  "adzuna": 200,
   "lever": 92,
   "remotive": 27,
   "jobicy": 150,
-  "arbeitnow": 24,
+  "arbeitnow": 16,
   "himalayas": 20,
-  "greenhouse": 4905
+  "greenhouse": 4899
  },
  "descartes": {
-  "presencial fuera de León": 443,
-  "no es junior ni prácticas": 213,
-  "pide años de experiencia": 11,
+  "presencial fuera de León": 394,
+  "no es junior ni prácticas": 167,
+  "pide años de experiencia": 9,
   "exige otro idioma": 11,
-  "pide titulación terminada": 46
+  "pide titulación terminada": 44
  },
  "tecnologias_conocidas": [
   "python",
@@ -231,33 +231,6 @@
    "vista_desde": "2026-12-25"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "c06629b4ec39",
-   "titulo": "Prácticas – IT, Inteligencia Artificial y Data Analytics",
-   "empresa": "Ysonut",
-   "ubicacion": "Madrid, Comunidad de Madrid, España",
-   "url": "https://www.adzuna.es/details/6011009884?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-19",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 66,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [
-    "admite estudiantes o perfiles sin experiencia"
-   ],
-   "vista_desde": "2026-12-19"
-  },
-  {
    "descartada": "pide titulación terminada",
    "zona": "remoto",
    "tecnologias": [
@@ -322,62 +295,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-12-31"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "411bc2e7bf2c",
-   "titulo": "Developer full stack con Inteligencia Artificial - Prácticas",
-   "empresa": "Jobo People Technologies",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/5999895840?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-11",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 62,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León",
-    "encaja: agentes"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-11"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "devops",
-    "llm",
-    "python",
-    "pytorch"
-   ],
-   "id": "5b176b15a991",
-   "titulo": "LLM Engineer — Post-Training (Remote - Spain)",
-   "empresa": "EverAI",
-   "ubicacion": "Spain",
-   "url": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
-   "fuente": "Jobicy",
-   "fecha": "2026-12-30",
-   "area": "IA",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 60,
-   "motivos": [
-    "remoto desde España",
-    "encaja: python, llm, pytorch"
-   ],
-   "avisos": [
-    "menciona certificaciones"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-30"
   },
   {
    "descartada": "pide 2+ años de experiencia",
@@ -460,81 +377,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-12-23"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "79e3226ec33f",
-   "titulo": "Beca AI Hub - Execution",
-   "empresa": "ACCIONA Construcción",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6000996517?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-12",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-12"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "8220dbb08f59",
-   "titulo": "Beca Ingeniero/A De Ia Agéntica Industrial | Renault",
-   "empresa": "Renault Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6020680000?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-25",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-25"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "e6c183c130b4",
-   "titulo": "BECA INGENIERO/A DE IA AGÉNTICA INDUSTRIAL | RENAULT",
-   "empresa": "Renault Group España",
-   "ubicacion": "Palencia, España",
-   "url": "https://www.adzuna.es/details/6020007964?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-24",
-   "area": "IA",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 56,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-25"
   },
   {
    "descartada": "pide titulación terminada",
@@ -836,60 +678,6 @@
    "vista_desde": "2026-12-30"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "computer vision"
-   ],
-   "id": "052fdf1ce7fd",
-   "titulo": "Beca Ingeniero/A De Visión Y Percepción Industrial | Renault",
-   "empresa": "Renault Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6020681153?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-25",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 46,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-26"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [
-    "computer vision"
-   ],
-   "id": "0134d6f2ca30",
-   "titulo": "BECA INGENIERO/A DE VISIÓN Y PERCEPCIÓN INDUSTRIAL | RENAULT",
-   "empresa": "Renault Group España",
-   "ubicacion": "Palencia, España",
-   "url": "https://www.adzuna.es/details/6020007961?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-24",
-   "area": "TI general",
-   "nivel": "Prácticas",
-   "espana": true,
-   "puntos": 46,
-   "motivos": [
-    "prácticas",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-25"
-  },
-  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -1010,31 +798,6 @@
    "vista_desde": "2026-12-24"
   },
   {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "b0afb7f194bb",
-   "titulo": "AI Junior Specialist - Madrid based",
-   "empresa": "Radisson Hotel Group",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/5998821939?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-11",
-   "area": "IA",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 44,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-11"
-  },
-  {
    "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
@@ -1133,30 +896,6 @@
   },
   {
    "descartada": "no es junior ni prácticas",
-   "zona": "leon",
-   "tecnologias": [],
-   "id": "74c4d28a9af9",
-   "titulo": "Ingeniero/A De Software Frontend (Web/Cloud)",
-   "empresa": "HP",
-   "ubicacion": "León, España",
-   "url": "https://www.adzuna.es/details/6026012834?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-31",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 42,
-   "motivos": [
-    "León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-31"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
    "zona": "remoto",
    "tecnologias": [
     "c++",
@@ -1246,111 +985,6 @@
    "avisos": [],
    "a_favor": [],
    "vista_desde": "2026-11-27"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "9e04a4c6506c",
-   "titulo": "FullStack Developer Junior",
-   "empresa": "Sopra Steria",
-   "ubicacion": "Valencia, España",
-   "url": "https://www.adzuna.es/details/6019617443?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-24",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-25"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "a3a12acc6dd9",
-   "titulo": "Desarrollador/a COBOL Mainframe Junior",
-   "empresa": "Excelia, SL",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6016221348?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-21",
-   "area": "Desarrollo",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-22"
-  },
-  {
-   "descartada": "presencial fuera de León",
-   "zona": "otra",
-   "tecnologias": [],
-   "id": "2a5ff18863e2",
-   "titulo": "Junior Data Management Developer",
-   "empresa": "Havas Group",
-   "ubicacion": "España, España",
-   "url": "https://www.adzuna.es/details/6006172068?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-16",
-   "area": "Datos",
-   "nivel": "Junior",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "junior",
-    "presencial fuera de León"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-31"
-  },
-  {
-   "descartada": "no es junior ni prácticas",
-   "zona": "remoto",
-   "tecnologias": [
-    "angular",
-    "java",
-    "spring boot",
-    "typescript"
-   ],
-   "id": "984654c520dc",
-   "titulo": "Desarrollador/a Full stack (JAVAANGULAR) 100% REMOTO",
-   "empresa": "Michael Page",
-   "ubicacion": "Madrid, España",
-   "url": "https://www.adzuna.es/details/6008351007?utm_medium=api",
-   "fuente": "Adzuna",
-   "fecha": "2026-12-17",
-   "area": "Desarrollo",
-   "nivel": "Sin nivel",
-   "espana": true,
-   "puntos": 38,
-   "motivos": [
-    "remoto desde España",
-    "encaja: java, rest"
-   ],
-   "avisos": [
-    "descripción parcial: lee los requisitos completos en la oferta"
-   ],
-   "a_favor": [],
-   "vista_desde": "2026-12-18"
   },
   {
    "descartada": "no es junior ni prácticas",
